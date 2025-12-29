@@ -251,5 +251,5 @@ void Update()
 ## See Also
 
 - [Random Performance Benchmarks](../performance/random-performance)
-- [Math & Extensions](math-and-extensions.md)
+- [Math & Extensions](math-and-extensions)
 - [README - Random Generators](../../../README.md#random-number-generators)

@@ -36,7 +36,7 @@ and this project adheres to [Semantic Versioning](Https://semver.org/spec-V2.0.0
   - Added defensive null check in compilation pending evaluator to prevent silent `NullReferenceException`
   - The null evaluator scenario could occur when static field initialization failed or was corrupted during build operations without a domain reload
 
-See [the roadmap](Docs/overview-Roadmap.md) for details
+See [the roadmap](Docs/overview-Roadmap) for details
 
 ## [3.0.4]
 

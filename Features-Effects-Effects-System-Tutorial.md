@@ -509,7 +509,7 @@ if (player.HasTag("Invulnerable"))
 
 **Core Guides:**
 
-- [Effects System Full Guide](effects-system.md) - Complete API reference and advanced patterns
+- [Effects System Full Guide](effects-system) - Complete API reference and advanced patterns
 - [Getting Started](../overview/getting-started) - Your first 5 minutes with Unity Helpers
 - [Main README](../../README) - Complete feature overview
 

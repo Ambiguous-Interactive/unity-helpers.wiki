@@ -93,7 +93,7 @@ Jump directly to the solution you need:
 Comprehensive deep-dive (best for team leads and senior developers):
 
 1. Read [Main Documentation](../README) - Full feature overview
-2. Review [Features Documentation](index.md) - Detailed API documentation
+2. Review [Features Documentation](index) - Detailed API documentation
 3. Explore category-specific guides as needed
 
 ### 💡 Path 3: "I Learn Best from Examples"
@@ -370,8 +370,8 @@ Pick one feature that solves your immediate problem:
 **Core Guides:**
 
 - [Main README](../README) - Complete feature overview
-- [Feature Index](index.md) - Alphabetical reference
-- [Glossary](glossary.md) - Term definitions
+- [Feature Index](index) - Alphabetical reference
+- [Glossary](glossary) - Term definitions
 - [Odin Migration Guide](Guides-Odin-migration-guide) - Migrate from Odin Inspector
 
 **Deep Dives:**

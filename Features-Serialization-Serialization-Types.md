@@ -939,7 +939,7 @@ public class CharacterConfig : MonoBehaviour
 ## See Also
 
 - **[Inspector Overview](Inspector-Inspector-overview)** - Complete inspector features overview
-- **[Serialization Guide](serialization.md)** - JSON/Protobuf serialization
+- **[Serialization Guide](serialization)** - JSON/Protobuf serialization
 - **[Data Structures](Utilities-Data-structures)** - Other data structures
 - **[Editor Tools Guide](Editor-tools-Editor-tools-guide)** - Editor utilities
 
