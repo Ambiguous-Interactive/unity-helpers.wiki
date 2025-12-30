@@ -45,7 +45,7 @@ public class CharacterStatsWGroup : MonoBehaviour
 }
 ```
 
-![WGroup showing boxed combat stats with header](.images/inspector/wgroup-simple.png)
+![WGroup showing boxed combat stats with header](images/inspector/wgroup-simple.png)
 
 ### Parameters
 
@@ -140,14 +140,14 @@ public class WGroupEndExample : MonoBehaviour
 }
 ```
 
-![WGroup being collapsed and expanded with smooth animation](.images/inspector/wgroup-collapsible.gif)
+![WGroup being collapsed and expanded with smooth animation](images/inspector/wgroup-collapsible.gif)
 
 **Animation Settings:**
 
 - Speed controlled by `UnityHelpersSettings.WGroupFoldoutSpeed` (default: 2.0, range: 2.0-12.0)
 - Enable/disable via `UnityHelpersSettings.WGroupFoldoutTweenEnabled` (default: enabled)
 
-Configure in **Project Settings → Unity Helpers** or see [Inspector Settings](./inspector-settings.md#wgroup-settings) for details.
+Configure in **Project Settings → Unity Helpers** or see [Inspector Settings](Inspector-Settings#wgroup-settings) for details.
 
 ---
 
@@ -167,7 +167,7 @@ public class HealthExample : MonoBehaviour
 }
 ```
 
-![WGroup with just border and body, no header](.images/inspector/wgroup-no-header.png)
+![WGroup with just border and body, no header](images/inspector/wgroup-no-header.png)
 
 **Use Cases:**
 
@@ -200,7 +200,7 @@ public class NestedGroupExample : MonoBehaviour
 }
 ```
 
-![Nested WGroup showing inner Stats box rendered inside outer Character box](.images/inspector/wgroup-nested.png)
+![Nested WGroup showing inner Stats box rendered inside outer Character box](images/inspector/wgroup-nested.png)
 
 **How Nesting Works:**
 
@@ -336,7 +336,7 @@ public class WGroupOutOfOrderExample : MonoBehaviour
 }
 ```
 
-![Two separate WGroup sections with same header styling](.images/inspector/wgroup-out-of-order.png)
+![Two separate WGroup sections with same header styling](images/inspector/wgroup-out-of-order.png)
 
 **Note:** Multiple `[WGroup]` attributes with the same `groupName` merge into a single group instance. This allows for logical grouping of related fields that may not be contiguous in code.
 
@@ -357,7 +357,7 @@ All grouping attributes respect project-wide settings defined in `UnityHelpersSe
 - `WGroupFoldoutTweenEnabled` (default: true) - Enable expand/collapse animations
 - `WGroupFoldoutSpeed` (default: 2.0, range: 2-12) - Animation speed
 
-![UnityHelpersSettings asset showing WGroup configuration section](.images/inspector/wgroup-settings.png)
+![UnityHelpersSettings asset showing WGroup configuration section](images/inspector/wgroup-settings.png)
 
 ---
 
@@ -462,7 +462,7 @@ public class RPGCharacter : MonoBehaviour
 }
 ```
 
-![RPGCharacter inspector showing all groups](.images/inspector/rpg-character.png)
+![RPGCharacter inspector showing all groups](images/inspector/rpg-character.png)
 
 ---
 
@@ -509,7 +509,7 @@ public class WeaponConfig2 : MonoBehaviour
 }
 ```
 
-![WeaponConfig inspector with mixed open/closed groups](.images/inspector/wgroup-weapon-config-2.png)
+![WeaponConfig inspector with mixed open/closed groups](images/inspector/wgroup-weapon-config-2.png)
 
 ---
 
@@ -561,7 +561,7 @@ public class LevelSettings : MonoBehaviour
 }
 ```
 
-![LevelSettings with multiple collapsible groups being toggled](.images/inspector/wgroup-collapsing.gif)
+![LevelSettings with multiple collapsible groups being toggled](images/inspector/wgroup-collapsing.gif)
 
 ---
 
@@ -589,7 +589,7 @@ public class AIController : MonoBehaviour
 }
 ```
 
-![Nested groups showing visual hierarchy](.images/inspector/wgroup-nested-2.png)
+![Nested groups showing visual hierarchy](images/inspector/wgroup-nested-2.png)
 
 ---
 
@@ -645,10 +645,10 @@ WGroup operates at the inspector level, so existing property drawers and custom 
 
 ## See Also
 
-- **[Inspector Overview](inspector-overview)** - Complete inspector features overview
-- **[Inspector Buttons](inspector-button)** - WButton for method invocation
-- **[Inspector Settings](inspector-settings)** - Configuration reference
-- **[Editor Tools Guide](Editor-tools-Editor-tools-guide)** - Other editor utilities
+- **[Inspector Overview](Inspector-Overview)** - Complete inspector features overview
+- **[Inspector Buttons](Inspector-Button)** - WButton for method invocation
+- **[Inspector Settings](Inspector-Settings)** - Configuration reference
+- **[Editor Tools Guide](Editor-Tools-Editor-Tools-Guide)** - Other editor utilities
 
 ---
 

@@ -56,7 +56,7 @@ public class SpriteCache : ScriptableObject
 
 > **Visual Reference**
 >
-> ![Asset change detection workflow diagram](.images/editor-tools/asset-change-detection-flow.gif)
+> ![Asset change detection workflow diagram](images/editor-tools/asset-change-detection-flow.gif)
 > _Automatic method invocation when assets are created or deleted_
 
 ---
@@ -254,12 +254,12 @@ private static void OnTextureCreated(Texture2D texture)
 private static void OnMaterialCreated(string assetPath)
 {
     // ❌ BAD: Creating assets during asset processing can cause loops
-    // AssetDatabase.CreateAsset(NewMaterial, "Assets-Generated.mat");
+    // AssetDatabase.CreateAsset(newMaterial, "Assets/Generated.mat");
 
     // ✅ GOOD: Defer asset creation
     EditorApplication.delayCall += () =>
     {
-        AssetDatabase.CreateAsset(NewMaterial, "Assets-Generated.mat");
+        AssetDatabase.CreateAsset(newMaterial, "Assets/Generated.mat");
     };
 }
 ```
@@ -479,6 +479,6 @@ If your instance method on a MonoBehaviour isn't being called:
 
 ## Related Features
 
-- [Attribute Metadata Cache Generator](./editor-tools-guide.md#attribute-metadata-cache-generator) - Caches attribute metadata for fast lookup
-- [ScriptableObject Singleton Creator](./editor-tools-guide.md#scriptableobject-singleton-creator) - Auto-creates singleton assets
-- [Inspector Attributes](Inspector-Inspector-overview) - Other custom inspector features
+- [Attribute Metadata Cache Generator](Editor-Tools-Guide#attribute-metadata-cache-generator) - Caches attribute metadata for fast lookup
+- [ScriptableObject Singleton Creator](Editor-Tools-Guide#scriptableobject-singleton-creator) - Auto-creates singleton assets
+- [Inspector Attributes](Inspector-Inspector-Overview) - Other custom inspector features

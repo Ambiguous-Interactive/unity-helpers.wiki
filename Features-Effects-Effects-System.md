@@ -84,16 +84,16 @@ This guide explains the concepts, how they work together, authoring patterns, re
 
 ### Visual Reference
 
-![Effects Pipeline](.images/effects/effects-pipeline.svg)
+![Effects Pipeline](images/effects/effects-pipeline.svg)
 
-![Attribute Resolution](.images/effects/attribute-resolution.svg)
+![Attribute Resolution](images/effects/attribute-resolution.svg)
 
 ## Concepts
 
 - `Attribute` — A dynamic numeric value with a base and a calculated current value. Current value applies all active modifications.
 - `AttributeModification` — Declarative change to an `Attribute`. Actions: Addition, Multiplication, Override. Applied in that order.
 - `AttributeEffect` — ScriptableObject asset bundling modifications, tags, cosmetic data, duration policy, periodic tick schedules, and optional runtime behaviours.
-- `EffectHandle` — Opaque identifier for a specific application instance (For Duration-Infinite effects). Used to remove one stack.
+- `EffectHandle` — Opaque identifier for a specific application instance (for Duration/Infinite effects). Used to remove one stack.
 - `AttributesComponent` — Base MonoBehaviour exposing modifiable `Attribute` fields (e.g., Health, Speed) on your character.
 - `EffectHandler` — Component that applies/removes effects, tracks durations, forwards modifications to `AttributesComponent`, applies tags and cosmetics.
 - `TagHandler` — Counts and queries string tags for gating gameplay (e.g., "Stunned"). Removes tags only when all sources are gone.
@@ -104,7 +104,7 @@ This guide explains the concepts, how they work together, authoring patterns, re
 1. You author an `AttributeEffect` with modifications, tags, cosmetics, and duration.
 2. You apply it to a GameObject: `EffectHandle? handle = target.ApplyEffect(effect);`
 3. `EffectHandler` will:
-   - Create an `EffectHandle` (For Duration-Infinite) and track expiration
+   - Create an `EffectHandle` (for Duration/Infinite) and track expiration
    - Apply tags via `TagHandler` (counted; multiple sources safe)
    - Apply cosmetic behaviours (`CosmeticEffectData`)
    - Forward `AttributeModification`s to all `AttributesComponent`s on the GameObject
@@ -612,7 +612,7 @@ public class FadeOutEffect : CosmeticEffectComponent
         while (elapsed < fadeOutDuration)
         {
             elapsed += Time.deltaTime;
-            float alpha = 1f - (Elapsed - fadeOutDuration);
+            float alpha = 1f - (elapsed / fadeOutDuration);
             sprite.color = new Color(originalColor.r, originalColor.g, originalColor.b, alpha);
             yield return null;
         }
@@ -806,7 +806,7 @@ A single effect can have multiple cosmetic components with different behaviors:
 - Optional: add an immediate modification for on-apply burst damage
 
 ```csharp
-[CreateAssetMenu(MenuName = "Combat/Effects-Poison Damage")]
+[CreateAssetMenu(menuName = "Combat/Effects/Poison Damage")]
 public sealed class PoisonDamageBehavior : EffectBehavior
 {
     [SerializeField]
@@ -1229,7 +1229,7 @@ Q: Two systems apply the same tag. Who owns removal?
 
 Q: When should I use tags vs. checking stats?
 
-- Use tags to represent categorical states (E.g., Stunned/Poisoned-Invulnerable) independent of numeric values. Check stats for numeric thresholds or calculations.
+- Use tags to represent categorical states (e.g., Stunned/Poisoned/Invulnerable) independent of numeric values. Check stats for numeric thresholds or calculations.
 
 Q: How do I check if an effect modifies a specific attribute?
 

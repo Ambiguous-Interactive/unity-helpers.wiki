@@ -53,7 +53,7 @@ Dependabot PRs are auto-formatted by CI. The bot pushes commits (same‑repo PRs
 
 If you want the bot to apply formatting to your PR:
 
-- Comment on your PR with `/format` (Aliases: `/autofix`, `-Lint-fix`).
+- Comment on your PR with `/format` (aliases: `/autofix`, `/lint-fix`).
   - If your branch is in this repo, the bot pushes a commit with fixes.
   - If your PR is from a fork, the bot opens a formatting PR targeting the base branch.
   - The commenter must be the PR author or a maintainer/collaborator.

@@ -10,7 +10,7 @@
 
 Visual
 
-![Reflection Scan](.images/utilities/reflection/reflection-scan.svg)
+![Reflection Scan](images/utilities/reflection/reflection-scan.svg)
 
 ReflectionHelpers is a set of utilities for high‑performance reflection in Unity projects. It generates and caches delegates to access fields and properties, call methods and constructors, and quickly create common collections — with safe fallbacks when dynamic IL isn’t available.
 
@@ -25,7 +25,7 @@ What it solves
 - Field/property access without per‑call reflection.
 - Fast instance/static method invocation (boxed or strongly typed variants).
 - Allocation‑free typed static invokers for common cases (e.g., two parameters).
-- Zero‑allocation collection creation helpers (Array/list-Hash set creators, cached by element type).
+- Zero‑allocation collection creation helpers (array/list/hash set creators, cached by element type).
 - Resilient type/attribute scanning that swallows loader errors safely.
 
 When to use it
@@ -236,7 +236,7 @@ var values = ReflectionHelpers.GetAllAttributeValuesSafe(typeof(MyComponent));
 
 Performance tips
 
-- Cache delegates (Getters/setters-Invokers) once and reuse them.
+- Cache delegates (getters/setters/invokers) once and reuse them.
 - Prefer typed APIs (`GetFieldGetter<TInstance, TValue>`, typed static invokers) to avoid boxing and object[] allocations.
 - Use creators (`GetListCreator`, `GetArrayCreator`) in loops to avoid reflection/Activator costs.
 
@@ -245,15 +245,15 @@ Performance tips
 - **Unit coverage**: `ReflectionHelperCapabilityMatrixTests` resets caches and toggles capabilities around each helper. Run these suites in both expression-enabled and expression-disabled modes when changing caching internals.
 - **Micro-benchmarks**: Use `Tests/Runtime/Performance/ReflectionPerformanceTests` to capture before/after numbers for getters, setters, method invokers, and constructors (now including expression vs. dynamic IL comparisons). Record results with each `ReflectionDelegateStrategy` forced via `OverrideReflectionCapabilities` so regressions are easy to spot.
 - **Cache hygiene**: when adding new delegate families, update the appropriate `Clear*Cache` helper and call it from tests to keep scenarios isolated.
-- **Documentation updates**: note the Unity version, scripting backend, and OS whenever you refresh timing data, and sync any tables in the [Reflection Performance docs](../performance/reflection-performance) so contributors can compare against baseline numbers.
+- **Documentation updates**: note the Unity version, scripting backend, and OS whenever you refresh timing data, and sync any tables in the [Reflection Performance docs](Performance-Reflection-Performance) so contributors can compare against baseline numbers.
 - **Execution recipe**:
   1. Run `Tests/Runtime/Helper/ReflectionHelperCapabilityMatrixTests` twice—once normally and once with `REFLECTION_HELPERS_FORCE_REFLECTION=1` (or by wrapping the suite in `OverrideReflectionCapabilities(false, false)`) to cover accelerated and fallback paths.
-  2. Export raw benchmark data by running the `ReflectionPerformanceTests` category inside the Unity Test Runner with `LogFullResults` enabled; copy the markdown summary into the [Reflection Performance benchmarks](../performance/reflection-performance).
+  2. Export raw benchmark data by running the `ReflectionPerformanceTests` category inside the Unity Test Runner with `LogFullResults` enabled; copy the markdown summary into the [Reflection Performance benchmarks](Performance-Reflection-Performance).
   3. Validate editor/runtime builds (Mono + IL2CPP) to ensure blocklists behave consistently across backends.
 
 ### Testing fallback behaviour
 
-When you need to validate the pure-reflection paths (For example, to mimic IL2CPP-WebGL behaviour), override the runtime capability probes inside a `using` scope:
+When you need to validate the pure-reflection paths (for example, to mimic IL2CPP/WebGL behaviour), override the runtime capability probes inside a `using` scope:
 
 ```csharp
 using (ReflectionHelpers.OverrideReflectionCapabilities(expressions: false, dynamicIl: false))

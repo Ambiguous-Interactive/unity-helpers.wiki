@@ -337,7 +337,7 @@ void ApplyPoison(GameObject target)
     target.ApplyEffect(poisonEffect);
 }
 
-[CreateAssetMenu(MenuName = "Combat/Effects-Poison Damage")]
+[CreateAssetMenu(menuName = "Combat/Effects/Poison Damage")]
 public sealed class PoisonDamageBehavior : EffectBehavior
 {
     [SerializeField]
@@ -433,7 +433,7 @@ void TryApplyBuff(AttributeEffect effect)
 
 ### "Should I use CurrentHealth as an Attribute?"
 
-- **No!** Use `MaxHealth` as an Attribute (modified by buffs), but keep `CurrentHealth` as a regular field (Modified by damage-Healing)
+- **No!** Use `MaxHealth` as an Attribute (modified by buffs), but keep `CurrentHealth` as a regular field (modified by damage/healing)
 - **Why:** CurrentHealth is modified by many systems (combat, regeneration, etc.). Using it as an Attribute causes state conflicts when effects and other systems both try to modify it
 - **Pattern:** Attribute for max/cap, regular field for current/depleting value
 - **See:** "Understanding Attributes: What to Model and What to Avoid" in the main documentation
@@ -512,16 +512,16 @@ if (player.HasTag("Invulnerable"))
 
 **Core Guides:**
 
-- [Effects System Full Guide](effects-system) - Complete API reference and advanced patterns
-- [Getting Started](../overview/getting-started) - Your first 5 minutes with Unity Helpers
-- [Main README](../../README) - Complete feature overview
+- [Effects System Full Guide](Effects-System) - Complete API reference and advanced patterns
+- [Getting Started](Overview-Getting-Started) - Your first 5 minutes with Unity Helpers
+- [Main README](Home) - Complete feature overview
 
 **Related Features:**
 
-- [Relational Components](Relational-components-Relational-components) - Auto-wire components (pairs well with effects)
+- [Relational Components](Relational-Components-Relational-Components) - Auto-wire components (pairs well with effects)
 - [Serialization](Serialization-Serialization) - Save/load effects and attributes
 
-**Need help?** [Open an issue](Https://github.com/wallstop/unity-helpers-Issues)
+**Need help?** [Open an issue](https://github.com/wallstop/unity-helpers/issues)
 
 ---
 

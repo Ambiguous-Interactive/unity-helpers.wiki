@@ -11,7 +11,7 @@
 
 Visuals
 
-![Serialization Flow](.images/serialization/serialization-flow.svg)
+![Serialization Flow](images/serialization/serialization-flow.svg)
 
 This package provides fast, compact serialization for save systems, configuration, and networking with a unified API.
 
@@ -25,7 +25,7 @@ All formats are exposed via `WallstopStudios.UnityHelpers.Core.Serialization.Ser
 
 - Json
   - Human-readable; ideal for settings, debug, modding, and Git diffs.
-  - Includes converters for Unity types (Ignores cycles, includes fields by default, case-insensitive by default; enums as strings in Normal-Pretty):
+  - Includes converters for Unity types (ignores cycles, includes fields by default, case-insensitive by default; enums as strings in Normal/Pretty):
     - Vector2, Vector3, Vector4, Vector2Int, Vector3Int
     - Color, Color32, ColorBlock
     - Quaternion, Matrix4x4, Pose, Plane, SphericalHarmonicsL2
@@ -267,7 +267,7 @@ Serializer.WriteToJsonFile(data, "file.json", myOptions);
 // 🐌 Normal (most compatible, slightly slower)
 byte[] normal = Serializer.JsonSerialize(data);
 
-// 🚀 Fast (Stricter, faster parsing-Writing)
+// 🚀 Fast (stricter, faster parsing/writing)
 byte[] fast = Serializer.JsonSerializeFast(data);
 
 // 🚀🚀 Fast + buffer reuse (zero-allocation after first call)
@@ -419,9 +419,9 @@ However, this is error-prone. **Start with `preserve="all"` and optimize later i
 
 **Related documentation:**
 
-- [Unity Manual: Managed Code Stripping](Https://docs.unity3d.com/Manual-ManagedCodeStripping.html)
-- [Protobuf-net IL2CPP Guide](Https://github.com/protobuf-net-Protobuf-net#il2cpp)
-- [Unity Forum: link.xml best practices](Https://forum.unity.com-)
+- [Unity Manual: Managed Code Stripping](https://docs.unity3d.com/Manual/ManagedCodeStripping.html)
+- [Protobuf-net IL2CPP Guide](https://github.com/protobuf-net/protobuf-net#il2cpp)
+- [Unity Forum: link.xml best practices](https://forum.unity.com/)
 
 ````text
 

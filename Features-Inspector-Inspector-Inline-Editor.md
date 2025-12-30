@@ -42,7 +42,7 @@ public class Character : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WInLineEditor showing embedded ScriptableObject inspector](.images/inspector/inline-editor/winlineeditor-basic.gif)
+> ![WInLineEditor showing embedded ScriptableObject inspector](images/inspector/inline-editor/winlineeditor-basic.gif)
 >
 > _WInLineEditor with embedded inspector for a ScriptableObject reference_
 
@@ -84,7 +84,7 @@ public class WInlineEditorModes : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WInLineEditor modes comparison](.images/inspector/inline-editor/winlineeditor-modes.png)
+> ![WInLineEditor modes comparison](images/inspector/inline-editor/winlineeditor-modes.png)
 >
 > _Comparison of AlwaysExpanded, FoldoutExpanded, and FoldoutCollapsed modes_
 
@@ -152,7 +152,7 @@ public class AbilityDatabase : ScriptableObjectSingleton<AbilityDatabase>
 
 > **Visual Reference**
 >
-> ![WInLineEditor configuration options](.images/inspector/inline-editor/winlineeditor-options.png)
+> ![WInLineEditor configuration options](images/inspector/inline-editor/winlineeditor-options.png)
 >
 > _Different configuration combinations showing compact vs full-featured layouts_
 
@@ -184,11 +184,11 @@ public class WInLineEditorAnimation : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WInLineEditor foldout animation](.images/inspector/inline-editor/winlineeditor-animation.gif)
+> ![WInLineEditor foldout animation](images/inspector/inline-editor/winlineeditor-animation.gif)
 >
 > _Smooth expand/collapse animation with configurable speed_
 
-**See also:** [Inspector Settings Reference](./inspector-settings.md#inline-editor-settings) for complete settings documentation.
+**See also:** [Inspector Settings Reference](Inspector-Settings#inline-editor-settings) for complete settings documentation.
 
 ---
 
@@ -290,7 +290,7 @@ public FixedConfiguration config;
 using UnityEngine;
 using WallstopStudios.UnityHelpers.Core.Attributes;
 
-[CreateAssetMenu(MenuName = "Game-Ability Config")]
+[CreateAssetMenu(menuName = "Game/Ability Config")]
 public class AbilityConfig : ScriptableObject
 {
     public string displayName;
@@ -343,7 +343,7 @@ public class VisualEffectController : MonoBehaviour
 using UnityEngine;
 using WallstopStudios.UnityHelpers.Core.Attributes;
 
-[CreateAssetMenu(MenuName = "Audio-Sound Config")]
+[CreateAssetMenu(menuName = "Audio/Sound Config")]
 public class SoundConfig : ScriptableObject
 {
     public AudioClip clip;
@@ -369,9 +369,9 @@ public class AudioManager : MonoBehaviour
 
 ## See Also
 
-- **[Inspector Overview](inspector-overview)** - Complete inspector features overview
-- **[Inspector Grouping Attributes](inspector-grouping-attributes)** - WGroup layouts
-- **[Inspector Settings](./inspector-settings.md#inline-editor-settings)** - Global configuration
+- **[Inspector Overview](Inspector-Overview)** - Complete inspector features overview
+- **[Inspector Grouping Attributes](Inspector-Grouping-Attributes)** - WGroup layouts
+- **[Inspector Settings](Inspector-Settings#inline-editor-settings)** - Global configuration
 
 ---
 

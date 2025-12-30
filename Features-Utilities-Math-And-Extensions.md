@@ -466,9 +466,9 @@ Fewer vertices within epsilon of the original polyline.
 ```
 
 Visual:
-![Polyline Simplification](.images/utilities/math/polyline-simplify.svg)
+![Polyline Simplification](images/utilities/math/polyline-simplify.svg)
 
-Convex hull (Monotone chain - Jarvis examples used by helpers):
+Convex hull (monotone chain / Jarvis examples used by helpers):
 
 ```text
 Points:     ·  ·   ·
@@ -482,11 +482,11 @@ Hull:     ┌───────────┐
 ```
 
 Visual:
-![Convex Hull](.images/spatial/convex-hull.svg)
+![Convex Hull](images/spatial/convex-hull.svg)
 
 Edge Cases Gallery
 
-![Geometry Edge Cases](.images/utilities/math/geometry-edge-cases.svg)
+![Geometry Edge Cases](images/utilities/math/geometry-edge-cases.svg)
 
 <a id="unity-extensions"></a>
 
@@ -869,7 +869,7 @@ Use for:
 
 **Why it exists:** Unity's `Random` class is limited and not suitable for all scenarios. These extensions provide rich random generation.
 
-![Random Generators Overview](.images/utilities/random/random-generators.svg)
+![Random Generators Overview](images/utilities/random/random-generators.svg)
 
 ### Weighted Random Selection
 
@@ -1036,7 +1036,7 @@ await myValueTask.WithContinuation(() => Debug.Log("Done!"));
 
 ## Related Docs
 
-- Random performance details — [Random Performance](../performance/random-performance)
+- Random performance details — [Random Performance](Performance-Random-Performance)
 - Serialization formats — [Serialization Guide](Serialization-Serialization)
-- Effects system — [Effects System](Effects-Effects-system)
-- Relational Components — [Relational Components](Relational-components-Relational-components)
+- Effects system — [Effects System](Effects-Effects-System)
+- Relational Components — [Relational Components](Relational-Components-Relational-Components)

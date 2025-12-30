@@ -131,7 +131,7 @@ WButton works automatically with Odin's `SerializedMonoBehaviour` and `Serialize
 **Only need manual integration if:**
 
 - You create a custom `OdinEditor` for a specific type
-- See [Inspector Buttons - Custom Editors](../features/inspector/inspector-button.md#integration-with-custom-odin-editors) for details
+- See [Inspector Buttons - Custom Editors](Features-Inspector-Inspector-Button#integration-with-custom-odin-editors) for details
 
 ---
 
@@ -553,8 +553,8 @@ using WallstopStudios.UnityHelpers.Core.DataStructure.Adapters;
 
 ## See Also
 
-- **[Inspector Overview](Features/inspector-Inspector-overview)** - Complete inspector features guide
-- **[Serialization Types](Features/serialization-Serialization-types)** - All serializable types
-- **[Inspector Buttons](Features/inspector-Inspector-button)** - WButton detailed guide
-- **[Inspector Conditional Display](Features/inspector-Inspector-conditional-display)** - WShowIf detailed guide
-- **[Inspector Selection Attributes](Features/inspector-Inspector-selection-attributes)** - Dropdowns and toggles
+- **[Inspector Overview](Features-Inspector-Inspector-Overview)** - Complete inspector features guide
+- **[Serialization Types](Features-Serialization-Serialization-Types)** - All serializable types
+- **[Inspector Buttons](Features-Inspector-Inspector-Button)** - WButton detailed guide
+- **[Inspector Conditional Display](Features-Inspector-Inspector-Conditional-Display)** - WShowIf detailed guide
+- **[Inspector Selection Attributes](Features-Inspector-Inspector-Selection-Attributes)** - Dropdowns and toggles

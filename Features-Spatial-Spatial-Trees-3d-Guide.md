@@ -75,7 +75,7 @@ Notes
 
 - These trees are immutable: rebuild when positions/bounds change significantly.
 - For lots of moving points, consider `SpatialHash3D` for broad‑phase neighborhood queries.
-- See [Spatial Tree Semantics](spatial-tree-semantics) for boundary behavior and edge cases.
+- See [Spatial Tree Semantics](Spatial-Tree-Semantics) for boundary behavior and edge cases.
 
 ---
 
@@ -109,8 +109,8 @@ void Update()
 
 > 📖 For the complete buffering guide including pooled buffers and GC impact analysis, see:
 >
-> - [Zero-Allocation Queries (2D Guide)](./spatial-trees-2d-guide.md#-zero-allocation-queries-the-performance-killer-feature) — detailed examples
-> - [Buffering Pattern](../../../README.md#buffering-pattern) — project-wide pooling utilities
+> - [Zero-Allocation Queries (2D Guide)](Spatial-Trees-2d-Guide#-zero-allocation-queries-the-performance-killer-feature) — detailed examples
+> - [Buffering Pattern](Home#buffering-pattern) — project-wide pooling utilities
 
 ## Structures
 
@@ -121,16 +121,16 @@ void Update()
 - Pros: Good spatial locality; intuitive partitioning; balanced performance.
 - Cons: Nearest neighbors slower than KDTree on pure point data.
 
-![Octree3D](.images/spatial/octree-3d.svg)
+![Octree3D](images/spatial/octree-3d.svg)
 
 ### KDTree3D
 
-- Partition: Alternating axis‑aligned splits (X/y-Z), often median‑balanced.
+- Partition: Alternating axis‑aligned splits (x/y/z), often median‑balanced.
 - Use for: Nearest neighbor, k‑NN, range queries on points.
 - Pros: Strong NN performance; balanced variant gives consistent query time.
 - Cons: Costly to maintain under heavy churn; unbalanced variant can degrade.
 
-![KDTree3D](.images/spatial/kd-tree-3d.svg)
+![KDTree3D](images/spatial/kd-tree-3d.svg)
 
 ### RTree3D
 
@@ -139,7 +139,7 @@ void Update()
 - Pros: Great for large bounds queries; matches volumetric semantics.
 - Cons: Overlapping boxes can increase node visits; not optimal for point NN.
 
-![RTree3D](.images/spatial/r-tree-3d.svg)
+![RTree3D](images/spatial/r-tree-3d.svg)
 
 ## Choosing a Structure
 
@@ -153,5 +153,5 @@ void Update()
 - Points vs. Bounds: KDTree3D/OctTree3D are point‑based; RTree3D is bounds‑based.
 - Boundary inclusion: 3D variants can differ at exact boundaries. Normalize to half‑open or add small epsilons.
 - For details and performance data, see:
-  - [3D Performance Benchmarks](../performance/spatial-tree-3d-performance)
-  - [Spatial Tree Semantics](spatial-tree-semantics)
+  - [3D Performance Benchmarks](Performance-Spatial-Tree-3d-Performance)
+  - [Spatial Tree Semantics](Spatial-Tree-Semantics)

@@ -34,7 +34,7 @@ The `UnityHelpersSettings` asset provides project-wide configuration for paginat
 
 **Note:** The asset is created automatically on first use. If missing, any inspector feature will generate it.
 
-![Project Settings window showing Unity Helpers settings](.images/inspector/unity-helper-settings.png)
+![Project Settings window showing Unity Helpers settings](images/inspector/unity-helper-settings.png)
 
 ---
 
@@ -407,7 +407,7 @@ private void Submit() { }
 
 **Applies to:** `[WEnumToggleButtons]` via the `ColorKey` property  
 **Reserved keys:** `Default`, `Default-Light`, `Default-Dark`  
-**Description:** Each entry defines four colors (Selected background/text and inactive background-Text). Use this dictionary to align enum toggle palettes with the rest of your UI or to clearly separate different tool contexts.  
+**Description:** Each entry defines four colors (selected background/text and inactive background/text). Use this dictionary to align enum toggle palettes with the rest of your UI or to clearly separate different tool contexts.  
 **Usage:** Add a key under **WEnumToggleButtons Custom Colors**, then assign it per field:
 
 ```csharp
@@ -551,17 +551,17 @@ WButtonHistorySize: 10
 
 1. Check color key spelling (case-sensitive)
 2. Verify entry exists in the appropriate dictionary (WButtonCustomColors, WEnumToggleButtonsCustomColors)
-3. Ensure colors are set (Not transparent-Default)
+3. Ensure colors are set (not transparent/default)
 4. Save settings asset
 
 ---
 
 ## See Also
 
-- **[Inspector Overview](inspector-overview)** - Complete inspector features overview
-- **[Inspector Grouping Attributes](inspector-grouping-attributes)** - WGroup layouts
-- **[Inspector Buttons](inspector-button)** - WButton
-- **[Inspector Selection Attributes](inspector-selection-attributes)** - WEnumToggleButtons
+- **[Inspector Overview](Inspector-Overview)** - Complete inspector features overview
+- **[Inspector Grouping Attributes](Inspector-Grouping-Attributes)** - WGroup layouts
+- **[Inspector Buttons](Inspector-Button)** - WButton
+- **[Inspector Selection Attributes](Inspector-Selection-Attributes)** - WEnumToggleButtons
 
 ---
 

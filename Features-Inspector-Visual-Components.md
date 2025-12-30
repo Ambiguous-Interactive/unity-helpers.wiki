@@ -208,11 +208,11 @@ characterImage.Fps = 6f;  // Slow down animation
 
 > **LayeredImage in Action**
 >
-> ![LayeredImage showing multi-layer character animation compositing in real-time](.images/inspector/layered-image-animation.gif)
+> ![LayeredImage showing multi-layer character animation compositing in real-time](images/inspector/layered-image-animation.gif)
 >
 > _Character with dynamically composited layers animating at runtime_
 >
-> ![LayeredImage layer swapping demo showing layers being changed and animation updating instantly](.images/inspector/layered-image-layer-swap.gif)
+> ![LayeredImage layer swapping demo showing layers being changed and animation updating instantly](images/inspector/layered-image-layer-swap.gif)
 >
 > _Swapping equipment layers at runtime without pre-rendered sprite sheets_
 
@@ -276,15 +276,15 @@ All layers must have the same number of frames. Mixing 4-frame and 8-frame anima
 
 **Why it exists:** Unity's standard `Image` component doesn't support:
 
-- HDR colors (For bloom-Glow effects)
+- HDR colors (for bloom/glow effects)
 - Complex shape masks (beyond sprite masks)
 - Shader-based shape rendering
 
-**See full documentation:** [Editor Tools Guide - EnhancedImage](../editor-tools/editor-tools-guide.md#enhancedimage-editor)
+**See full documentation:** [Editor Tools Guide - EnhancedImage](Editor-Tools-Editor-Tools-Guide#enhancedimage-editor)
 
 > **Visual Demo**
 >
-> ![EnhancedImage HDR color intensity slider being adjusted, showing bloom effect increasing](.images/inspector/enhanced-image-hdr-bloom.gif)
+> ![EnhancedImage HDR color intensity slider being adjusted, showing bloom effect increasing](images/inspector/enhanced-image-hdr-bloom.gif)
 >
 > _HDR color values above 1.0 create bloom effects when post-processing is enabled_
 
@@ -331,9 +331,9 @@ image.shapeMask = myMaskTexture; // Black areas are transparent
 
 ## Related Documentation
 
-- [Editor Tools Guide](Editor-tools-Editor-tools-guide) - EnhancedImage editor integration
+- [Editor Tools Guide](Editor-Tools-Editor-Tools-Guide) - EnhancedImage editor integration
 - [Samples](../../../Samples~/) - Example projects for each component
-- [Math & Extensions](Utilities-Math-and-extensions) - Color utilities used internally
+- [Math & Extensions](Utilities-Math-And-Extensions) - Color utilities used internally
 
 ---
 

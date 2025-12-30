@@ -50,7 +50,7 @@ public class EntityPermissions : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WEnumToggleButtons with flag enum](.images/inspector/selection/wenum-toggle-buttons-basic.gif)
+> ![WEnumToggleButtons with flag enum](images/inspector/selection/wenum-toggle-buttons-basic.gif)
 >
 > _Flag enum permissions rendered as toggle buttons_
 
@@ -91,7 +91,7 @@ public DamageTypes resistances = DamageTypes.Fire | DamageTypes.Ice;
 
 > **Visual Reference**
 >
-> ![WEnumToggleButtons with Select All/None buttons](.images/inspector/selection/wenum-toggle-buttons-flags-select.png)
+> ![WEnumToggleButtons with Select All/None buttons](images/inspector/selection/wenum-toggle-buttons-flags-select.png)
 >
 > _Flag enum with Select All and Select None quick action buttons_
 
@@ -114,7 +114,7 @@ public WeaponType weaponType = WeaponType.Melee;
 
 > **Visual Reference**
 >
-> ![Radio-style toggle buttons](.images/inspector/selection/wenum-toggle-buttons-radio.png)
+> ![Radio-style toggle buttons](images/inspector/selection/wenum-toggle-buttons-radio.png)
 >
 > _Standard enum rendered as radio-style toggle buttons (only one active)_
 
@@ -144,7 +144,7 @@ public AllAbilities unlockedAbilities;
 
 > **Visual Reference**
 >
-> ![Paginated toggle buttons](.images/inspector/selection/wenum-toggle-buttons-pagination.gif)
+> ![Paginated toggle buttons](images/inspector/selection/wenum-toggle-buttons-pagination.gif)
 >
 > _Paginated toggle buttons with First, Previous, Next, Last navigation controls_
 
@@ -175,7 +175,7 @@ public Permissions singleColumn;
 
 > **Visual Reference**
 >
-> ![Toggle button layouts](.images/inspector/selection/wenum-toggle-buttons-layouts.png)
+> ![Toggle button layouts](images/inspector/selection/wenum-toggle-buttons-layouts.png)
 >
 > _Different column layouts: automatic, 2 columns, and single column_
 
@@ -193,7 +193,7 @@ public Permissions lightTheme;
 
 > **Visual Reference**
 >
-> ![Toggle button themes](.images/inspector/selection/wenum-toggle-buttons-themes.png)
+> ![Toggle button themes](images/inspector/selection/wenum-toggle-buttons-themes.png)
 >
 > _Toggle buttons with dark and light color themes_
 
@@ -242,7 +242,7 @@ public string difficulty = "Normal";
 
 > **Visual Reference**
 >
-> ![WValueDropDown with predefined values](.images/inspector/selection/wvalue-dropdown-basic.gif)
+> ![WValueDropDown with predefined values](images/inspector/selection/wvalue-dropdown-basic.gif)
 >
 > _Dropdown showing predefined integer, float, and string values_
 
@@ -279,11 +279,11 @@ public static class PowerUpLibrary
 ```
 
 > **Visual Reference**
-> ![Powerups in Resources](.images/inspector/selection/powerup-resources.png)
+> ![Powerups in Resources](images/inspector/selection/powerup-resources.png)
 >
 > _PowerUp definitions loaded from Resources folder_
 >
-> ![WValueDropDown provider method](.images/inspector/selection/wvalue-dropdown-provider.gif)
+> ![WValueDropDown provider method](images/inspector/selection/wvalue-dropdown-provider.gif)
 >
 > _Dropdown populated dynamically from a provider method_
 
@@ -330,7 +330,7 @@ public class WValueDropDownPrimitives : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WValueDropDown primitive types](.images/inspector/selection/wvalue-dropdown-primitives.png)
+> ![WValueDropDown primitive types](images/inspector/selection/wvalue-dropdown-primitives.png)
 >
 > _Multiple dropdowns showing all supported primitive types_
 
@@ -416,7 +416,7 @@ public class Config : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WValueDropDown with custom types](.images/inspector/selection/wvalue-dropdown-custom-type.png)
+> ![WValueDropDown with custom types](images/inspector/selection/wvalue-dropdown-custom-type.png)
 >
 > _Dropdown showing custom serializable class options using ToString() for labels_
 
@@ -460,7 +460,7 @@ public int threadCount = 4;
 
 > **Visual Reference**
 >
-> ![IntDropDown with predefined values](.images/inspector/selection/int-dropdown-basic.gif)
+> ![IntDropDown with predefined values](images/inspector/selection/int-dropdown-basic.gif)
 >
 > _Integer dropdown showing predefined frame rate options_
 
@@ -513,7 +513,7 @@ public string teamColor = "Red";
 
 > **Visual Reference**
 >
-> ![StringInList with search popup](.images/inspector/selection/string-in-list-basic.gif)
+> ![StringInList with search popup](images/inspector/selection/string-in-list-basic.gif)
 >
 > _String dropdown with an inline popup showing search bar and results_
 
@@ -588,7 +588,7 @@ When the menu contains more entries than the configured limit, clicking the fiel
 
 > **Visual Reference**
 >
-> ![StringInList search popup](.images/inspector/selection/string-in-list-search.gif)
+> ![StringInList search popup](images/inspector/selection/string-in-list-search.gif)
 >
 > _Popup window with a search box filtering results in real-time_
 
@@ -852,10 +852,10 @@ public class PerformanceSettings : MonoBehaviour
 
 ## See Also
 
-- **[Inspector Overview](inspector-overview)** - Complete inspector features overview
-- **[Inspector Grouping Attributes](inspector-grouping-attributes)** - WGroup layouts
-- **[Inspector Conditional Display](inspector-conditional-display)** - WShowIf
-- **[Inspector Settings](inspector-settings)** - Configuration reference
+- **[Inspector Overview](Inspector-Overview)** - Complete inspector features overview
+- **[Inspector Grouping Attributes](Inspector-Grouping-Attributes)** - WGroup layouts
+- **[Inspector Conditional Display](Inspector-Conditional-Display)** - WShowIf
+- **[Inspector Settings](Inspector-Settings)** - Configuration reference
 
 ---
 

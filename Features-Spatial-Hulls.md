@@ -21,7 +21,7 @@ This guide explains convex and concave hulls, when to use each, and how they dif
 
 Illustration:
 
-![Convex Hull](.images/spatial/convex-hull.svg)
+![Convex Hull](images/spatial/convex-hull.svg)
 
 ## Concave Hull
 
@@ -34,7 +34,7 @@ Illustration:
 
 Illustration:
 
-![Concave Hull](.images/spatial/concave-hull.svg)
+![Concave Hull](images/spatial/concave-hull.svg)
 
 ## Choosing Between Them
 

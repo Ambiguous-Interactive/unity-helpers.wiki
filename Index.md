@@ -10,48 +10,48 @@ Welcome to the Unity Helpers documentation. This package provides production-rea
 
 ## Quick Links
 
-- **[Getting Started](Docs/overview-Getting-started)** - Installation and first steps
-- **[Feature Index](Docs/overview-Index)** - Alphabetical list of all features
-- **[Glossary](Docs/overview-Glossary)** - Definitions and terminology
+- **[Getting Started](Overview-Getting-Started)** - Installation and first steps
+- **[Feature Index](Overview-Index)** - Alphabetical list of all features
+- **[Glossary](Overview-Glossary)** - Definitions and terminology
 - **[Changelog](CHANGELOG)** - Version history and release notes
 
 ## Feature Categories
 
 ### Inspector & Editor
 
-- [Inspector Overview](Docs/features/inspector-Inspector-overview) - Professional inspector tooling
-- [Visual Components](Docs/features/inspector-Visual-components) - Enhanced UI components
-- [Editor Tools](Docs/features/editor-tools-Editor-tools-guide) - 20+ automation tools
+- [Inspector Overview](Features-Inspector-Inspector-Overview) - Professional inspector tooling
+- [Visual Components](Features-Inspector-Visual-Components) - Enhanced UI components
+- [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide) - 20+ automation tools
 
 ### Core Systems
 
-- [Relational Components](Docs/features/relational-components-Relational-components) - Zero-boilerplate component wiring
-- [Effects System](Docs/features/effects-Effects-system) - Data-driven buffs and debuffs
-- [Serialization](Docs/features/serialization-Serialization) - Unity-aware JSON/Protobuf
+- [Relational Components](Features-Relational-Components-Relational-Components) - Zero-boilerplate component wiring
+- [Effects System](Features-Effects-Effects-System) - Data-driven buffs and debuffs
+- [Serialization](Features-Serialization-Serialization) - Unity-aware JSON/Protobuf
 
 ### Performance
 
-- [Spatial Trees 2D](Docs/features/spatial-Spatial-trees-2d-guide) - O(log n) spatial queries
-- [Data Structures](Docs/features/utilities-Data-structures) - High-performance collections
-- [Random Generators](Docs/features/utilities-Random-generators) - 10-15x faster PRNGs
+- [Spatial Trees 2D](Features-Spatial-Spatial-Trees-2d-Guide) - O(log n) spatial queries
+- [Data Structures](Features-Utilities-Data-Structures) - High-performance collections
+- [Random Generators](Features-Utilities-Random-Generators) - 10-15x faster PRNGs
 
 ### Guides
 
-- [Odin Migration Guide](Docs/guides-Odin-migration-guide) - Migrate from Odin Inspector
+- [Odin Migration Guide](Guides-Odin-Migration-Guide) - Migrate from Odin Inspector
 
 ## Performance Benchmarks
 
-- [Random Performance](Docs/performance-Random-performance)
-- [Spatial Tree 2D Performance](Docs/performance-Spatial-tree-2d-performance)
-- [Spatial Tree 3D Performance](Docs/performance-Spatial-tree-3d-performance)
-- [Relational Components Performance](Docs/performance-Relational-components-performance)
+- [Random Performance](Performance-Random-Performance)
+- [Spatial Tree 2D Performance](Performance-Spatial-Tree-2d-Performance)
+- [Spatial Tree 3D Performance](Performance-Spatial-Tree-3d-Performance)
+- [Relational Components Performance](Performance-Relational-Components-Performance)
 
 ## Project
 
-- [Contributing](Docs/project-Contributing)
-- [License](Docs/project-License)
-- [Roadmap](Docs/overview-Roadmap)
+- [Contributing](Project-Contributing)
+- [License](Project-License)
+- [Roadmap](Overview-Roadmap)
 
 ---
 
-📦 [GitHub Repository](Https://github.com/wallstop-Unity-helpers) | 🐛 [Report Issues](Https://github.com/wallstop/unity-helpers-Issues) | 📦 [OpenUPM](Https://openupm.com/packages/com.wallstop-studios.unity-helpers-)
+📦 [GitHub Repository](https://github.com/wallstop/unity-helpers) | 🐛 [Report Issues](https://github.com/wallstop/unity-helpers/issues) | 📦 [OpenUPM](https://openupm.com/packages/com.wallstop-studios.unity-helpers/)

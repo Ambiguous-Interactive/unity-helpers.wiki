@@ -5,7 +5,7 @@
 
 Visual
 
-![Singletons Lifecycle](.images/utilities/singletons/singletons-lifecycle.svg)
+![Singletons Lifecycle](images/utilities/singletons/singletons-lifecycle.svg)
 
 This package includes two lightweight, production‑ready singleton helpers that make global access patterns safe, consistent, and testable:
 
@@ -59,14 +59,14 @@ GameServices.Instance.DoThing();
 ScriptableObjectSingleton
 
 ```csharp
-[CreateAssetMenu(MenuName = "Game-Audio Settings")]
+[CreateAssetMenu(menuName = "Game/Audio Settings")]
 [ScriptableSingletonPath("Settings/Audio")] // Assets/Resources/Settings/Audio/AudioSettings.asset
 public sealed class AudioSettings : ScriptableObjectSingleton<AudioSettings>
 {
     public float masterVolume = 0.8f;
 }
 
-// Use anywhere (Asset auto‑created-Moved by the editor tool)
+// Use anywhere (asset auto‑created/moved by the editor tool)
 float vol = AudioSettings.Instance.masterVolume;
 ```
 
@@ -169,7 +169,7 @@ Notes:
 
 ## `ScriptableObjectSingleton<T>` Overview
 
-- Access via `T.Instance` (Lazy‑loads from `Resources-` using either a custom path or the type name; warns if multiple assets found and chooses the first by name).
+- Access via `T.Instance` (lazy‑loads from `Resources/` using either a custom path or the type name; warns if multiple assets found and chooses the first by name).
 - `HasInstance` indicates whether the lazy value exists and is not null.
 - Optional `[ScriptableSingletonPath("Sub/Folder")]` to control the `Resources` subfolder.
 - Editor utility auto‑creates and relocates assets: see the “ScriptableObject Singleton Creator” in the Editor Tools Guide.
@@ -250,7 +250,7 @@ Assets/
 ScriptableObject singletons excel as in‑project “databases” for content/config:
 
 - Centralize definitions (items, abilities, buffs, NPCs, localization) in one asset.
-- Build fast lookup indices (By ID/tag-Category) at load or validation time.
+- Build fast lookup indices (by ID/tag/category) at load or validation time.
 - Keep workflows simple: edit in Inspector, no runtime bootstrapping needed.
 
 Example: Items DB with indices
@@ -260,7 +260,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using WallstopStudios.UnityHelpers.Utils;
 
-[CreateAssetMenu(MenuName = "Game-Items DB")]
+[CreateAssetMenu(menuName = "Game/Items DB")]
 [ScriptableSingletonPath("DB")] // Assets/Resources/DB/ItemsDb.asset
 public sealed class ItemsDb : ScriptableObjectSingleton<ItemsDb>
 {
@@ -297,7 +297,7 @@ if (ItemsDb.TryGetById(42, out var sword)) { /* equip sword */ }
 
 Tips
 
-- The auto-creator now maintains `Assets/Resources/Wallstop Studios/Unity Helpers/ScriptableObjectSingletonMetadata.asset`, which records the exact `Resources` load path + GUID for every singleton asset. At runtime, `ScriptableObjectSingleton<T>` consults this metadata so it can call `Resources.Load("Folder/MySingleton")` directly (Or `Resources.LoadAll` scoped to `Folder-` when it needs to detect duplicates) and never falls back to `Resources.LoadAll(string.Empty)`.
+- The auto-creator now maintains `Assets/Resources/Wallstop Studios/Unity Helpers/ScriptableObjectSingletonMetadata.asset`, which records the exact `Resources` load path + GUID for every singleton asset. At runtime, `ScriptableObjectSingleton<T>` consults this metadata so it can call `Resources.Load("Folder/MySingleton")` directly (or `Resources.LoadAll` scoped to `Folder/` when it needs to detect duplicates) and never falls back to `Resources.LoadAll(string.Empty)`.
 - When metadata is missing or stale (e.g., if you deleted the metadata asset in a test project), the runtime logs a warning once per type and falls back to a bounded search (`Resources.Load<T>(typeName)` + editor-only `AssetDatabase` lookups) instead of scanning the entire `Resources` tree.
 - Keep serialized lists as your source of truth; build dictionaries at load/validate.
 - Use `[ScriptableSingletonPath]` to place the asset predictably under `Resources/`.
@@ -319,7 +319,7 @@ using UnityEngine.AddressableAssets;
 
 public enum ContentCategory { Weapon, Armor, Consumable, Quest }
 
-[CreateAssetMenu(MenuName = "Game-Content DB")]
+[CreateAssetMenu(menuName = "Game/Content DB")]
 [ScriptableSingletonPath("DB")] // Assets/Resources/DB/ContentDb.asset
 public sealed class ContentDb : ScriptableObjectSingleton<ContentDb>
 {
@@ -408,7 +408,7 @@ Use alternatives when one or more of these apply:
 - Very large datasets (tens of thousands of records or >10–20 MB serialized)
   - Prefer Addressables catalogs, binary blobs, streaming assets, or an external store; load by page or on demand.
 - Frequent live updates/patches without app updates
-  - External data sources (Remote JSON-Protobuf), Addressables content updates, or platform DBs are better suited.
+  - External data sources (remote JSON/Protobuf), Addressables content updates, or platform DBs are better suited.
 - Strong need for async/background loading or partial paging
   - Addressables + async APIs give finer loading control versus a monolithic Resources asset.
 - Cross‑team/content pipelines that generate data at build time
@@ -424,7 +424,7 @@ Use alternatives when one or more of these apply:
 
 Use this chart to pick an approach based on constraints:
 
-![Data Distribution Strategy](.images/utilities/singletons/data-distribution-decision.svg)
+![Data Distribution Strategy](images/utilities/singletons/data-distribution-decision.svg)
 
 <a id="testing-patterns"></a>
 
@@ -583,6 +583,6 @@ public void SettingsWithCustomValuesWork()
 
 ## Related Docs
 
-- Editor tool: [ScriptableObject Singleton Creator](../editor-tools/editor-tools-guide.md#scriptableobject-singleton-creator).
+- Editor tool: [ScriptableObject Singleton Creator](Editor-Tools-Editor-Tools-Guide#scriptableobject-singleton-creator).
 - Tests: `Tests/Runtime/Utils/RuntimeSingletonTests.cs` and `Tests/Editor/Utils/ScriptableObjectSingletonTests.cs`.
-- Dispatcher testing: [Unity Main Thread Dispatcher Guide](../logging/unity-main-thread-dispatcher.md#test-bootstrap-workflow).
+- Dispatcher testing: [Unity Main Thread Dispatcher Guide](Logging-Unity-Main-Thread-Dispatcher#test-bootstrap-workflow).

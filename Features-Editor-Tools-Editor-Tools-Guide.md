@@ -53,7 +53,7 @@ Comprehensive documentation for all editor wizards, windows, and automation tool
 ### Automate Setup & Maintenance
 
 - Auto-create singleton assets → [ScriptableObject Singleton Creator](#scriptableobject-singleton-creator)
-- Respond to asset changes → [Asset Change Detection](asset-change-detection)
+- Respond to asset changes → [Asset Change Detection](Asset-Change-Detection)
 - Cache attribute metadata → [Attribute Metadata Cache Generator](#attribute-metadata-cache-generator)
 - Track sprite labels → [Sprite Label Processor](#sprite-label-processor)
 - Manually trigger script recompilation → [Request Script Recompilation](#request-script-recompilation)
@@ -61,7 +61,7 @@ Comprehensive documentation for all editor wizards, windows, and automation tool
 
 ### Enhance Inspector Workflows
 
-See the **[Inspector Attributes documentation](Inspector-Inspector-overview)** for:
+See the **[Inspector Attributes documentation](Inspector-Inspector-Overview)** for:
 
 - `[WInLineEditor]` — Embed nested object inspectors inline
 - `[WShowIf]` — Conditional field visibility
@@ -84,7 +84,7 @@ See the **[Inspector Attributes documentation](Inspector-Inspector-overview)** f
 6. [Property Drawers & Attributes](#property-drawers--attributes)
 7. [Automation & Utilities](#automation--utilities)
    - [ScriptableObject Singleton Creator](#scriptableobject-singleton-creator)
-   - [Asset Change Detection](asset-change-detection)
+   - [Asset Change Detection](Asset-Change-Detection)
 8. [Quick Reference](#quick-reference)
 
 ---
@@ -126,7 +126,7 @@ See the **[Inspector Attributes documentation](Inspector-Inspector-overview)** f
 
 > **Visual Demo**
 >
-> ![Image Blur Tool showing before/after comparison as blur radius slider is adjusted](.images/editor-tools/image-blur-before-after.gif)
+> ![Image Blur Tool showing before/after comparison as blur radius slider is adjusted](images/editor-tools/image-blur-before-after.gif)
 >
 > _Adjusting blur radius from 0 to 200 pixels on a UI background texture_
 
@@ -172,7 +172,7 @@ See the **[Inspector Attributes documentation](Inspector-Inspector-overview)** f
 
 > **Visual Demo**
 >
-> ![Sprite Cropper showing original sprite with padding, then cropped result side-by-side](.images/editor-tools/sprite-cropper-comparison.gif)
+> ![Sprite Cropper showing original sprite with padding, then cropped result side-by-side](images/editor-tools/sprite-cropper-comparison.gif)
 >
 > _Before and after: transparent padding removed while preserving sprite content and pivot_
 
@@ -251,7 +251,7 @@ Generate Mip Maps: false
 
 > **Visual Reference**
 >
-> ![Texture Settings Applier window showing configuration options](.images/editor-tools/texture-settings-applier.png)
+> ![Texture Settings Applier window showing configuration options](images/editor-tools/texture-settings-applier.png)
 >
 > _Texture Settings Applier with filter mode, wrap mode, and compression options_
 
@@ -296,7 +296,7 @@ Generate Mip Maps: false
 
 > **Visual Reference**
 >
-> ![Sprite Pivot Adjuster window showing alpha-weighted pivot calculation](.images/editor-tools/sprite-pivot-adjuster.png)
+> ![Sprite Pivot Adjuster window showing alpha-weighted pivot calculation](images/editor-tools/sprite-pivot-adjuster.png)
 >
 > _Sprite Pivot Adjuster with alpha cutoff slider and directory selection_
 
@@ -337,11 +337,11 @@ Generate Mip Maps: false
 
 - Enforcing project‑wide sprite import standards
 - Fixing inconsistent PPU/pivots automatically
-- Applying different settings per folder/pattern (Via Regex-Path)
+- Applying different settings per folder/pattern (via Regex/Path)
 
 > **Visual Reference**
 >
-> ![Sprite Settings Applier window showing profile configuration](.images/editor-tools/sprite-settings-applier.png)
+> ![Sprite Settings Applier window showing profile configuration](images/editor-tools/sprite-settings-applier.png)
 >
 > _Sprite Settings Applier with profile matching modes and import settings_
 
@@ -414,7 +414,7 @@ Generate Mip Maps: false
 
 > **Visual Reference**
 >
-> ![Texture Resizer window showing resize algorithm options](.images/editor-tools/texture-resizer.png)
+> ![Texture Resizer window showing resize algorithm options](images/editor-tools/texture-resizer.png)
 >
 > _Texture Resizer with bilinear/point algorithm selection and multiplier settings_
 
@@ -503,7 +503,7 @@ Result: Max Size → 64 (matches source)
 
 > **Visual Reference**
 >
-> ![Fit Texture Size window showing fit mode options and preview](.images/editor-tools/fit-texture-size.png)
+> ![Fit Texture Size window showing fit mode options and preview](images/editor-tools/fit-texture-size.png)
 >
 > _Fit Texture Size with GrowAndShrink/GrowOnly/ShrinkOnly mode selection_
 
@@ -570,11 +570,11 @@ Result: Max Size → 64 (matches source)
 
 > **Visual Demo**
 >
-> ![Sprite Animation Editor showing animation preview playing while frames are dragged to reorder](.images/editor-tools/sprite-animation-editor-reorder.gif)
+> ![Sprite Animation Editor showing animation preview playing while frames are dragged to reorder](images/editor-tools/sprite-animation-editor-reorder.gif)
 >
 > _Drag-and-drop frame reordering with real-time preview updates_
 >
-> ![Sprite Animation Editor FPS adjustment showing animation speed changing live](.images/editor-tools/sprite-animation-editor-fps.gif)
+> ![Sprite Animation Editor FPS adjustment showing animation speed changing live](images/editor-tools/sprite-animation-editor-fps.gif)
 >
 > _Adjusting FPS slider and seeing immediate preview speed change_
 
@@ -628,7 +628,7 @@ Mage/Attack (0).png, Mage/Attack (1).png        // base: Mage_Attack, index: 0..
 2) Add one or more source folders
 3) (Optional) Set sprite filter regex to narrow matches
 4) Click “Auto‑Parse Matched Sprites into Animations”
-5) Review generated Animation Data (Set FPS-Loop per clip)
+5) Review generated Animation Data (set FPS/loop per clip)
 6) Click “Create” (Action button) to write .anim assets
 ```
 
@@ -654,7 +654,7 @@ Mage/Attack (0).png, Mage/Attack (1).png        // base: Mage_Attack, index: 0..
 
 > **Visual Demo**
 >
-> ![Animation Creator auto-parse workflow showing sprites being grouped and clips generated](.images/editor-tools/animation-creator-auto-parse.gif)
+> ![Animation Creator auto-parse workflow showing sprites being grouped and clips generated](images/editor-tools/animation-creator-auto-parse.gif)
 >
 > _One-click auto-parse: sprites grouped by naming pattern, clips generated instantly_
 
@@ -684,10 +684,10 @@ Mage/Attack (0).png, Mage/Attack (1).png        // base: Mage_Attack, index: 0..
 
 ```
 1) Open Animation Copier
-2) Select Source Path (E.g., Assets/Sprites-Animations)
-3) Select Destination Path (E.g., Assets-Animations)
+2) Select Source Path (e.g., Assets/Sprites/Animations)
+3) Select Destination Path (e.g., Assets/Animations)
 4) Click “Analyze Source & Destination”
-5) Review New/Changed/Unchanged/Orphans tabs (Filter-Sort)
+5) Review New/Changed/Unchanged/Orphans tabs (filter/sort)
 6) Choose a copy mode:
    - Copy New / Copy Changed / Copy All (optional force replace)
 7) (Optional) Dry Run to preview without writing
@@ -710,7 +710,7 @@ Mage/Attack (0).png, Mage/Attack (1).png        // base: Mage_Attack, index: 0..
 
 > **Visual Reference**
 >
-> ![Animation Copier window showing source/destination analysis](.images/editor-tools/animation-copier.png)
+> ![Animation Copier window showing source/destination analysis](images/editor-tools/animation-copier.png)
 >
 > _Animation Copier with new/changed/unchanged/orphan tabs and copy actions_
 
@@ -750,7 +750,7 @@ Mage/Attack (0).png, Mage/Attack (1).png        // base: Mage_Attack, index: 0..
 
 > **Visual Demo**
 >
-> ![Sprite Sheet Animation Creator showing drag-select across sprite thumbnails with live preview](.images/editor-tools/sprite-sheet-creator-select.gif)
+> ![Sprite Sheet Animation Creator showing drag-select across sprite thumbnails with live preview](images/editor-tools/sprite-sheet-creator-select.gif)
 >
 > _Drag-select frame ranges on sprite sheet thumbnails with instant preview playback_
 
@@ -918,7 +918,7 @@ Sprite Sources:
 - sourceFolderEntries: Define folders with regex/label filters
 
 Source Folder Entry Options:
-- folderPath: Folder to scan (Relative to Assets-)
+- folderPath: Folder to scan (relative to Assets/)
 - selectionMode: Regex | Labels | Both
 - regexes: List of regex patterns (all must match - AND logic)
 - regexAndTagLogic: How to combine regex and labels (And/Or)
@@ -1045,11 +1045,11 @@ maxTextureSize: 2048
 
 > **Visual Reference**
 >
-> ![Sprite Atlas Generator window showing regex configuration](.images/editor-tools/sprite-atlas-generator.png)
+> ![Sprite Atlas Generator window showing regex configuration](images/editor-tools/sprite-atlas-generator.png)
 >
 > _Sprite Atlas Generator with regex-based sprite selection and packing settings_
 >
-> ![Sprite Atlas Generator scan results showing sprites to add](.images/editor-tools/sprite-atlas-generator-scan.gif)
+> ![Sprite Atlas Generator scan results showing sprites to add](images/editor-tools/sprite-atlas-generator-scan.gif)
 >
 > _Scanning folders and previewing which sprites will be added to the atlas_
 
@@ -1122,11 +1122,11 @@ maxTextureSize: 2048
 
 > **Visual Reference**
 >
-> ![Prefab Checker window showing validation check options](.images/editor-tools/prefab-checker.png)
+> ![Prefab Checker window showing validation check options](images/editor-tools/prefab-checker.png)
 >
 > _Prefab Checker with configurable validation checks and folder selection_
 >
-> ![Prefab Checker results in console showing detected issues](.images/editor-tools/prefab-checker-results.png)
+> ![Prefab Checker results in console showing detected issues](images/editor-tools/prefab-checker-results.png)
 >
 > _Console output showing detected prefab issues with clickable links_
 
@@ -1138,7 +1138,7 @@ maxTextureSize: 2048
 
 **Purpose:** Detect inheritance issues and Unity lifecycle method errors across your entire C# codebase before they cause runtime bugs.
 
-**📖 Full Documentation:** [Unity Method Analyzer Guide](unity-method-analyzer)
+**📖 Full Documentation:** [Unity Method Analyzer Guide](Unity-Method-Analyzer)
 
 **Key Features:**
 
@@ -1162,7 +1162,7 @@ maxTextureSize: 2048
 
 ```
 1. Open Unity Method Analyzer
-2. Add source directories (E.g., Assets-Scripts)
+2. Add source directories (e.g., Assets/Scripts)
 3. Click "Analyze Code"
 4. Review issues grouped by file, severity, or category
 5. Double-click to navigate to problematic code
@@ -1171,7 +1171,7 @@ maxTextureSize: 2048
 
 > **Visual Demo**
 >
-> ![Unity Method Analyzer window showing detected issues](.images/editor-tools/unity-method-analyzer/analyzer-overview.png)
+> ![Unity Method Analyzer window showing detected issues](images/editor-tools/unity-method-analyzer/analyzer-overview.png)
 >
 > _The analyzer scanning a project and displaying categorized issues_
 
@@ -1411,11 +1411,11 @@ public class WInLineEditorExample : MonoBehaviour
 }
 ```
 
-**See also:** [Inspector Settings Reference](../inspector/inspector-settings.md#inline-editor-settings) for complete settings documentation.
+**See also:** [Inspector Settings Reference](Inspector-Inspector-Settings#inline-editor-settings) for complete settings documentation.
 
 > **Visual Reference**
 >
-> ![WInLineEditor showing embedded ScriptableObject inspector and expansion](.images/editor-tools/winlineeditor-expanded.gif)
+> ![WInLineEditor showing embedded ScriptableObject inspector and expansion](images/editor-tools/winlineeditor-expanded.gif)
 >
 > _WInLineEditor with embedded inspector for a ScriptableObject reference with foldout and collapse transitions_
 
@@ -1532,7 +1532,7 @@ public class SelectionModeExample : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WShowIf showing field visibility changing based on toggle](.images/editor-tools/wshowif-boolean.gif)
+> ![WShowIf showing field visibility changing based on toggle](images/editor-tools/wshowif-boolean.gif)
 >
 > _Field appears/disappears based on enum toggle state_
 
@@ -1615,7 +1615,7 @@ public class StringInListExample : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![StringInList dropdown with search and pagination](.images/editor-tools/stringinlist-dropdown.png)
+> ![StringInList dropdown with search and pagination](images/editor-tools/stringinlist-dropdown.png)
 >
 > _StringInList dropdown showing search filtering and pagination_
 
@@ -1641,7 +1641,7 @@ public class StringInListExample : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![StringInList with list field showing add/remove/reorder](.images/editor-tools/stringinlist-list.gif)
+> ![StringInList with list field showing add/remove/reorder](images/editor-tools/stringinlist-list.gif)
 >
 > _StringInList on a List field with per-element dropdowns and drag reordering_
 
@@ -1701,7 +1701,7 @@ public class IntDropDownExample : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![IntDropDown showing texture size options](.images/editor-tools/intdropdown-texturesize.gif)
+> ![IntDropDown showing texture size options](images/editor-tools/intdropdown-texturesize.gif)
 >
 > _IntDropDown for texture sizes showing power-of-two options_
 
@@ -1806,11 +1806,11 @@ public class DynamicOptions : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WValueDropDown with predefined values](.images/inspector/selection/wvalue-dropdown-basic.gif)
+> ![WValueDropDown with predefined values](images/inspector/selection/wvalue-dropdown-basic.gif)
 >
 > _WValueDropDown showing predefined integer, float, and string values_
 
-For more detailed documentation, including all constructor forms, see [Inspector Selection Attributes](../inspector/inspector-selection-attributes.md#wvaluedropdown).
+For more detailed documentation, including all constructor forms, see [Inspector Selection Attributes](Inspector-Inspector-Selection-Attributes#wvaluedropdown).
 
 ---
 
@@ -1869,11 +1869,11 @@ public class WReadOnlyExample : MonoBehaviour
 
 > **Visual Reference**
 >
-> ![WReadOnly showing grayed-out calculated value in inspector](.images/editor-tools/wreadonly-inspector.png)
+> ![WReadOnly showing grayed-out calculated value in inspector](images/editor-tools/wreadonly-inspector.png)
 >
 > _WReadOnly field showing totalHealth as a non-editable calculated value_
 
-For detailed documentation on validation attributes, see [Inspector Validation Attributes](Inspector-Inspector-validation-attributes).
+For detailed documentation on validation attributes, see [Inspector Validation Attributes](Inspector-Inspector-Validation-Attributes).
 
 ---
 
@@ -2006,14 +2006,14 @@ string[] labels = SpriteLabelCache.GetAllLabels();
 
 > **Visual Reference**
 >
-> ![Request Script Recompilation menu item](.images/editor-tools/request-recompilation.png)
+> ![Request Script Recompilation menu item](images/editor-tools/request-recompilation.png)
 >
-> ![Request Script Recompilation shortcut](.images/editor-tools/request-recompilation-shortcut.png)
+> ![Request Script Recompilation shortcut](images/editor-tools/request-recompilation-shortcut.png)
 
 **Key Features:**
 
 - One-click script recompilation
-- Customizable keyboard shortcut (Default: Ctrl-Cmd + Alt + R)
+- Customizable keyboard shortcut (default: Ctrl/Cmd + Alt + R)
 - Useful after external code generation or build processes
 - Available in Unity's Shortcut Manager under "Wallstop Studios / Request Script Compilation"
 
@@ -2045,7 +2045,7 @@ string[] labels = SpriteLabelCache.GetAllLabels();
 
 > **Visual Reference**
 >
-> ![Project Settings panel for Unity Helpers](.images/editor-tools/project-settings-unity-helpers.png)
+> ![Project Settings panel for Unity Helpers](images/editor-tools/project-settings-unity-helpers.png)
 > _Centralized configuration panel in Unity's Project Settings_
 
 **Key Settings:**
@@ -2205,11 +2205,11 @@ if (!string.IsNullOrEmpty(currentFolder))
 else
 {
     // Fallback to default location
-    AssetDatabase.CreateAsset(MyAsset, "Assets-NewGeneratedAsset.asset");
+    AssetDatabase.CreateAsset(myAsset, "Assets/NewGeneratedAsset.asset");
 }
 ```
 
-**Returns:** Asset-relative path (E.g., "Assets/Scripts-Editor") or empty string.
+**Returns:** Asset-relative path (e.g., "Assets/Scripts/Editor") or empty string.
 
 **Use Cases:**
 
@@ -2508,7 +2508,7 @@ else
 **Compilation helpers:**
 
 - Menu path: `Tools > Wallstop Studios > Unity Helpers > Request Script Compilation`
-- Shortcut: `Ctrl/Cmd + Alt + R` (Configurable via Unity’s Shortcut Manager under _Wallstop - Request Script Compilation_)
+- Shortcut: `Ctrl/Cmd + Alt + R` (configurable via Unity’s Shortcut Manager under _Wallstop / Request Script Compilation_)
 - Behavior: Forces an `AssetDatabase.Refresh` (synchronous import) before calling `CompilationPipeline.RequestScriptCompilation()` and logs whenever Unity is already compiling so scripts created outside the editor are imported immediately.
 
 ---
@@ -2585,7 +2585,7 @@ All tools are designed to work together seamlessly and follow consistent design 
 
 For questions, issues, or feature requests, please contact the Wallstop Studios team.
 
-- Integration note: The cache powers editor dropdowns and reflection shortcuts for the Effects system’s `AttributeModification.attribute` field. See [Effects System](Effects-Effects-system) for how attributes, effects, and tags fit together.
+- Integration note: The cache powers editor dropdowns and reflection shortcuts for the Effects system’s `AttributeModification.attribute` field. See [Effects System](Effects-Effects-System) for how attributes, effects, and tags fit together.
 
 ### MultiFile Selector (UI Toolkit)
 

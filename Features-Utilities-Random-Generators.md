@@ -13,7 +13,7 @@ Unity Helpers provides 15+ high-performance pseudo-random number generators (PRN
 
 ### Key Features
 
-- **10-15x faster** than `UnityEngine.Random` (See [benchmarks](../performance-Random-performance))
+- **10-15x faster** than `UnityEngine.Random` (see [benchmarks](Performance-Random-Performance))
 - **Thread-safe** access via `PRNG.Instance` (thread-local)
 - **Rich API** — vectors, colors, Gaussian distributions, weighted selection, subset sampling
 - **Seedable** — reproducible results for replays and testing
@@ -83,7 +83,7 @@ All generators implement the `IRandom` interface:
 | `UnityRandom`                 | Slow      | Fair      | Match Unity behavior               |
 | `SystemRandom`                | Very Slow | Poor      | .NET compatibility                 |
 
-For detailed benchmarks, see [Random Performance](../performance/random-performance).
+For detailed benchmarks, see [Random Performance](Performance-Random-Performance).
 
 ---
 
@@ -253,6 +253,6 @@ void Update()
 
 ## See Also
 
-- [Random Performance Benchmarks](../performance/random-performance)
-- [Math & Extensions](math-and-extensions)
-- [README - Random Generators](../../../README.md#random-number-generators)
+- [Random Performance Benchmarks](Performance-Random-Performance)
+- [Math & Extensions](Math-And-Extensions)
+- [README - Random Generators](Home#random-number-generators)

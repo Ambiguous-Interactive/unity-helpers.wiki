@@ -12,14 +12,14 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - A dynamic numeric value with a base and calculated current value
 - Current value applies all active modifications from effects
 - Used in the Effects System for stats like Health, Speed, Defense
-- See: [Effects System](Features/effects-Effects-system)
+- See: [Effects System](Features-Effects-Effects-System)
 
 ### Buffering Pattern
 
 - Reusing pre-allocated collections (List, arrays) to minimize GC allocations
 - Pass a buffer to API methods that clear and fill it with results
 - Critical for performance in hot paths (per-frame queries)
-- See: [Buffering Pattern](../../README.md#buffering-pattern)
+- See: [Buffering Pattern](Home#buffering-pattern)
 
 ### Immutable Tree
 
@@ -27,7 +27,7 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - Must be rebuilt when underlying data changes
 - Provides consistent query performance but requires full reconstruction
 - Examples: QuadTree2D, KdTree2D, RTree2D
-- See: [Spatial Trees](Features/spatial-Spatial-trees-2d-guide)
+- See: [Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)
 
 ### Odin Compatibility
 
@@ -35,28 +35,28 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - Base classes switch from MonoBehaviour → SerializedMonoBehaviour
 - Enables serialization of dictionaries, polymorphic fields, etc.
 - No code changes required - works automatically via #if ODIN_INSPECTOR
-- See: [Singletons - Odin Compatibility](../features/utilities/singletons.md#odin-compatibility)
+- See: [Singletons - Odin Compatibility](Features-Utilities-Singletons#odin-compatibility)
 
 ### Pooled Buffers
 
 - Reusable memory allocations managed by `Buffers<T>` or `WallstopArrayPool<T>`
 - Reduces GC pressure by recycling collections instead of allocating new ones
 - Use with `using` statements for automatic cleanup
-- See: [Buffering Pattern](../../README.md#buffering-pattern)
+- See: [Buffering Pattern](Home#buffering-pattern)
 
 ### Relational Components
 
 - Attributes that auto-wire component references via hierarchy traversal
 - Includes: `[SiblingComponent]`, `[ParentComponent]`, `[ChildComponent]`
 - Eliminates manual GetComponent calls
-- See: [Relational Components](Features/relational-components-Relational-components)
+- See: [Relational Components](Features-Relational-Components-Relational-Components)
 
 ### Seedable Random
 
 - Random number generator that accepts a seed value for deterministic output
 - Same seed = same sequence of random numbers
 - Essential for replay systems, networked games, procedural generation
-- See: [Random Performance](Performance-Random-performance)
+- See: [Random Performance](Performance-Random-Performance)
 
 ## Data Structures
 
@@ -65,63 +65,63 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - Array-backed binary tree maintaining min/max heap property
 - O(log n) push/pop, O(1) peek
 - Used for priority queues, pathfinding, event scheduling
-- See: [Data Structures - Heap](../features/utilities/data-structures.md#binary-heap-priority-queue)
+- See: [Data Structures - Heap](Features-Utilities-Data-Structures#binary-heap-priority-queue)
 
 ### Cyclic Buffer (Ring Buffer)
 
 - Fixed-capacity circular array with wrapping head/tail pointers
 - O(1) enqueue/dequeue at both ends
 - Overwrites oldest data when full
-- See: [Data Structures - Cyclic Buffer](../features/utilities/data-structures.md#cyclic-buffer-ring-buffer)
+- See: [Data Structures - Cyclic Buffer](Features-Utilities-Data-Structures#cyclic-buffer-ring-buffer)
 
 ### Disjoint Set (Union-Find)
 
 - Data structure tracking partitions of elements into sets
 - Near O(1) union/find operations with path compression
 - Used for connectivity, clustering, MST algorithms
-- See: [Data Structures - Disjoint Set](../features/utilities/data-structures.md#disjoint-set-union-find)
+- See: [Data Structures - Disjoint Set](Features-Utilities-Data-Structures#disjoint-set-union-find)
 
 ### KdTree (K-Dimensional Tree)
 
 - Binary tree partitioning space along alternating axes
 - Excellent for nearest neighbor queries on points
 - Balanced variant: consistent query time; Unbalanced: faster builds
-- See: [2D Spatial Trees](Features/spatial-Spatial-trees-2d-guide)
+- See: [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)
 
 ### QuadTree
 
 - Tree recursively splitting 2D space into four quadrants
 - General-purpose spatial structure for points
 - Good for range queries, broad-phase collision detection
-- See: [2D Spatial Trees](Features/spatial-Spatial-trees-2d-guide)
+- See: [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)
 
 ### RTree
 
 - Tree grouping items by minimum bounding rectangles (MBRs)
 - Optimized for objects with size/bounds
 - Excellent for bounds intersection queries
-- See: [2D Spatial Trees](Features/spatial-Spatial-trees-2d-guide)
+- See: [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)
 
 ### Sparse Set
 
 - Two arrays (sparse + dense) enabling O(1) membership checks
 - O(1) insert/remove/contains with cache-friendly dense iteration
 - Requires contiguous ID space for indices
-- See: [Data Structures - Sparse Set](../features/utilities/data-structures.md#sparse-set)
+- See: [Data Structures - Sparse Set](Features-Utilities-Data-Structures#sparse-set)
 
 ### Spatial Hash
 
 - Grid-based spatial structure with fixed cell size
 - Excellent for many moving objects uniformly distributed
 - O(1) insertion with fast approximate queries
-- See: [README - When to Use Spatial Trees](../../README.md#when-to-use-spatial-trees)
+- See: [README - When to Use Spatial Trees](Home#when-to-use-spatial-trees)
 
 ### Trie (Prefix Tree)
 
 - Tree keyed by characters for efficient prefix lookups
 - O(m) search where m = key length
 - Used for autocomplete, spell-checking, dictionary queries
-- See: [Data Structures - Trie](../features/utilities/data-structures.md#trie-prefix-tree)
+- See: [Data Structures - Trie](Features-Utilities-Data-Structures#trie-prefix-tree)
 
 ## Editor & Tools
 
@@ -131,21 +131,21 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - Eliminates runtime reflection overhead
 - Powers editor dropdowns for attribute names
 - Auto-generated on editor load
-- See: [Editor Tools - Attribute Metadata Cache](../features/editor-tools/editor-tools-guide.md#attribute-metadata-cache-generator)
+- See: [Editor Tools - Attribute Metadata Cache](Features-Editor-Tools-Editor-Tools-Guide#attribute-metadata-cache-generator)
 
 ### Property Drawer
 
 - Custom inspector rendering for serialized fields
 - Examples: `[WShowIf]`, `[StringInList]`, `[WReadOnly]`
 - Improves editor workflows with conditional display, validation, etc.
-- See: [Property Drawers](../features/editor-tools/editor-tools-guide.md#property-drawers--attributes)
+- See: [Property Drawers](Features-Editor-Tools-Editor-Tools-Guide#property-drawers--attributes)
 
 ### ScriptableObject Singleton
 
 - Global settings/data singleton backed by a Resources asset
 - Auto-created by editor tool with `[ScriptableSingletonPath]` attribute
 - Accessed via `T.Instance` pattern
-- See: [Singletons](Features/utilities-Singletons)
+- See: [Singletons](Features-Utilities-Singletons)
 
 ## Patterns & Techniques
 
@@ -154,35 +154,35 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - Polyline simplification algorithm that reduces vertex count
 - Preserves shape within epsilon tolerance
 - Used by `LineHelper.Simplify` and `SimplifyPrecise`
-- See: [Math & Extensions - Geometry](../features/utilities/math-and-extensions.md#geometry)
+- See: [Math & Extensions - Geometry](Features-Utilities-Math-And-Extensions#geometry)
 
 ### Effects Pipeline
 
 - Data-driven gameplay modification system
 - Flow: Author AttributeEffect → Apply to GameObject → Modifications + Tags + Cosmetics
 - Handles stacking, duration, removal automatically
-- See: [Effects System](Features/effects-Effects-system)
+- See: [Effects System](Features-Effects-Effects-System)
 
 ### Handle (Effect Handle)
 
 - Opaque identifier for a specific effect application instance
 - Used to remove one stack of an effect
 - Only returned for Duration/Infinite effects (Instant returns null)
-- See: [Effects System](Features/effects-Effects-system)
+- See: [Effects System](Features-Effects-Effects-System)
 
 ### Positive Modulo
 
 - Modulo operation that always returns non-negative results
 - Essential for array indices and angle normalization
 - Use `WallMath.PositiveMod` instead of `%` operator
-- See: [Math & Extensions - Numeric Helpers](../features/utilities/math-and-extensions.md#numeric-helpers)
+- See: [Math & Extensions - Numeric Helpers](Features-Utilities-Math-And-Extensions#numeric-helpers)
 
 ### Tag Handler
 
 - Component managing string tags with reference counting
 - Multiple sources can apply same tag; removed when count reaches 0
 - Used for categorical states (Stunned, Poisoned, Invulnerable)
-- See: [Effects System](Features/effects-Effects-system)
+- See: [Effects System](Features-Effects-Effects-System)
 
 ## Serialization
 
@@ -191,21 +191,21 @@ Quick reference for terms used throughout Unity Helpers documentation.
 - Compact binary serialization format from Google
 - Forward/backward compatible with schema evolution
 - Requires `[ProtoContract]` and `[ProtoMember(n)]` annotations
-- See: [Serialization - Protobuf](Features/serialization-Serialization)
+- See: [Serialization - Protobuf](Features-Serialization-Serialization)
 
 ### System.Text.Json
 
 - Modern .NET JSON serialization library
 - Unity Helpers provides custom converters for Unity types
 - Profiles: Normal, Pretty, Fast, FastPOCO
-- See: [Serialization - JSON](Features/serialization-Serialization)
+- See: [Serialization - JSON](Features-Serialization-Serialization)
 
 ### Unity Converters
 
 - Custom JSON converters for Unity engine types
 - Supports: Vector2/3/4, Vector2Int/3Int, Color/Color32/ColorBlock, Quaternion, Matrix4x4, Pose, Plane, SphericalHarmonicsL2, Bounds/BoundsInt, Rect/RectInt/RectOffset, RangeInt, Ray/Ray2D/RaycastHit, BoundingSphere, Resolution, RenderTextureDescriptor, LayerMask, Hash128, Scene, AnimationCurve, Gradient, Touch, GameObject, ParticleSystem.MinMaxCurve, ParticleSystem.MinMaxGradient, System.Type
 - Automatically included in Unity Helpers JSON options
-- See: [Serialization](Features/serialization-Serialization)
+- See: [Serialization](Features-Serialization-Serialization)
 
 ## Performance Terms
 
@@ -311,6 +311,6 @@ Universal Render Pipeline
 
 ### See Also
 
-- [Feature Index](index) - Alphabetical feature index
-- [Getting Started Guide](getting-started) - Quick start guide
-- [Main Documentation](../README) - Main documentation
+- [Feature Index](Index) - Alphabetical feature index
+- [Getting Started Guide](Getting-Started) - Quick start guide
+- [Main Documentation](Home) - Main documentation

@@ -19,11 +19,11 @@ This guide covers several foundational data structures used across the library a
 - Pros: Constant-time, cache-friendly, no reallocations at steady size.
 - Cons: Fixed capacity unless resized; must handle wrap-around.
 
-![Cyclic Buffer](.images/utilities/data-structures/cyclic-buffer.svg)
+![Cyclic Buffer](images/utilities/data-structures/cyclic-buffer.svg)
 
 When to use vs. DotNET queues
 
-- Prefer `CyclicBuffer<T>` over `Queue<T>` when you want bounded memory with O(1) push/pop at both ends and predictable behavior under backpressure (Drop-Overwrite oldest, or pop proactively).
+- Prefer `CyclicBuffer<T>` over `Queue<T>` when you want bounded memory with O(1) push/pop at both ends and predictable behavior under backpressure (drop/overwrite oldest, or pop proactively).
 - Use `Queue<T>` when you need unbounded growth without wrap semantics.
 
 API snapshot
@@ -61,14 +61,14 @@ Tips and pitfalls
 - Pros: Flexible ends; generalizes queue and stack behavior.
 - Cons: Implementation complexity for block-based layouts.
 
-![Deque](.images/utilities/data-structures/deque.svg)
+![Deque](images/utilities/data-structures/deque.svg)
 
 When to use vs `Queue<T>` / `Stack<T>`
 
 - Prefer `Deque<T>` when you need both `push_front` and `push_back` in O(1) amortized.
 - Use `Queue<T>` for simple FIFO; `Stack<T>` for LIFO only.
 
-![Queue vs Deque](.images/utilities/data-structures/deque-queue.svg)
+![Queue vs Deque](images/utilities/data-structures/deque-queue.svg)
 
 API snapshot
 
@@ -94,13 +94,13 @@ Tips
 
 ## Binary Heap (Priority Queue)
 
-- What it is: Array-backed binary tree maintaining heap-order (Min-Max).
+- What it is: Array-backed binary tree maintaining heap-order (min/max).
 - Use for: Priority queues, Dijkstra/A\*, event simulation.
 - Operations: push/pop in O(log n); peek O(1); build-heap O(n).
 - Pros: Simple; great constant factors; contiguous memory.
 - Cons: Not ideal for decrease-key unless augmented.
 
-![Heap](.images/utilities/data-structures/heap.svg)
+![Heap](images/utilities/data-structures/heap.svg)
 
 When to use vs `SortedSet<T>`
 
@@ -145,7 +145,7 @@ Tips
 - Pros: Extremely fast for bulk unions/finds; minimal memory.
 - Cons: Not suited for deletions or enumerating members without extra indexes.
 
-![Disjoint Set](.images/utilities/data-structures/disjoint-set.svg)
+![Disjoint Set](images/utilities/data-structures/disjoint-set.svg)
 
 When to use
 
@@ -188,7 +188,7 @@ Tips
 - Pros: Very fast, cache-friendly on dense array; stable indices optional.
 - Cons: Requires ID space for indices; sparse array sized by max ID.
 
-![Sparse Set](.images/utilities/data-structures/sparse-set.svg)
+![Sparse Set](images/utilities/data-structures/sparse-set.svg)
 
 When to use vs `HashSet<T>`
 
@@ -230,7 +230,7 @@ Tips
 - Pros: Predictable per-character traversal; supports prefix enumeration.
 - Cons: Memory overhead vs hash tables; compact with radix/compressed tries.
 
-![Trie](.images/utilities/data-structures/trie.svg)
+![Trie](images/utilities/data-structures/trie.svg)
 
 When to use vs dictionaries
 
@@ -269,7 +269,7 @@ Tips
 - Pros: Extremely compact; very fast bitwise operations.
 - Cons: Fixed maximum size unless dynamically extended; needs index mapping.
 
-![Bitset](.images/utilities/data-structures/bitset.svg)
+![Bitset](images/utilities/data-structures/bitset.svg)
 
 When to use vs `bool[]` / `HashSet<int>`
 
@@ -322,7 +322,7 @@ Common pitfalls
 - Disjoint Set: union/find ~O(1) amortized (with heuristics)
 - Sparse Set: insert/remove/contains O(1), iterate dense O(n_active)
 - Trie: insert/search O(m)
-- Bitset: set/test O(1), bitwise ops O(N-Word_size)
+- Bitset: set/test O(1), bitwise ops O(n/word_size)
 
 Notes on constants
 

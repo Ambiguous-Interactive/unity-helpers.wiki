@@ -33,7 +33,7 @@ Unity Helpers includes a powerful suite of inspector attributes and serializatio
 
 Control how fields are grouped and organized in the inspector:
 
-- **[WGroup & WGroupEnd](./inspector-grouping-attributes.md#wgroup--wgroupend)** - Boxed sections with optional collapse, auto-inclusion
+- **[WGroup & WGroupEnd](Inspector-Grouping-Attributes#wgroup--wgroupend)** - Boxed sections with optional collapse, auto-inclusion
 
 ```csharp
 using UnityEngine;
@@ -53,9 +53,9 @@ public class TwoWGroupExample : MonoBehaviour
 }
 ```
 
-![WGroup collapsed and expanded states](.images/inspector/wgroup-example.png)
+![WGroup collapsed and expanded states](images/inspector/wgroup-example.png)
 
-**[→ Full Guide: Inspector Grouping Attributes](inspector-grouping-attributes)**
+**[→ Full Guide: Inspector Grouping Attributes](Inspector-Grouping-Attributes)**
 
 ---
 
@@ -63,7 +63,7 @@ public class TwoWGroupExample : MonoBehaviour
 
 Edit nested objects without losing context:
 
-- **[WInLineEditor](inspector-inline-editor)** - Embed inspectors for ScriptableObjects, Materials, Textures directly below the field
+- **[WInLineEditor](Inspector-Inline-Editor)** - Embed inspectors for ScriptableObjects, Materials, Textures directly below the field
 
 ```csharp
 using UnityEngine;
@@ -83,10 +83,10 @@ public class WInLineEditorSimpleExample : MonoBehaviour
 }
 ```
 
-![WInLineEditor showing embedded ScriptableObject inspector](.images/inspector/inline-editor/simple-example.png)
-![WInLineEditor foldout expand/collapse animation](.images/inspector/inline-editor/expand-collapse.gif)
+![WInLineEditor showing embedded ScriptableObject inspector](images/inspector/inline-editor/simple-example.png)
+![WInLineEditor foldout expand/collapse animation](images/inspector/inline-editor/expand-collapse.gif)
 
-**[→ Full Guide: Inspector Inline Editor](inspector-inline-editor)**
+**[→ Full Guide: Inspector Inline Editor](Inspector-Inline-Editor)**
 
 ---
 
@@ -94,7 +94,7 @@ public class WInLineEditorSimpleExample : MonoBehaviour
 
 Expose methods as clickable buttons in the inspector:
 
-- **[WButton](inspector-button)** - One-click method execution with result history, async support, custom styling, grouping
+- **[WButton](Inspector-Button)** - One-click method execution with result history, async support, custom styling, grouping
 
 ```csharp
 using System;
@@ -144,10 +144,10 @@ public class WButtonOverviewExample : MonoBehaviour
 }
 ```
 
-![WButton examples showing void, async, and history](.images/inspector/buttons/button-overview.png)
-![WButton executing async method and result display](.images/inspector/buttons/realtime-invoke.gif)
+![WButton examples showing void, async, and history](images/inspector/buttons/button-overview.png)
+![WButton executing async method and result display](images/inspector/buttons/realtime-invoke.gif)
 
-**[→ Full Guide: Inspector Buttons](inspector-button)**
+**[→ Full Guide: Inspector Buttons](Inspector-Button)**
 
 ---
 
@@ -155,7 +155,7 @@ public class WButtonOverviewExample : MonoBehaviour
 
 Show or hide fields based on runtime values:
 
-- **[WShowIf](inspector-conditional-display)** - Visibility rules with comparison operators (Equal, GreaterThan, IsNull, etc.), inversion, stacking
+- **[WShowIf](Inspector-Conditional-Display)** - Visibility rules with comparison operators (Equal, GreaterThan, IsNull, etc.), inversion, stacking
 
 ```csharp
 using UnityEngine;
@@ -187,9 +187,9 @@ public class WShowIfExamples : MonoBehaviour
 }
 ```
 
-![WShowIf examples showing visibility based on bool, int, and enum](.images/inspector/wshowif-examples.gif)
+![WShowIf examples showing visibility based on bool, int, and enum](images/inspector/wshowif-examples.gif)
 
-**[→ Full Guide: Inspector Conditional Display](inspector-conditional-display)**
+**[→ Full Guide: Inspector Conditional Display](Inspector-Conditional-Display)**
 
 ---
 
@@ -197,10 +197,10 @@ public class WShowIfExamples : MonoBehaviour
 
 Provide designer-friendly selection controls:
 
-- **[WEnumToggleButtons](./inspector-selection-attributes.md#wenumtogglebuttons)** - Visual toggle buttons for enums and flag enums
-- **[WValueDropDown](./inspector-selection-attributes.md#wvaluedropdown)** - Generic dropdown for any type
-- **[IntDropdown](./inspector-selection-attributes.md#intdropdown)** - Integer selection from predefined values
-- **[StringInList](./inspector-selection-attributes.md#stringinlist)** - String selection with search and pagination
+- **[WEnumToggleButtons](Inspector-Selection-Attributes#wenumtogglebuttons)** - Visual toggle buttons for enums and flag enums
+- **[WValueDropDown](Inspector-Selection-Attributes#wvaluedropdown)** - Generic dropdown for any type
+- **[IntDropdown](Inspector-Selection-Attributes#intdropdown)** - Integer selection from predefined values
+- **[StringInList](Inspector-Selection-Attributes#stringinlist)** - String selection with search and pagination
 
 ```csharp
 using System.Collections.Generic;
@@ -239,9 +239,9 @@ public class WEnumToggleButtonOverview : MonoBehaviour
 }
 ```
 
-![WEnumToggleButtons, StringInList, and WValueDropDown examples](.images/inspector/buttons/enum-toggle-button-overview.gif)
+![WEnumToggleButtons, StringInList, and WValueDropDown examples](images/inspector/buttons/enum-toggle-button-overview.gif)
 
-**[→ Full Guide: Inspector Selection Attributes](inspector-selection-attributes)**
+**[→ Full Guide: Inspector Selection Attributes](Inspector-Selection-Attributes)**
 
 ---
 
@@ -249,10 +249,10 @@ public class WEnumToggleButtonOverview : MonoBehaviour
 
 Protect data integrity with validation attributes:
 
-- **[WReadOnly](./inspector-validation-attributes.md#wreadonly)** - Display fields as read-only in the inspector
-- **[WNotNull](./inspector-validation-attributes.md#wnotnull)** - Validate required references at runtime with `CheckForNulls()`
+- **[WReadOnly](Inspector-Validation-Attributes#wreadonly)** - Display fields as read-only in the inspector
+- **[WNotNull](Inspector-Validation-Attributes#wnotnull)** - Validate required references at runtime with `CheckForNulls()`
 
-**[→ Full Guide: Inspector Validation Attributes](inspector-validation-attributes)**
+**[→ Full Guide: Inspector Validation Attributes](Inspector-Validation-Attributes)**
 
 ---
 
@@ -260,15 +260,15 @@ Protect data integrity with validation attributes:
 
 Unity-friendly wrappers for complex data:
 
-- **[WGuid](../serialization/serialization-types.md#wguid)** - Immutable GUID using two longs (faster than System.Guid for Unity)
-- **[SerializableDictionary](../serialization/serialization-types.md#serializabledictionary)** - Key/value pairs with custom drawer
-- **[SerializableSet](../serialization/serialization-types.md#serializablehashset--serializablesortedset)** - HashSet and SortedSet with duplicate detection, pagination, reordering
-- **[SerializableType](../serialization/serialization-types.md#serializabletype)** - Type references that survive refactoring
-- **[SerializableNullable](../serialization/serialization-types.md#serializablenullable)** - Nullable value types
+- **[WGuid](Serialization-Serialization-Types#wguid)** - Immutable GUID using two longs (faster than System.Guid for Unity)
+- **[SerializableDictionary](Serialization-Serialization-Types#serializabledictionary)** - Key/value pairs with custom drawer
+- **[SerializableSet](Serialization-Serialization-Types#serializablehashset--serializablesortedset)** - HashSet and SortedSet with duplicate detection, pagination, reordering
+- **[SerializableType](Serialization-Serialization-Types#serializabletype)** - Type references that survive refactoring
+- **[SerializableNullable](Serialization-Serialization-Types#serializablenullable)** - Nullable value types
 
-![WGuid, dictionary, sets, types, nullables in action](.images/inspector/serialization-overview.gif)
+![WGuid, dictionary, sets, types, nullables in action](images/inspector/serialization-overview.gif)
 
-**[→ Full Guide: Serialization Types](Serialization-Serialization-types)**
+**[→ Full Guide: Serialization Types](Serialization-Serialization-Types)**
 
 ---
 
@@ -276,7 +276,7 @@ Unity-friendly wrappers for complex data:
 
 Centralized configuration for all inspector features:
 
-- **[UnityHelpersSettings](inspector-settings)** - Global settings for pagination, colors, animations, history
+- **[UnityHelpersSettings](Inspector-Settings)** - Global settings for pagination, colors, animations, history
 
 **Location:** `ProjectSettings/UnityHelpersSettings.asset`
 
@@ -284,11 +284,11 @@ Centralized configuration for all inspector features:
 
 - Pagination sizes (buttons, sets, dropdowns)
 - Button placement and history capacity
-- Color palettes for themes (Light/dark-Custom)
+- Color palettes for themes (light/dark/custom)
 - Animation speeds for foldouts and groups
 - Auto-include defaults
 
-![UnityHelpersSettings inspector showing all configuration options](.images/inspector/unity-helper-settings.png)
+![UnityHelpersSettings inspector showing all configuration options](images/inspector/unity-helper-settings.png)
 
 ```csharp
 using UnityEngine;
@@ -301,9 +301,9 @@ public class WButtonSettingsExample : MonoBehaviour
 }
 ```
 
-![Changing color palette and seeing instant update in inspector](.images/inspector/button-color-update-realtime.gif)
+![Changing color palette and seeing instant update in inspector](images/inspector/button-color-update-realtime.gif)
 
-**[→ Full Guide: Inspector Settings](inspector-settings)**
+**[→ Full Guide: Inspector Settings](Inspector-Settings)**
 
 ---
 
@@ -400,7 +400,7 @@ For individual feature examples, see the detailed guides linked above.
 
 ## Getting Started
 
-1. **Install Unity Helpers** - See [Installation Guide](../../../README.md#installation)
+1. **Install Unity Helpers** - See [Installation Guide](Home#installation)
 
 2. **Explore Examples** - Check the guides linked above
 
@@ -416,30 +416,30 @@ For individual feature examples, see the detailed guides linked above.
 
 ### Inspector Attributes
 
-- **[Inspector Grouping Attributes](inspector-grouping-attributes)** - WGroup layout control
-- **[Inspector Inline Editor](inspector-inline-editor)** - WInLineEditor for nested object editing
-- **[Inspector Buttons](inspector-button)** - WButton for method invocation
-- **[Inspector Conditional Display](inspector-conditional-display)** - WShowIf for dynamic visibility
-- **[Inspector Selection Attributes](inspector-selection-attributes)** - WEnumToggleButtons, WValueDropDown, IntDropdown, StringInList
-- **[Inspector Validation Attributes](inspector-validation-attributes)** - WReadOnly, WNotNull
+- **[Inspector Grouping Attributes](Inspector-Grouping-Attributes)** - WGroup layout control
+- **[Inspector Inline Editor](Inspector-Inline-Editor)** - WInLineEditor for nested object editing
+- **[Inspector Buttons](Inspector-Button)** - WButton for method invocation
+- **[Inspector Conditional Display](Inspector-Conditional-Display)** - WShowIf for dynamic visibility
+- **[Inspector Selection Attributes](Inspector-Selection-Attributes)** - WEnumToggleButtons, WValueDropDown, IntDropdown, StringInList
+- **[Inspector Validation Attributes](Inspector-Validation-Attributes)** - WReadOnly, WNotNull
 
 ### Serialization
 
-- **[Serialization Types](Serialization-Serialization-types)** - WGuid, SerializableDictionary, SerializableSet, SerializableType, SerializableNullable
+- **[Serialization Types](Serialization-Serialization-Types)** - WGuid, SerializableDictionary, SerializableSet, SerializableType, SerializableNullable
 
 ### Configuration
 
-- **[Inspector Settings](inspector-settings)** - UnityHelpersSettings asset reference
+- **[Inspector Settings](Inspector-Settings)** - UnityHelpersSettings asset reference
 
 ---
 
 ## See Also
 
-- **[Odin Inspector Migration Guide](../guides/odin-migration-guide)** - Step-by-step migration from Odin Inspector
-- **[Editor Tools Guide](Editor-tools-Editor-tools-guide)** - 20+ automation tools for sprites, animations, validation
-- **[Relational Components](Relational-components-Relational-components)** - Auto-wire components with attributes
-- **[Effects System](Effects-Effects-system)** - Data-driven buffs/debuffs
-- **[Main Documentation](../../README)** - Complete feature list
+- **[Odin Inspector Migration Guide](Guides-Odin-Migration-Guide)** - Step-by-step migration from Odin Inspector
+- **[Editor Tools Guide](Editor-Tools-Editor-Tools-Guide)** - 20+ automation tools for sprites, animations, validation
+- **[Relational Components](Relational-Components-Relational-Components)** - Auto-wire components with attributes
+- **[Effects System](Effects-Effects-System)** - Data-driven buffs/debuffs
+- **[Main Documentation](Home)** - Complete feature list
 
 ---
 
@@ -447,9 +447,9 @@ For individual feature examples, see the detailed guides linked above.
 
 Choose a guide based on what you want to learn first:
 
-- Want organized inspectors? → [Inspector Grouping Attributes](inspector-grouping-attributes)
-- Want method buttons? → [Inspector Buttons](inspector-button)
-- Want conditional fields? → [Inspector Conditional Display](inspector-conditional-display)
-- Want better selection controls? → [Inspector Selection Attributes](inspector-selection-attributes)
-- Want data validation? → [Inspector Validation Attributes](inspector-validation-attributes)
-- Want to serialize complex data? → [Serialization Types](Serialization-Serialization-types)
+- Want organized inspectors? → [Inspector Grouping Attributes](Inspector-Grouping-Attributes)
+- Want method buttons? → [Inspector Buttons](Inspector-Button)
+- Want conditional fields? → [Inspector Conditional Display](Inspector-Conditional-Display)
+- Want better selection controls? → [Inspector Selection Attributes](Inspector-Selection-Attributes)
+- Want data validation? → [Inspector Validation Attributes](Inspector-Validation-Attributes)
+- Want to serialize complex data? → [Serialization Types](Serialization-Serialization-Types)

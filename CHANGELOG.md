@@ -2,8 +2,8 @@
 
 All notable changes to Unity Helpers will be documented in this file.
 
-The format is based on [Keep a Changelog](Https://keepachangelog.com/en/1.1.0-),
-and this project adheres to [Semantic Versioning](Https://semver.org/spec-V2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](Https://semver.org/spec-V2.0.0
 
 ### Added
 
+- **GitHub Pages Support**: All documentation is now available via a pretty [GitHub Pages](https://wallstop.github.io/unity-helpers/)
+- **GitHub Wiki Support**: All documentation is now available via a less pretty [GitHub Wiki](https://github.com/wallstop/unity-helpers/wiki)
 - **Comprehensive Odin Inspector Attribute Support**: All Unity Helpers inspector attributes now work seamlessly with Odin Inspector's `SerializedMonoBehaviour` and `SerializedScriptableObject` types
   - **`[WButton]`**: Full support including grouping, placement, history, async methods, and parameters
   - **`[WShowIf]`**: Conditional property display based on field values, methods, or comparisons
@@ -36,7 +38,7 @@ and this project adheres to [Semantic Versioning](Https://semver.org/spec-V2.0.0
   - Added defensive null check in compilation pending evaluator to prevent silent `NullReferenceException`
   - The null evaluator scenario could occur when static field initialization failed or was corrupted during build operations without a domain reload
 
-See [the roadmap](Docs/overview-Roadmap) for details
+See [the roadmap](Overview-Roadmap) for details
 
 ## [3.0.4]
 
@@ -66,7 +68,7 @@ See [the roadmap](Docs/overview-Roadmap) for details
 
 ### Added
 
-- **llms.txt**: Added `llms.txt` file following the [llmstxt.org](Https://llmstxt.org-) specification for LLM-friendly documentation
+- **llms.txt**: Added `llms.txt` file following the [llmstxt.org](https://llmstxt.org/) specification for LLM-friendly documentation
   - Provides a structured overview of package features, APIs, and documentation links for AI assistants
   - Enables third-party LLMs to quickly understand and work with the Unity Helpers codebase
 - **Auto-Load Singleton System**: New singleton pattern with configurable lifetimes and thread-safe execution
@@ -114,7 +116,7 @@ See [the roadmap](Docs/overview-Roadmap) for details
   - Move up/down buttons for reordering collection elements
   - Add/remove buttons with improved visual styling
   - Added **Request Script Recompilation** menu item (`Tools ▸ Wallstop Studios ▸ Unity Helpers`) to manually trigger script recompilation
-  - The "Request Script Compilation" utility includes a Unity Shortcut Manager binding (Default **Ctrl-Cmd + Alt + R**) for quick access. The shortcut appears under _Wallstop Studios / Request Script Compilation_ and can be remapped like any other Unity shortcut.
+  - The "Request Script Compilation" utility includes a Unity Shortcut Manager binding (default **Ctrl/Cmd + Alt + R**) for quick access. The shortcut appears under _Wallstop Studios / Request Script Compilation_ and can be remapped like any other Unity shortcut.
   - Coroutine wait buffer defaults can now be configured under **Project Settings ▸ Wallstop Studios ▸ Unity Helpers**. The generated `Resources/WallstopStudios/UnityHelpers/UnityHelpersBufferSettings.asset` applies the selected quantization, entry caps, and LRU mode automatically on domain reload or when the player starts (unless your code overrides the values at runtime).
   - Added **Unity Method Analyzer** (`Tools ▸ Wallstop Studios ▸ Unity Helpers ▸ Unity Method Analyzer`) for detecting inheritance issues and Unity lifecycle method errors across C# codebases
 - **Random Number Generation**: Extended PRNG capabilities

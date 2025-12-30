@@ -24,19 +24,19 @@ This page explains how the 2D and 3D spatial structures compare in terms of corr
 
 Illustrations:
 
-![QuadTree2D](.images/spatial/quadtree-2d.svg)
+![QuadTree2D](images/spatial/quadtree-2d.svg)
 
-![KDTree2D](.images/spatial/kd-tree-2d.svg)
+![KDTree2D](images/spatial/kd-tree-2d.svg)
 
-![RTree2D](.images/spatial/r-tree-2d.svg)
+![RTree2D](images/spatial/r-tree-2d.svg)
 
 3D Variants
 
-![Octree3D](.images/spatial/octree-3d.svg)
+![Octree3D](images/spatial/octree-3d.svg)
 
-![KDTree3D](.images/spatial/kd-tree-3d.svg)
+![KDTree3D](images/spatial/kd-tree-3d.svg)
 
-![RTree3D](.images/spatial/r-tree-3d.svg)
+![RTree3D](images/spatial/r-tree-3d.svg)
 
 Diagram notes
 
@@ -81,14 +81,14 @@ Key reasons and scenarios:
   - Result impact: points exactly on max edges or at floating‑point limits can be included by one structure and excluded by the other in rare cases.
 
 - Range (sphere) queries
-  - Both trees use exact per‑point distance checks. However, their traversal pruning and “node fully contained in sphere” checks differ (Sphere vs AABB overlap-Containment and different numeric guards). For points close to the query radius, minor numeric differences can alter inclusion.
+  - Both trees use exact per‑point distance checks. However, their traversal pruning and “node fully contained in sphere” checks differ (sphere vs AABB overlap/containment and different numeric guards). For points close to the query radius, minor numeric differences can alter inclusion.
 
 - Balanced vs unbalanced KdTree3D
   - Balanced uses median selection; unbalanced uses quick splits by node center. Both apply equivalent per‑point checks, but leaf grouping and bounding boxes differ. Near boundary edges, leaf‑level fast paths (e.g., when a node is fully contained) can diverge, leading to differences at exact boundaries.
 
 ## 3D: RTree3D Semantics
 
-- RTree3D indexes 3D AABBs and aggregates bounding volumes upward. Queries (Box-Sphere) operate on those volumes rather than points. Expect results to differ from KdTree3D/OctTree3D in scenes where elements have size.
+- RTree3D indexes 3D AABBs and aggregates bounding volumes upward. Queries (box/sphere) operate on those volumes rather than points. Expect results to differ from KdTree3D/OctTree3D in scenes where elements have size.
 
 ## Guidance
 
@@ -99,7 +99,7 @@ Key reasons and scenarios:
 
 ## Boundary Semantics
 
-![Query Boundaries](.images/spatial/query-boundaries.svg)
+![Query Boundaries](images/spatial/query-boundaries.svg)
 
 Tips
 

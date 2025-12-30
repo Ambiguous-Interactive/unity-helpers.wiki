@@ -76,27 +76,27 @@ Jump directly to the solution you need:
 
 - Slow random number generation → [Random Generators](#1-random-in-60-seconds--beginner)
 - Too many objects to search → [Spatial Queries](#3-spatial-queries-in-60-seconds--intermediate)
-- Frame drops from allocations → [Buffering Pattern](../../README.md#buffering-pattern)
+- Frame drops from allocations → [Buffering Pattern](Home#buffering-pattern)
 
 **Workflow Issues?**
 
 - Writing too much GetComponent → [Auto Component Wiring](#2-component-wiring-in-60-seconds--beginner)
-- Manual sprite animation setup → [Editor Tools](Features/editor-tools-Editor-tools-guide)
-- Prefab validation problems → [Prefab Checker](../features/editor-tools/editor-tools-guide.md#prefab-checker)
+- Manual sprite animation setup → [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide)
+- Prefab validation problems → [Prefab Checker](Features-Editor-Tools-Editor-Tools-Guide#prefab-checker)
 
 **Architecture Issues?**
 
-- Need global settings → [Singletons](Features/utilities-Singletons)
-- Need buff/debuff system → [Effects System](Features/effects-Effects-system)
-- Need save/load system → [Serialization](Features/serialization-Serialization)
-- Migrating from Odin Inspector → [Odin Migration Guide](Guides-Odin-migration-guide)
+- Need global settings → [Singletons](Features-Utilities-Singletons)
+- Need buff/debuff system → [Effects System](Features-Effects-Effects-System)
+- Need save/load system → [Serialization](Features-Serialization-Serialization)
+- Migrating from Odin Inspector → [Odin Migration Guide](Guides-Odin-Migration-Guide)
 
 ### 📚 Path 2: "I Want to Understand Everything"
 
 Comprehensive deep-dive (best for team leads and senior developers):
 
-1. Read [Main Documentation](../README) - Full feature overview
-2. Review [Features Documentation](index) - Detailed API documentation
+1. Read [Main Documentation](Home) - Full feature overview
+2. Review [Features Documentation](Index) - Detailed API documentation
 3. Explore category-specific guides as needed
 
 ### 💡 Path 3: "I Learn Best from Examples"
@@ -112,7 +112,7 @@ See it working first, understand the theory later:
 
 ## Installation
 
-See the [Installation section](../../README.md#installation) in the main README for detailed installation instructions using:
+See the [Installation section](Home#installation) in the main README for detailed installation instructions using:
 
 - **OpenUPM** (Recommended) — Easy version management via Package Manager or CLI
 - **Git URL** — Direct from GitHub, great for CI/CD pipelines
@@ -158,7 +158,7 @@ public class LootDrop : MonoBehaviour
 > ⚠️ **Common Mistake:** Don't use `UnityEngine.Random` and `PRNG.Instance` together in the
 > same class - pick one and stick with it for consistent results.
 
-**Learn More:** [Random Performance](Performance-Random-performance)
+**Learn More:** [Random Performance](Performance-Random-Performance)
 
 ---
 
@@ -202,7 +202,7 @@ public class Player : MonoBehaviour
 > ⚠️ **Common Mistake:** Don't call `AssignRelationalComponents()` in `Update()` -
 > it should only run once during initialization (Awake/Start).
 
-**Learn More:** [Relational Components](Features/relational-components-Relational-components)
+**Learn More:** [Relational Components](Features-Relational-Components-Relational-Components)
 
 ---
 
@@ -213,8 +213,8 @@ public class Player : MonoBehaviour
   - VContainer: in `LifetimeScope.Configure`, call `builder.RegisterRelationalComponents()`.
   - Zenject/Extenject: add `RelationalComponentsInstaller` to your `SceneContext` and (optionally) enable the scene scan on initialize.
   - Reflex: attach `RelationalComponentsInstaller` alongside your `SceneScope`. The installer binds the assigner, hydrates the active scene, and can listen for additive scenes. Use `ContainerRelationalExtensions` helpers (`InjectWithRelations`, `InstantiateGameObjectWithRelations`, etc.) when spawning objects through the container.
-- Samples: [DI – VContainer](../Samples~/DI%20-%20VContainer/README), [DI – Zenject](../Samples~/DI%20-%20Zenject/README), [DI – Reflex](../Samples~/DI%20-%20Reflex/README)
-- Full guide with scenarios and testing tips: [Dependency Injection Integrations](../features/relational-components/relational-components.md#dependency-injection-integrations)
+- Samples: [DI – VContainer](Samples~-Di%20-%20vcontainer-Readme), [DI – Zenject](Samples~-Di%20-%20zenject-Readme), [DI – Reflex](Samples~-Di%20-%20reflex-Readme)
+- Full guide with scenarios and testing tips: [Dependency Injection Integrations](Features-Relational-Components-Relational-Components#dependency-injection-integrations)
 
 ### 3. Spatial Queries in 60 Seconds 🟡 Intermediate
 
@@ -256,8 +256,8 @@ public class EnemyManager : MonoBehaviour
 
 **Learn More:**
 
-- [2D Spatial Trees Guide](Features/spatial-Spatial-trees-2d-guide)
-- [Performance Benchmarks](Performance-Spatial-tree-2d-performance)
+- [2D Spatial Trees Guide](Features-Spatial-Spatial-Trees-2d-Guide)
+- [Performance Benchmarks](Performance-Spatial-Tree-2d-Performance)
 
 ---
 
@@ -268,43 +268,43 @@ Based on your needs:
 ### For Gameplay Programmers
 
 1. **Master the Effects System** - Data-driven buffs/debuffs
-   - Start: [Effects System TL;DR](../features/effects/effects-system.md#tldr--what-problem-this-solves)
+   - Start: [Effects System TL;DR](Features-Effects-Effects-System#tldr--what-problem-this-solves)
    - Why: Build status effects without writing repetitive code
 
 2. **Use Spatial Trees for AI** - Efficient awareness systems
-   - Start: [Spatial Trees 2D Guide](Features/spatial-Spatial-trees-2d-guide)
+   - Start: [Spatial Trees 2D Guide](Features-Spatial-Spatial-Trees-2d-Guide)
    - Why: Make enemy AI scale to hundreds of units
 
 3. **Learn Serialization** - Save systems and networking
-   - Start: [Serialization Guide](Features/serialization-Serialization)
+   - Start: [Serialization Guide](Features-Serialization-Serialization)
    - Why: Robust save/load with Unity types supported
 
 ### For Tools/Editor Programmers
 
 1. **Explore Editor Tools** - Automate your asset pipeline
-   - Start: [Editor Tools Guide](Features/editor-tools-Editor-tools-guide)
+   - Start: [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide)
    - Why: 20+ tools for sprites, animations, validation, and more
 
 2. **Use ScriptableObject Singletons** - Global settings management
-   - Start: [Singletons Guide](Features/utilities-Singletons)
+   - Start: [Singletons Guide](Features-Utilities-Singletons)
    - Why: Auto-created, Odin-compatible config assets
 
 3. **Master Property Drawers** - Better inspector workflows
-   - Start: [Property Drawers](../features/editor-tools/editor-tools-guide.md#property-drawers--attributes)
+   - Start: [Property Drawers](Features-Editor-Tools-Editor-Tools-Guide#property-drawers--attributes)
    - Why: Conditional fields, dropdowns, validation
 
 ### For Performance-Focused Developers
 
 1. **Study Data Structures** - Choose the right container
-   - Start: [Data Structures Guide](Features/utilities-Data-structures)
+   - Start: [Data Structures Guide](Features-Utilities-Data-Structures)
    - Why: Heaps, tries, sparse sets, and more with clear trade-offs
 
 2. **Use Advanced Math Helpers** - Avoid common pitfalls
-   - Start: [Math & Extensions](Features/utilities-Math-and-extensions)
+   - Start: [Math & Extensions](Features-Utilities-Math-And-Extensions)
    - Why: Robust modulo, geometry, color averaging, and more
 
 3. **Adopt the Buffering Pattern** - Zero-allocation queries
-   - Start: [Buffering Pattern](../../README.md#buffering-pattern)
+   - Start: [Buffering Pattern](Home#buffering-pattern)
    - Why: Stable GC even under load
 
 ---
@@ -333,9 +333,9 @@ No! Unity Helpers:
 
 ### "How do I get help?"
 
-1. Check the [Troubleshooting section](../features/relational-components/relational-components.md#troubleshooting)
+1. Check the [Troubleshooting section](Features-Relational-Components-Relational-Components#troubleshooting)
    in the relevant guide
-2. Search the [GitHub Issues](Https://github.com/wallstop/unity-helpers-Issues)
+2. Search the [GitHub Issues](https://github.com/wallstop/unity-helpers/issues)
 3. Open a new issue with code examples and error messages
 
 ### "Can I use this in commercial projects?"
@@ -351,20 +351,20 @@ Pick one feature that solves your immediate problem:
 
 | Your Need             | Start Here                                                                          | Time to Learn |
 | --------------------- | ----------------------------------------------------------------------------------- | ------------- |
-| Faster random numbers | [Random Performance](Performance-Random-performance)                          | 5 min         |
-| Auto-wire components  | [Relational Components](Features/relational-components-Relational-components) | 10 min        |
-| Spatial queries       | [2D Spatial Trees](Features/spatial-Spatial-trees-2d-guide)                   | 15 min        |
-| Buff/debuff system    | [Effects System](Features/effects-Effects-system)                             | 20 min        |
-| Save/load data        | [Serialization](Features/serialization-Serialization)                         | 20 min        |
-| Editor automation     | [Editor Tools](Features/editor-tools-Editor-tools-guide)                      | 30 min        |
-| Global settings       | [Singletons](Features/utilities-Singletons)                                   | 10 min        |
+| Faster random numbers | [Random Performance](Performance-Random-Performance)                          | 5 min         |
+| Auto-wire components  | [Relational Components](Features-Relational-Components-Relational-Components) | 10 min        |
+| Spatial queries       | [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)                   | 15 min        |
+| Buff/debuff system    | [Effects System](Features-Effects-Effects-System)                             | 20 min        |
+| Save/load data        | [Serialization](Features-Serialization-Serialization)                         | 20 min        |
+| Editor automation     | [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide)                      | 30 min        |
+| Global settings       | [Singletons](Features-Utilities-Singletons)                                   | 10 min        |
 
 ---
 
-**Ready to dive deeper?** Return to the [main README](../README) for the complete feature list.
+**Ready to dive deeper?** Return to the [main README](Home) for the complete feature list.
 
 **Building something cool?** We'd love to hear about it! Share your experience by opening an
-[issue](Https://github.com/wallstop/unity-helpers-Issues).
+[issue](https://github.com/wallstop/unity-helpers/issues).
 
 ---
 
@@ -372,22 +372,22 @@ Pick one feature that solves your immediate problem:
 
 **Core Guides:**
 
-- [Main README](../README) - Complete feature overview
-- [Feature Index](index) - Alphabetical reference
-- [Glossary](glossary) - Term definitions
-- [Odin Migration Guide](Guides-Odin-migration-guide) - Migrate from Odin Inspector
+- [Main README](Home) - Complete feature overview
+- [Feature Index](Index) - Alphabetical reference
+- [Glossary](Glossary) - Term definitions
+- [Odin Migration Guide](Guides-Odin-Migration-Guide) - Migrate from Odin Inspector
 
 **Deep Dives:**
 
-- [Relational Components](Features/relational-components-Relational-components) - Auto-wiring guide
-- [Effects System](Features/effects-Effects-system) - Buff/debuff system
-- [Spatial Trees 2D](Features/spatial-Spatial-trees-2d-guide) - Fast spatial queries
-- [Serialization](Features/serialization-Serialization) - Save systems and networking
-- [Editor Tools](Features/editor-tools-Editor-tools-guide) - Asset pipeline automation
+- [Relational Components](Features-Relational-Components-Relational-Components) - Auto-wiring guide
+- [Effects System](Features-Effects-Effects-System) - Buff/debuff system
+- [Spatial Trees 2D](Features-Spatial-Spatial-Trees-2d-Guide) - Fast spatial queries
+- [Serialization](Features-Serialization-Serialization) - Save systems and networking
+- [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide) - Asset pipeline automation
 
 **DI Integration:**
 
-- [VContainer Sample](../Samples~/DI%20-%20VContainer/README) - VContainer integration guide
-- [Zenject Sample](../Samples~/DI%20-%20Zenject/README) - Zenject integration guide
+- [VContainer Sample](Samples~-Di%20-%20vcontainer-Readme) - VContainer integration guide
+- [Zenject Sample](Samples~-Di%20-%20zenject-Readme) - Zenject integration guide
 
-**Need help?** [Open an issue](Https://github.com/wallstop/unity-helpers-Issues) or check [Troubleshooting](../features/relational-components/relational-components.md#troubleshooting)
+**Need help?** [Open an issue](https://github.com/wallstop/unity-helpers/issues) or check [Troubleshooting](Features-Relational-Components-Relational-Components#troubleshooting)

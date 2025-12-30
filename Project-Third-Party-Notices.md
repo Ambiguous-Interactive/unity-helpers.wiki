@@ -8,15 +8,15 @@ This package contains third-party software components governed by the license(s)
 ### protobuf-net
 
 - Description: .NET runtime/library for Protocol Buffers serialization by Marc Gravell.
-- Upstream: [GitHub repository](Https://github.com/protobuf-net-Protobuf-net)
+- Upstream: [GitHub repository](https://github.com/protobuf-net/protobuf-net)
 - License: Apache License 2.0
-- License URL: [Apache License 2.0](Https://www.apache.org/licenses-LICENSE-2.0)
+- License URL: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 - Notes: Uses attributes such as [ProtoContract]/[ProtoMember] and runtime `ProtoBuf.Serializer`.
 
 ### 7-Zip LZMA SDK
 
-- Description: LZMA compression/decompression implementation (Encoder-Decoder) used via `SevenZip.Compression.LZMA`.
-- Upstream: [7-Zip LZMA SDK](Https://www.7-zip.org-Sdk.html)
+- Description: LZMA compression/decompression implementation (encoder/decoder) used via `SevenZip.Compression.LZMA`.
+- Upstream: [7-Zip LZMA SDK](https://www.7-zip.org/sdk.html)
 - License: Public Domain (per 7-Zip LZMA SDK)
 - Notes: Integrated sources under `Runtime/Utils/SevenZip/Compress/LZMA`.
 
@@ -25,17 +25,17 @@ This package contains third-party software components governed by the license(s)
 ### Unity-Serializable-Dictionary
 
 - Description: Serializable dictionary implementation enabling Unity serialization of generic dictionaries.
-- Upstream: [GitHub repository](Https://github.com/JDSherbert-Unity-Serializable-Dictionary)
+- Upstream: [GitHub repository](https://github.com/JDSherbert/Unity-Serializable-Dictionary)
 - License: MIT License
-- License URL: [MIT License](Https://opensource.org/licenses-MIT)
+- License URL: [MIT License](https://opensource.org/licenses/MIT)
 - Notes: Adapted naming and serialization cache handling to align with Wallstop Studios Unity Helpers conventions.
 
 ### Unity Editor Toolbox (Inline Editor)
 
 - Description: Inline inspector drawer inspiration for editing object references in-place.
-- Upstream: [GitHub repository](Https://github.com/arimger-Unity-Editor-Toolbox)
+- Upstream: [GitHub repository](https://github.com/arimger/Unity-Editor-Toolbox)
 - License: MIT License
-- License URL: [MIT License](Https://opensource.org/licenses-MIT)
+- License URL: [MIT License](https://opensource.org/licenses/MIT)
 - Notes: Portions of `WInLineEditorDrawer` build upon concepts from the toolbox's InlineEditor drawer implementation.
 
 ## Sorting Algorithms
@@ -46,7 +46,7 @@ The following sorting algorithm implementations in `Runtime/Core/Extension/IList
 
 - Description: Hybrid sorting algorithm combining quicksort with insertion sort and heapsort fallback.
 - Author: Orson Peters
-- Upstream: [GitHub repository](Https://github.com/orlp-Pdqsort)
+- Upstream: [GitHub repository](https://github.com/orlp/pdqsort)
 - License: zlib License
 - Notes: C# adaptation retaining pattern-detection heuristics while operating on `IList<T>`.
 
@@ -54,7 +54,7 @@ The following sorting algorithm implementations in `Runtime/Core/Extension/IList
 
 - Description: Block merge sort algorithm achieving stable O(n log n) sorting with O(1) extra space.
 - Author: Mrrl (Andrey Astrelin)
-- Upstream: [GitHub repository](Https://github.com/Mrrl-GrailSort)
+- Upstream: [GitHub repository](https://github.com/Mrrl/GrailSort)
 - License: MIT License
 - Notes: Adaptation uses pooled buffers instead of manual block buffers while keeping stability.
 
@@ -62,7 +62,7 @@ The following sorting algorithm implementations in `Runtime/Core/Extension/IList
 
 - Description: In-place stable merge sort using block rearrangement.
 - Author: Mike McFadden (BonzaiThePenguin)
-- Upstream: [GitHub repository](Https://github.com/BonzaiThePenguin-WikiSort)
+- Upstream: [GitHub repository](https://github.com/BonzaiThePenguin/WikiSort)
 - License: Public Domain
 - Notes: Adaptation uses a pooled full-size buffer for simplicity.
 
@@ -70,7 +70,7 @@ The following sorting algorithm implementations in `Runtime/Core/Extension/IList
 
 - Description: Adaptive mergesort leveraging natural runs with optimal merge scheduling.
 - Authors: J. Ian Munro and Sebastian Wild
-- Upstream: [arXiv paper](Https://arxiv.org/abs-1805.04154)
+- Upstream: [arXiv paper](https://arxiv.org/abs/1805.04154)
 - License: CC BY 4.0 (paper); algorithm is public domain
 - Notes: Implementation detects runs and merges them with pooled buffers.
 
@@ -78,7 +78,7 @@ The following sorting algorithm implementations in `Runtime/Core/Extension/IList
 
 - Description: Modern high-performance sorting algorithms from the sort-research-rs project.
 - Authors: Orson Peters, Lukas Bergdoll (Voultapher)
-- Upstream: [GitHub repository](Https://github.com/Voultapher-Sort-research-rs)
+- Upstream: [GitHub repository](https://github.com/Voultapher/sort-research-rs)
 - License: Apache License 2.0 / MIT License (dual-licensed)
 - Notes: C# adaptations of Glidesort (stable galloping merges), Fluxsort (dual-pivot quicksort), and Ipnsort (introspective quicksort with median-of-medians).
 
@@ -86,7 +86,7 @@ The following sorting algorithm implementations in `Runtime/Core/Extension/IList
 
 - Description: In-place parallel super scalar samplesort.
 - Authors: Michael Axtmann, Sascha Witt, Daniel Ferizovic, Peter Sanders
-- Upstream: [arXiv paper](Https://arxiv.org/abs-1705.02257)
+- Upstream: [arXiv paper](https://arxiv.org/abs/1705.02257)
 - License: Academic paper; algorithm concepts are freely implementable
 - Notes: Single-threaded C# adaptation with multiway partitioning.
 
@@ -98,8 +98,8 @@ The following PRNG implementations in `Runtime/Core/Random/` are adapted from or
 
 - Description: Permuted Congruential Generator family of PRNGs with excellent statistical properties.
 - Author: Melissa O'Neill
-- Upstream: [PCG Random website](Https://www.pcg-random.org-)
-- Paper: [PCG: A Family of Simple Fast Space-Efficient Statistically Good Algorithms for Random Number Generation](Https://www.pcg-random.org-Paper.html)
+- Upstream: [PCG Random website](https://www.pcg-random.org/)
+- Paper: [PCG: A Family of Simple Fast Space-Efficient Statistically Good Algorithms for Random Number Generation](https://www.pcg-random.org/paper.html)
 - License: Apache License 2.0
 - Notes: Implementation based on the reference PCG Random.
 
@@ -107,7 +107,7 @@ The following PRNG implementations in `Runtime/Core/Random/` are adapted from or
 
 - Description: Fast, high-quality PRNGs with small state.
 - Authors: David Blackman, Sebastiano Vigna
-- Upstream: [xoshiro/xoroshiro website](Http://xoshiro.di.unimi.it-)
+- Upstream: [xoshiro/xoroshiro website](http://xoshiro.di.unimi.it/)
 - License: CC0 1.0 Universal (Public Domain)
 - Notes: Implements xoroshiro128\*\* and SplitMix64 variants.
 
@@ -115,7 +115,7 @@ The following PRNG implementations in `Runtime/Core/Random/` are adapted from or
 
 - Description: Rotate-multiply PRNG family optimized for modern CPUs.
 - Authors: Mark A. Overton
-- Upstream: [ROMU website (archived)](Https://web.archive.org/web/20240101000000*/https://romu-random.org-)
+- Upstream: [ROMU website (archived)](https://web.archive.org/web/20240101000000*/https://romu-random.org/)
 - License: CC0 1.0 Universal (Public Domain)
 - Notes: Implements the RomuDuo variant with two 64-bit state words.
 
@@ -123,9 +123,9 @@ The following PRNG implementations in `Runtime/Core/Random/` are adapted from or
 
 - Description: Fast PRNG based on the wyhash hash function.
 - Author: Wang Yi
-- Upstream: [GitHub repository](Https://github.com/wangyi-fudan-Wyhash)
+- Upstream: [GitHub repository](https://github.com/wangyi-fudan/wyhash)
 - License: The Unlicense (Public Domain)
-- .NET Reference: [cocowalla/wyhash-dotnet](Https://github.com/cocowalla-Wyhash-dotnet) (MIT License)
+- .NET Reference: [cocowalla/wyhash-dotnet](https://github.com/cocowalla/wyhash-dotnet) (MIT License)
 - Notes: Implementation references the cocowalla .NET port.
 
 ### Will Stafford Parsons Algorithms
@@ -149,22 +149,22 @@ The following algorithms are based on well-known academic work and are implement
 
 ### Sorting Algorithms
 
-- **TimSort**: Hybrid stable sort by Tim Peters (Python) and OpenJDK. [Python description](Https://bugs.python.org/file4451-Timsort.txt)
+- **TimSort**: Hybrid stable sort by Tim Peters (Python) and OpenJDK. [Python description](https://bugs.python.org/file4451/timsort.txt)
 - **SmoothSort**: Heap-based adaptive sort by Edsger Dijkstra. Further analysis by Stefan Edelkamp and Armin Wegener.
-- **JesseSort**: Dual-patience sort hybrid by Jesse Michel. [GitHub](Https://github.com/lewj85-Jessesort)
-- **greeNsort**: Symmetric mergesort by Jens Oehlschlegel. [Website](Https:/-Www.greensort.org)
-- **Ska Sort**: Branch-friendly dual-pivot quicksort by Malte Skarupke. [Blog post](Https://probablydance.com/2016/12/27/i-wrote-a-faster-sorting-algorithm-)
+- **JesseSort**: Dual-patience sort hybrid by Jesse Michel. [GitHub](https://github.com/lewj85/jessesort)
+- **greeNsort**: Symmetric mergesort by Jens Oehlschlegel. [Website](https://www.greensort.org)
+- **Ska Sort**: Branch-friendly dual-pivot quicksort by Malte Skarupke. [Blog post](https://probablydance.com/2016/12/27/i-wrote-a-faster-sorting-algorithm/)
 - **PowerSort+**: Enhanced run-priority mergesort by Sebastian Wild and Martin Nebel.
 
 ### Random Number Generators
 
-- **XorShift**: Classic PRNG by George Marsaglia (2003). [Paper](Https://www.jstatsoft.org/article/view-V008i14)
+- **XorShift**: Classic PRNG by George Marsaglia (2003). [Paper](https://www.jstatsoft.org/article/view/v008i14)
 - **Linear Congruential Generator**: Park-Miller variant (1988). "Random Number Generators: Good Ones Are Hard to Find" Communications of the ACM 31(10):1192-1201
-- **Squirrel Noise**: Hash-based noise function by Squirrel Eiserloh. [GDC Talk](Https://youtu.be-LWFzPP8ZbdU?t=2673)
+- **Squirrel Noise**: Hash-based noise function by Squirrel Eiserloh. [GDC Talk](https://youtu.be/LWFzPP8ZbdU?t=2673)
 
 ## Additional Notes
 
-- System.Text.Json and other .NET BCL components are used as part of the .NET runtime and are subject to their respective licenses (E.g., MIT for dotnet-Runtime). No vendored sources from these components are included in this repository.
+- System.Text.Json and other .NET BCL components are used as part of the .NET runtime and are subject to their respective licenses (e.g., MIT for dotnet/runtime). No vendored sources from these components are included in this repository.
 
 ## Full License Texts
 

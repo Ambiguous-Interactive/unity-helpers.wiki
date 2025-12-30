@@ -85,7 +85,7 @@ Notes
 
 - These trees are immutable: rebuild when positions/bounds change significantly.
 - For lots of moving points, consider `SpatialHash2D` for broad‑phase.
-- See [Spatial Tree Semantics](spatial-tree-semantics) for boundary behavior and edge cases.
+- See [Spatial Tree Semantics](Spatial-Tree-Semantics) for boundary behavior and edge cases.
 
 ---
 
@@ -180,7 +180,7 @@ void Update()
 }
 ```
 
-See [Buffering Pattern](../../../README.md#buffering-pattern) for the complete guide and [Pooling Utilities](../../../README.md#pooling-utilities) for more pooling options.
+See [Buffering Pattern](Home#buffering-pattern) for the complete guide and [Pooling Utilities](Home#pooling-utilities) for more pooling options.
 
 ## Structures
 
@@ -191,16 +191,16 @@ See [Buffering Pattern](../../../README.md#buffering-pattern) for the complete g
 - Pros: Simple structure; predictable performance; incremental updates straightforward.
 - Cons: Data hotspots deepen local trees; nearest neighbors slower than KDTree.
 
-Diagram: ![QuadTree2D](.images/spatial/quadtree-2d.svg)
+Diagram: ![QuadTree2D](images/spatial/quadtree-2d.svg)
 
 ### KDTree2D
 
-- Partition: Alternating axis-aligned splits (X-Y), often median-balanced.
+- Partition: Alternating axis-aligned splits (x/y), often median-balanced.
 - Use for: Nearest neighbor, k-NN, range queries on points.
 - Pros: Strong NN performance; balanced variant gives consistent query time.
 - Cons: Costly to maintain under heavy churn; unbalanced variant can degrade.
 
-Diagram: ![KDTree2D](.images/spatial/kd-tree-2d.svg)
+Diagram: ![KDTree2D](images/spatial/kd-tree-2d.svg)
 
 ### RTree2D
 
@@ -209,7 +209,7 @@ Diagram: ![KDTree2D](.images/spatial/kd-tree-2d.svg)
 - Pros: Great for large bounds queries; matches bounds semantics.
 - Cons: Overlapping MBRs can increase node visits; not optimal for point NN.
 
-Diagram: ![RTree2D](.images/spatial/r-tree-2d.svg)
+Diagram: ![RTree2D](images/spatial/r-tree-2d.svg)
 
 ## Choosing a Structure
 
@@ -250,7 +250,7 @@ START: Do your objects move frequently?
 - **Nearest neighbors on static points:** KDTree2D (Balanced)
 - **Fast builds with good-enough queries:** KDTree2D (Unbalanced)
 - **Objects with area; bounds queries primary:** RTree2D
-- **Very frequent movement (every frame):** SpatialHash2D (See [README](../../..-README.md#when-to-use-spatial-trees))
+- **Very frequent movement (every frame):** SpatialHash2D (see [README](Home#when-to-use-spatial-trees))
 
 ## Query Semantics
 
@@ -260,5 +260,5 @@ START: Do your objects move frequently?
 
 For deeper details, performance data, and diagrams, see:
 
-- [2D Performance Benchmarks](../performance/spatial-tree-2d-performance)
-- [Spatial Tree Semantics](spatial-tree-semantics)
+- [2D Performance Benchmarks](Performance-Spatial-Tree-2d-Performance)
+- [Spatial Tree Semantics](Spatial-Tree-Semantics)

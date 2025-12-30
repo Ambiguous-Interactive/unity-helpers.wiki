@@ -3,7 +3,7 @@
 
 # Unity Helpers Roadmap
 
-This roadmap outlines planned enhancements to Unity Helpers. All "Currently shipping" features are production-ready and available now. See the main [README](../README) for current capabilities.
+This roadmap outlines planned enhancements to Unity Helpers. All "Currently shipping" features are production-ready and available now. See the main [README](Home) for current capabilities.
 
 ## 1. Comprehensive Inspector Tooling
 
@@ -19,7 +19,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 2. Expanded Editor Tooling
 
-**Currently shipping:** Animation Creator, Sprite Sheet Animation Creator, Animation Event Editor, plus 20+ sprite/texture/prefab utilities. See [Editor Tools Guide](Features/editor-tools-Editor-tools-guide) for full list.
+**Currently shipping:** Animation Creator, Sprite Sheet Animation Creator, Animation Event Editor, plus 20+ sprite/texture/prefab utilities. See [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide) for full list.
 
 **Next up:**
 
@@ -30,7 +30,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 3. Advanced Random & Statistical Testing
 
-**Currently shipping:** 15+ high-quality RNG implementations (IllusionFlow, PcgRandom, XoroShiro, SplitMix64, RomuDuo, FlurryBurst, PhotonSpin, etc.) with extensive `IRandom` API. See [Random Performance](Performance-Random-performance).
+**Currently shipping:** 15+ high-quality RNG implementations (IllusionFlow, PcgRandom, XoroShiro, SplitMix64, RomuDuo, FlurryBurst, PhotonSpin, etc.) with extensive `IRandom` API. See [Random Performance](Performance-Random-Performance).
 
 **Next up:**
 
@@ -41,7 +41,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 4. Enhanced Spatial Trees
 
-**Currently shipping:** Production 2D trees (QuadTree2D, KdTree2D, RTree2D, SpatialHash2D) and experimental 3D variants (OctTree3D, KdTree3D, RTree3D, SpatialHash3D). See [2D Performance](Performance-Spatial-tree-2d-performance) and [3D Performance](Performance-Spatial-tree-3d-performance).
+**Currently shipping:** Production 2D trees (QuadTree2D, KdTree2D, RTree2D, SpatialHash2D) and experimental 3D variants (OctTree3D, KdTree3D, RTree3D, SpatialHash3D). See [2D Performance](Performance-Spatial-Tree-2d-Performance) and [3D Performance](Performance-Spatial-Tree-3d-Performance).
 
 **Next up:**
 
@@ -63,7 +63,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 6. Utility Expansion
 
-**Currently shipping:** Extensive utilities covering pooling (Buffers, array pools), singleton patterns, animation helpers, sprite utilities, compression, math extensions, and more. See [Helper Utilities](Features/utilities-Helper-utilities).
+**Currently shipping:** Extensive utilities covering pooling (Buffers, array pools), singleton patterns, animation helpers, sprite utilities, compression, math extensions, and more. See [Helper Utilities](Features-Utilities-Helper-Utilities).
 
 **Next up:**
 
@@ -73,7 +73,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 7. Performance Program
 
-**Currently shipping:** Comprehensive benchmarks for random generators, spatial trees, reflection helpers, and IList sorting. See [Random Performance](Performance-Random-performance), [Spatial Tree Performance](Performance-Spatial-tree-2d-performance), and [Reflection Performance](Performance-Reflection-performance).
+**Currently shipping:** Comprehensive benchmarks for random generators, spatial trees, reflection helpers, and IList sorting. See [Random Performance](Performance-Random-Performance), [Spatial Tree Performance](Performance-Spatial-Tree-2d-Performance), and [Reflection Performance](Performance-Reflection-Performance).
 
 **Next up:**
 
@@ -84,7 +84,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 8. Attribute & Tag System Evolution
 
-**Currently shipping:** Data-driven effects system with attributes, tags, effect stacks, and metadata caches. ScriptableObject-driven effect authoring with cosmetics and duration management. See [Effects System](Features/effects-Effects-system).
+**Currently shipping:** Data-driven effects system with attributes, tags, effect stacks, and metadata caches. ScriptableObject-driven effect authoring with cosmetics and duration management. See [Effects System](Features-Effects-Effects-System).
 
 **Next up:**
 
@@ -94,7 +94,7 @@ This roadmap outlines planned enhancements to Unity Helpers. All "Currently ship
 
 ## 9. Relational Component Enhancements
 
-**Currently shipping:** Component auto-wiring attributes (SiblingComponent, ParentComponent, ChildComponent) with DI integrations for VContainer, Zenject, and Reflex. See [Relational Components](Features/relational-components-Relational-components).
+**Currently shipping:** Component auto-wiring attributes (SiblingComponent, ParentComponent, ChildComponent) with DI integrations for VContainer, Zenject, and Reflex. See [Relational Components](Features-Relational-Components-Relational-Components).
 
 **Next up:**
 

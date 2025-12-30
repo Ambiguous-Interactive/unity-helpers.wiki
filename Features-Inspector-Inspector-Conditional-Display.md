@@ -38,7 +38,7 @@ public class WeaponConfig : MonoBehaviour
 }
 ```
 
-![Toggling isRanged checkbox and fields appearing/disappearing](.images/inspector/conditional/basic-conditional-usage.gif)
+![Toggling isRanged checkbox and fields appearing/disappearing](images/inspector/conditional/basic-conditional-usage.gif)
 
 ---
 
@@ -89,7 +89,7 @@ public int ammoCapacity = 30;
 public float castTime = 1f;  // Visible for Ranged or Magic
 ```
 
-![Enum dropdown changing and different fields appearing](.images/inspector/conditional/slightly-advanced-conditional-usage.gif)
+![Enum dropdown changing and different fields appearing](images/inspector/conditional/slightly-advanced-conditional-usage.gif)
 
 ---
 
@@ -111,7 +111,7 @@ public Ability ultimateAbility;
 public string tutorialMessage = "Level up to unlock abilities";
 ```
 
-![Level slider showing fields appearing at different thresholds](.images/inspector/conditional/player-level-filter.gif)
+![Level slider showing fields appearing at different thresholds](images/inspector/conditional/player-level-filter.gif)
 
 ---
 
@@ -127,7 +127,7 @@ public int spawnCount = 1;
 public string warningMessage = "Assign a prefab to spawn!";
 ```
 
-![Assigning prefab and spawn count field appearing](.images/inspector/conditional/null-checks.gif)
+![Assigning prefab and spawn count field appearing](images/inspector/conditional/null-checks.gif)
 
 ---
 
@@ -432,7 +432,7 @@ public class Weapon : MonoBehaviour
 }
 ```
 
-![Switching weapon types and seeing different fields](.images/inspector/conditional/weapon-switching.gif)
+![Switching weapon types and seeing different fields](images/inspector/conditional/weapon-switching.gif)
 
 ---
 
@@ -599,10 +599,10 @@ public float myField;
 
 ## See Also
 
-- **[Inspector Overview](inspector-overview)** - Complete inspector features overview
-- **[Inspector Grouping Attributes](inspector-grouping-attributes)** - WGroup layouts
-- **[Inspector Selection Attributes](inspector-selection-attributes)** - Dropdowns and toggles
-- **[Editor Tools Guide](Editor-tools-Editor-tools-guide)** - Other editor utilities
+- **[Inspector Overview](Inspector-Overview)** - Complete inspector features overview
+- **[Inspector Grouping Attributes](Inspector-Grouping-Attributes)** - WGroup layouts
+- **[Inspector Selection Attributes](Inspector-Selection-Attributes)** - Dropdowns and toggles
+- **[Editor Tools Guide](Editor-Tools-Editor-Tools-Guide)** - Other editor utilities
 
 ---
 

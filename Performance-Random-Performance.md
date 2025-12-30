@@ -13,7 +13,7 @@
   <thead>
     <tr>
       <th align="left">Random</th>
-      <th align="right">NextUint (Ops-S)</th>
+      <th align="right">NextUint (ops/s)</th>
       <th align="left">Speed</th>
       <th align="left">Quality</th>
       <th align="left">Notes</th>

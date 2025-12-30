@@ -3,7 +3,7 @@
 
 # llms.txt - LLM-Friendly Documentation
 
-Unity Helpers includes an `llms.txt` file following the [llmstxt.org](Https://llmstxt.org-) specification. This file provides structured, LLM-optimized documentation that enables AI assistants to quickly understand and work with the package.
+Unity Helpers includes an `llms.txt` file following the [llmstxt.org](https://llmstxt.org/) specification. This file provides structured, LLM-optimized documentation that enables AI assistants to quickly understand and work with the package.
 
 ## What is llms.txt?
 
@@ -42,12 +42,12 @@ AI assistants and LLM-powered tools can:
 
 If you're an AI assistant working with this repository, you can also reference:
 
-- [AI Agent Guidelines](../.llm/context) - Comprehensive guidelines for AI agents
+- [AI Agent Guidelines](.llm-Context) - Comprehensive guidelines for AI agents
 
 This file provides additional context about coding style, testing patterns, and repository-specific conventions.
 
 ## Related
 
-- [llmstxt.org Specification](Https://llmstxt.org-) - The official llms.txt specification
+- [llmstxt.org Specification](https://llmstxt.org/) - The official llms.txt specification
 - [Feature Index](Overview-Index) - Complete A-Z index of Unity Helpers features
-- [Getting Started Guide](Overview-Getting-started) - Quick start for new users
+- [Getting Started Guide](Overview-Getting-Started) - Quick start for new users

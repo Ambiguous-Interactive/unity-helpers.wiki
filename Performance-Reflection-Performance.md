@@ -17,7 +17,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Boxed Access (object)
 
-| Scenario                       | Helper (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | System.Reflection (ops/sec) | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------- |
 | Instance Field Get (boxed)     | 20.08M           | 7.11M                       | 2.83x                 |
 | Instance Field Set (boxed)     | 21.69M           | 5.37M                       | 4.04x                 |
@@ -33,7 +33,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Typed Access (no boxing)
 
-| Scenario                       | Helper (Ops-Sec) | Baseline Delegate (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Delegate | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | Baseline Delegate (ops/sec) | System.Reflection (ops/sec) | Speedup vs Delegate | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------------- | ------------------- | --------------------- |
 | Instance Field Get (typed)     | 663.86M          | 671.11M                     | 7.11M                       | 0.99x               | 93.40x                |
 | Instance Field Set (typed)     | 652.31M          | 707.21M                     | 5.37M                       | 0.92x               | 121.48x               |
@@ -50,7 +50,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Boxed Access (object)
 
-| Scenario                       | Helper (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | System.Reflection (ops/sec) | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------- |
 | Instance Field Get (boxed)     | 3.51M            | 1.25M                       | 2.81x                 |
 | Instance Field Set (boxed)     | 7.65M            | 5.42M                       | 1.41x                 |
@@ -66,7 +66,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Typed Access (no boxing)
 
-| Scenario                       | Helper (Ops-Sec) | Baseline Delegate (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Delegate | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | Baseline Delegate (ops/sec) | System.Reflection (ops/sec) | Speedup vs Delegate | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------------- | ------------------- | --------------------- |
 | Instance Field Get (typed)     | 665.23M          | 670.91M                     | 1.25M                       | 0.99x               | 532.60x               |
 | Instance Field Set (typed)     | 644.26M          | 677.03M                     | 5.42M                       | 0.95x               | 118.93x               |
@@ -83,7 +83,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Boxed Access (object)
 
-| Scenario                       | Helper (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | System.Reflection (ops/sec) | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------- |
 | Instance Field Get (boxed)     | 28.88M           | 5.62M                       | 5.13x                 |
 | Instance Field Set (boxed)     | 22.39M           | 5.38M                       | 4.16x                 |
@@ -99,7 +99,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Typed Access (no boxing)
 
-| Scenario                       | Helper (Ops-Sec) | Baseline Delegate (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Delegate | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | Baseline Delegate (ops/sec) | System.Reflection (ops/sec) | Speedup vs Delegate | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------------- | ------------------- | --------------------- |
 | Instance Field Get (typed)     | 655.46M          | 681.96M                     | 5.62M                       | 0.96x               | 116.53x               |
 | Instance Field Set (typed)     | 648.29M          | 676.08M                     | 5.38M                       | 0.96x               | 120.58x               |
@@ -116,7 +116,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Boxed Access (object)
 
-| Scenario                       | Helper (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | System.Reflection (ops/sec) | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------- |
 | Instance Field Get (boxed)     | 7.26M            | 7.28M                       | 1.00x                 |
 | Instance Field Set (boxed)     | 5.08M            | 3.99M                       | 1.27x                 |
@@ -132,7 +132,7 @@ Generated on 2025-12-28 04:07:15 UTC
 
 #### Typed Access (no boxing)
 
-| Scenario                       | Helper (Ops-Sec) | Baseline Delegate (Ops-Sec) | System.Reflection (Ops-Sec) | Speedup vs Delegate | Speedup vs Reflection |
+| Scenario                       | Helper (ops/sec) | Baseline Delegate (ops/sec) | System.Reflection (ops/sec) | Speedup vs Delegate | Speedup vs Reflection |
 | ------------------------------ | ---------------- | --------------------------- | --------------------------- | ------------------- | --------------------- |
 | Instance Field Get (typed)     | 7.20M            | 734.18M                     | 7.28M                       | 0.01x               | 0.99x                 |
 | Instance Field Set (typed)     | 5.25M            | 677.79M                     | 3.99M                       | 0.01x               | 1.32x                 |

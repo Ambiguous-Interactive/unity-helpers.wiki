@@ -101,7 +101,7 @@ private void ResetPlayer() { }
 private void ClearSaveData() { }
 ```
 
-![Side-by-side comparison showing method names vs custom display names](.images/inspector/buttons/inspector-button-display-names.png)
+![Side-by-side comparison showing method names vs custom display names](images/inspector/buttons/inspector-button-display-names.png)
 
 ---
 
@@ -120,7 +120,7 @@ public class PlayerController1 : MonoBehaviour
     public float speed = 5f;
 
     // These buttons render in order: Initialize, Validate, Debug Info
-    // Placement (Above-Below properties) is controlled by groupPlacement or global settings
+    // Placement (above/below properties) is controlled by groupPlacement or global settings
     [WButton("Initialize", drawOrder: -1)]
     private void Initialize() { }
 
@@ -134,7 +134,7 @@ public class PlayerController1 : MonoBehaviour
 
 **Visual layout:**
 
-![Inspector showing buttons sorted by draw order](.images/inspector/buttons/inspector-button-draw-order.png)
+![Inspector showing buttons sorted by draw order](images/inspector/buttons/inspector-button-draw-order.png)
 
 ---
 
@@ -169,7 +169,7 @@ private async Task<string> PingServerAsync(CancellationToken ct)
 }
 ```
 
-![History panels showing different capacity settings](.images/inspector/buttons/inspector-button-history-capacity.gif)
+![History panels showing different capacity settings](images/inspector/buttons/inspector-button-history-capacity.gif)
 
 **Performance tip:** Use lower values (`1-3`) for methods called frequently to reduce memory usage.
 
@@ -199,7 +199,7 @@ private void SuccessAction() { }
 private void WarningAction() { }
 ```
 
-![Buttons with different color themes](.images/inspector/buttons/button-color-themes.png)
+![Buttons with different color themes](images/inspector/buttons/button-color-themes.png)
 
 **Setting up custom colors:**
 
@@ -209,9 +209,9 @@ private void WarningAction() { }
 4. Set background/text colors
 5. Use the key in your `[WButton]` attribute
 
-![Button color configuration via Unity Helper Settings](.images/inspector/buttons/add-color-themes.gif)
+![Button color configuration via Unity Helper Settings](images/inspector/buttons/add-color-themes.gif)
 
-![Project settings showing color palette configuration](.images/inspector/buttons/inspector-button-settings-colors.png)
+![Project settings showing color palette configuration](images/inspector/buttons/inspector-button-settings-colors.png)
 
 ---
 
@@ -249,11 +249,11 @@ public class GameManager : MonoBehaviour
 }
 ```
 
-![Inspector showing grouped buttons with headers](.images/inspector/buttons/inspector-button-groups.png)
+![Inspector showing grouped buttons with headers](images/inspector/buttons/inspector-button-groups.png)
 
 **Notes:**
 
-- Group headers are collapsible (Click the arrow to expand-Collapse)
+- Group headers are collapsible (click the arrow to expand/collapse)
 - Groups can be configured to start expanded or collapsed in project settings
 - The first button in a group determines the group's canonical properties (groupPlacement, groupPriority, drawOrder)
 
@@ -287,7 +287,7 @@ public class ActionPanel : MonoBehaviour
 }
 ```
 
-![Groups ordered by priority: Primary first, Debug second, Misc last](.images/inspector/buttons/inspector-button-group-priority.png)
+![Groups ordered by priority: Primary first, Debug second, Misc last](images/inspector/buttons/inspector-button-group-priority.png)
 
 **Important:** The first declared button in a group sets the canonical priority for the entire group. If other buttons in the same group specify different priorities, they are ignored and a warning is displayed in the inspector.
 
@@ -337,7 +337,7 @@ public class MixedPlacementExample : MonoBehaviour
 }
 ```
 
-![Setup group at top, properties in middle, Maintenance group at bottom](.images/inspector/buttons/inspector-button-group-placement.png)
+![Setup group at top, properties in middle, Maintenance group at bottom](images/inspector/buttons/inspector-button-group-placement.png)
 
 **Important:** Like `groupPriority`, the first declared button in a group sets the canonical placement for the entire group. Conflicting values from other buttons in the same group are ignored with a warning.
 
@@ -407,7 +407,7 @@ public class AdvancedButtonLayout : ScriptableObject
 }
 ```
 
-![Advanced layout: Authoring then Validation at top, IO then Network at bottom](.images/inspector/buttons/inspector-button-advanced-layout.png)
+![Advanced layout: Authoring then Validation at top, IO then Network at bottom](images/inspector/buttons/inspector-button-advanced-layout.png)
 
 **Rendering Order:**
 
@@ -485,7 +485,7 @@ public class LevelManager : MonoBehaviour
 }
 ```
 
-![Full inspector showing all parameter features working together](.images/inspector/buttons/inspector-button-complete-example.png)
+![Full inspector showing all parameter features working together](images/inspector/buttons/inspector-button-complete-example.png)
 
 ---
 
@@ -523,9 +523,9 @@ private Vector3 GetPlayerPosition()
 }
 ```
 
-![Button with result history showing multiple dice rolls: 4, 2, 6, 1, 5](.images/inspector/buttons/history-dice-rolls-2.png)
+![Button with result history showing multiple dice rolls: 4, 2, 6, 1, 5](images/inspector/buttons/history-dice-rolls-2.png)
 
-![Clicking "Roll Dice" and seeing new result added to history](.images/inspector/buttons/roll-dice-more-history.gif)
+![Clicking "Roll Dice" and seeing new result added to history](images/inspector/buttons/roll-dice-more-history.gif)
 
 **Behavior:** Shows return value in a collapsible history panel
 
@@ -551,7 +551,7 @@ private IEnumerator FadeOut()
 }
 ```
 
-![Button showing spinner while coroutine executes, then "Complete" status](.images/inspector/buttons/enumerator-fade.gif)
+![Button showing spinner while coroutine executes, then "Complete" status](images/inspector/buttons/enumerator-fade.gif)
 
 **Behavior:**
 
@@ -585,7 +585,7 @@ private async ValueTask<Texture2D> DownloadAssetAsync(CancellationToken ct)
 }
 ```
 
-![Clicking button, showing spinner, then result appearing](.images/inspector/buttons/async-buttons-with-cancellation.gif)
+![Clicking button, showing spinner, then result appearing](images/inspector/buttons/async-buttons-with-cancellation.gif)
 
 **Behavior:**
 
@@ -631,7 +631,7 @@ private string GenerateId()
 }
 ```
 
-![History panel showing last 10 generated IDs](.images/inspector/buttons/id-history.png)
+![History panel showing last 10 generated IDs](images/inspector/buttons/id-history.png)
 
 **Features:**
 
@@ -684,12 +684,12 @@ public class ButtonPositioning : MonoBehaviour
 }
 ```
 
-![Inspector showing button order](.images/inspector/buttons/button-order.png)
+![Inspector showing button order](images/inspector/buttons/button-order.png)
 
 **Positioning Rules:**
 
 - **Lower `drawOrder` values render first** within a placement section
-- **Placement (Above-Below properties)** is controlled by `groupPlacement` or the global `WButtonPlacement` setting, not by `drawOrder`
+- **Placement (above/below properties)** is controlled by `groupPlacement` or the global `WButtonPlacement` setting, not by `drawOrder`
 - **Within the same `drawOrder`**, buttons render in declaration order (source code order)
 
 ---
@@ -709,7 +709,7 @@ private void Action2() {}
 private void Action12() {}
 ```
 
-![Button pagination controls showing "Page 1 of 2" with navigation buttons](.images/inspector/buttons/button-pagination.gif)
+![Button pagination controls showing "Page 1 of 2" with navigation buttons](images/inspector/buttons/button-pagination.gif)
 
 **Pagination Settings:**
 
@@ -737,7 +737,7 @@ private void SaveGame() => Debug.Log("Game saved");
 private void LoadGame() => Debug.Log("Game loaded");
 ```
 
-![Two button groups with headers "Combat" and "Persistence"](.images/inspector/buttons/button-groupings.png)
+![Two button groups with headers "Combat" and "Persistence"](images/inspector/buttons/button-groupings.png)
 
 **Grouping Behavior:**
 
@@ -762,7 +762,7 @@ private void LoadGame() => Debug.Log("Game loaded");
 - Enable/disable via `UnityHelpersSettings.WButtonFoldoutTweenEnabled`
 - Speed controlled by `UnityHelpersSettings.WButtonFoldoutSpeed` (default: 2.0, range: 2-12)
 
-![Button group folding/unfolding with smooth animation](.images/inspector/buttons/button-group-foldout.gif)
+![Button group folding/unfolding with smooth animation](images/inspector/buttons/button-group-foldout.gif)
 
 ---
 
@@ -776,7 +776,7 @@ private void DangerousAction() => Debug.LogWarning("Dangerous!");
 private void SafeAction() => Debug.Log("Safe operation");
 ```
 
-![Two buttons with different color themes (Default dark-Light)](.images/inspector/buttons/button-colorings.png)
+![Two buttons with different color themes (default dark/light)](images/inspector/buttons/button-colorings.png)
 
 **Built-in Priorities (Color Keys):**
 
@@ -792,7 +792,7 @@ private void SafeAction() => Debug.Log("Safe operation");
 2. Add entry to `WButtonCustomColors` dictionary
 3. Set a button background, text color, border
 
-![UnityHelpersSettings showing WButton custom color configuration](.images/inspector/buttons/helper-settings-color-settings.png)
+![UnityHelpersSettings showing WButton custom color configuration](images/inspector/buttons/helper-settings-color-settings.png)
 
 ---
 
@@ -814,7 +814,7 @@ All buttons respect project-wide settings defined in `UnityHelpersSettings`:
 - `WButtonPageSize` (default: 6) - Buttons per page for pagination
 - `WButtonCustomColors` - Custom color palette dictionary
 
-![UnityHelpersSettings showing all WButton configuration options](.images/inspector/buttons/helper-button-settings.png)
+![UnityHelpersSettings showing all WButton configuration options](images/inspector/buttons/helper-button-settings.png)
 
 ---
 
@@ -995,7 +995,7 @@ public class PlayerDebug : MonoBehaviour
 }
 ```
 
-![PlayerDebug inspector with Health and Economy button groups](.images/inspector/buttons/player-debug.png)
+![PlayerDebug inspector with Health and Economy button groups](images/inspector/buttons/player-debug.png)
 
 ---
 
@@ -1039,7 +1039,7 @@ public class DataManager : MonoBehaviour
 }
 ```
 
-![Async button showing loading spinner, then result](.images/inspector/buttons/data-manager-loading.gif)
+![Async button showing loading spinner, then result](images/inspector/buttons/data-manager-loading.gif)
 
 ---
 
@@ -1083,7 +1083,7 @@ public class LevelGenerator : MonoBehaviour
 }
 ```
 
-![Level Generator script showing that WButton supports parameters](.images/inspector/buttons/level-generator-with-parameters.png)
+![Level Generator script showing that WButton supports parameters](images/inspector/buttons/level-generator-with-parameters.png)
 
 ---
 
@@ -1145,7 +1145,7 @@ public class AnimationTester : MonoBehaviour
 }
 ```
 
-![Animation buttons triggering visual effects](.images/inspector/buttons/animation-tester-coroutines.gif)
+![Animation buttons triggering visual effects](images/inspector/buttons/animation-tester-coroutines.gif)
 
 ---
 
@@ -1363,10 +1363,10 @@ private async Task LongTaskAsync(CancellationToken ct)
 
 ## See Also
 
-- **[Inspector Overview](inspector-overview)** - Complete inspector features overview
-- **[Inspector Grouping Attributes](inspector-grouping-attributes)** - WGroup layouts
-- **[Inspector Settings](inspector-settings)** - Configuration reference
-- **[Editor Tools Guide](Editor-tools-Editor-tools-guide)** - Other editor utilities
+- **[Inspector Overview](Inspector-Overview)** - Complete inspector features overview
+- **[Inspector Grouping Attributes](Inspector-Grouping-Attributes)** - WGroup layouts
+- **[Inspector Settings](Inspector-Settings)** - Configuration reference
+- **[Editor Tools Guide](Editor-Tools-Editor-Tools-Guide)** - Other editor utilities
 
 ---
 

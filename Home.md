@@ -1,7 +1,7 @@
 # Unity Helpers
 
 <p align="center">
-  <img src="images/unity-helpers-banner.svg" alt="Unity Helpers Banner" width="800"/>
+  <img src="docs/images/unity-helpers-banner.svg" alt="Unity Helpers Banner" width="800"/>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ Unity Helpers eliminates entire categories of repetitive work with production-re
 | **OpenUPM** (Recommended) | `openupm add com.wallstop-studios.unity-helpers`                                               |
 | **Git URL**               | Package Manager → Add from git URL → `https://github.com/wallstop/unity-helpers.git`           |
 | **NPM**                   | Add scoped registry `https://registry.npmjs.org` → search `com.wallstop-studios.unity-helpers` |
-| **Source**                | Import [`.unitypackage`](Https://github.com/wallstop/unity-helpers-Releases) or clone repo     |
+| **Source**                | Import [`.unitypackage`](https://github.com/wallstop/unity-helpers/releases) or clone repo     |
 
 👉 [Full installation instructions](#installation) with step-by-step guides for each method.
 
@@ -54,17 +54,17 @@ Unity Helpers eliminates entire categories of repetitive work with production-re
 
 **What makes this different:**
 
-- 🎨 **Professional inspector tooling** - Grouping, buttons, conditional display, toggle grids (consider as an Odin alternative) — [Migration Guide](Docs/guides-Odin-migration-guide)
+- 🎨 **Professional inspector tooling** - Grouping, buttons, conditional display, toggle grids (consider as an Odin alternative) — [Migration Guide](Guides-Odin-Migration-Guide)
 - ⚡ **10-15x faster** random generation than Unity.Random
 - 🔌 **Zero boilerplate** component wiring with attributes
-- 🎮 **Designer-friendly** effects system (Buffs-Debuffs as ScriptableObjects)
+- 🎮 **Designer-friendly** effects system (buffs/debuffs as ScriptableObjects)
 - 🌳 **O(log n)** spatial queries instead of O(n) loops
 - 🛠️ **20+ editor tools** that automate sprite/animation workflows
 - ✅ **8,000+ tests** ensuring production quality
 
 ---
 
-**🗺️ Roadmap Snapshot** — See the [Roadmap](Docs/overview-Roadmap) for prioritized details.
+**🗺️ Roadmap Snapshot** — See the [Roadmap](Overview-Roadmap) for prioritized details.
 
 - Inspector tooling: inline nested editors, tabbed navigation, live instrumentation, disable-if/layer attributes
 - Editor automation: Animation Creator and Sprite Sheet Animation Creator enhancements, timeline-ready Event Editor upgrades, and new automation dashboards
@@ -78,11 +78,11 @@ Unity Helpers eliminates entire categories of repetitive work with production-re
 
 ---
 
-**📚 New to Unity Helpers?** Start here: [Getting Started Guide](Docs/overview-Getting-started)
+**📚 New to Unity Helpers?** Start here: [Getting Started Guide](Overview-Getting-Started)
 
-**🔍 Looking for something specific?** Check the [Feature Index](Docs/overview-Index)
+**🔍 Looking for something specific?** Check the [Feature Index](Overview-Index)
 
-**❓ Need a definition?** See the [Glossary](Docs/overview-Glossary)
+**❓ Need a definition?** See the [Glossary](Overview-Glossary)
 
 ---
 
@@ -100,7 +100,7 @@ Unity Helpers eliminates entire categories of repetitive work with production-re
 | 💾 Need save/load system             | [**Serialization**](#4--unity-aware-serialization) - Unity types just work              | 10 minutes    |
 | 🛠️ Manual sprite workflows           | [**Editor Tools**](#editor-tools) - 20+ automation tools                                | 3 minutes     |
 
-**Not sure where to start?** → [Getting Started Guide](Docs/overview-Getting-started) walks through the top 3 features in 5 minutes.
+**Not sure where to start?** → [Getting Started Guide](Overview-Getting-Started) walks through the top 3 features in 5 minutes.
 
 ---
 
@@ -152,13 +152,13 @@ public class CharacterStats : MonoBehaviour
 
 **Features:**
 
-- **[WGroup](Docs/features/inspector-Inspector-grouping-attributes)** - Boxed sections with auto-inclusion, collapsible headers, and animations when enabled
-- **[WButton](Docs/features/inspector-Inspector-button)** - Method buttons with history, async support, cancellation
-- **[WShowIf](Docs/features/inspector-Inspector-conditional-display)** - Conditional visibility (9 comparison operators)
-- **[WEnumToggleButtons](Docs/features/inspector-Inspector-selection-attributes)** - Flag enums as visual toggle grids
-- **[SerializableDictionary](Docs/features/serialization-Serialization-types)**, **[SerializableSet](Docs/features/serialization-Serialization-types)**, **[WGuid](Docs/features/serialization-Serialization-types)**, **[SerializableType](Docs/features/serialization-Serialization-types)** - Collections Unity can't serialize
+- **[WGroup](Features-Inspector-Inspector-Grouping-Attributes)** - Boxed sections with auto-inclusion, collapsible headers, and animations when enabled
+- **[WButton](Features-Inspector-Inspector-Button)** - Method buttons with history, async support, cancellation
+- **[WShowIf](Features-Inspector-Inspector-Conditional-Display)** - Conditional visibility (9 comparison operators)
+- **[WEnumToggleButtons](Features-Inspector-Inspector-Selection-Attributes)** - Flag enums as visual toggle grids
+- **[SerializableDictionary](Features-Serialization-Serialization-Types)**, **[SerializableSet](Features-Serialization-Serialization-Types)**, **[WGuid](Features-Serialization-Serialization-Types)**, **[SerializableType](Features-Serialization-Serialization-Types)** - Collections Unity can't serialize
 
-[📖 Complete Inspector Guide](Docs/features/inspector-Inspector-overview) | [🔄 Odin Migration Guide](Docs/guides-Odin-migration-guide)
+[📖 Complete Inspector Guide](Features-Inspector-Inspector-Overview) | [🔄 Odin Migration Guide](Guides-Odin-Migration-Guide)
 
 ---
 
@@ -190,7 +190,7 @@ void Awake() => this.AssignRelationalComponents();
 
 **Bonus:** Works with VContainer/Zenject/Reflex for automatic DI + relational wiring!
 
-[📖 Learn More](Docs/features/relational-components-Relational-components) | [🎯 DI – VContainer](Samples~/DI%20-%20VContainer/README) | [🎯 DI – Zenject](Samples~/DI%20-%20Zenject/README) | [🎯 DI – Reflex](Samples~/DI%20-%20Reflex/README)
+[📖 Learn More](Features-Relational-Components-Relational-Components) | [🎯 DI – VContainer](Samples~-Di%20-%20vcontainer-Readme) | [🎯 DI – Zenject](Samples~-Di%20-%20zenject-Readme) | [🎯 DI – Reflex](Samples~-Di%20-%20reflex-Readme)
 
 ---
 
@@ -219,7 +219,7 @@ player.RemoveEffects(player.GetHandlesWithTag("Haste")); // Batch removal
 
 **Beyond buffs:** Tags become a powerful capability system for AI decisions, permission gates, state management, and complex gameplay interactions (invulnerability, stealth, elemental systems).
 
-[📖 Full Guide](Docs/features/effects-Effects-system) | [🚀 5-Minute Tutorial](Docs/features/effects-Effects-system-tutorial)
+[📖 Full Guide](Features-Effects-Effects-System) | [🚀 5-Minute Tutorial](Features-Effects-Effects-System-Tutorial)
 
 ---
 
@@ -249,7 +249,7 @@ byte[] data = Serializer.JsonSerialize(saveData);
 
 **Real-world impact:** Ship updates without worrying about corrupting player saves.
 
-[📖 Serialization Guide](Docs/features/serialization-Serialization)
+[📖 Serialization Guide](Features-Serialization-Serialization)
 
 ---
 
@@ -299,7 +299,7 @@ void ProcessEnemies(QuadTree2D<Enemy> enemyTree) {
 - **Prefab Checker**: Validate 200 prefabs for missing references → 1 click (was: manual QA)
 - **Atlas Generator**: Create sprite atlases from regex/labels → automated (was: manual setup)
 
-[📖 Editor Tools Guide](Docs/features/editor-tools-Editor-tools-guide)
+[📖 Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide)
 
 ---
 
@@ -364,7 +364,7 @@ int distance = playerName.LevenshteinDistance("jon");  // "john" = 1, close matc
 string apiKey = "user_name".ToPascalCase();  // "UserName"
 ```
 
-**Full list:** [Math & Extensions Guide](Docs/features/utilities-Math-and-extensions) | [Reflection Helpers](Docs/features/utilities-Reflection-helpers)
+**Full list:** [Math & Extensions Guide](Features-Utilities-Math-And-Extensions) | [Reflection Helpers](Features-Utilities-Reflection-Helpers)
 
 ---
 
@@ -374,12 +374,12 @@ These powerful utilities solve specific problems that waste hours if you impleme
 
 | Feature                                                                                     | What It Does                                          | Time Saved                           |
 | ------------------------------------------------------------------------------------------- | ----------------------------------------------------- | ------------------------------------ |
-| **[Predictive Targeting](./docs/features/utilities/helper-utilities.md#predictive-aiming)** | Perfect ballistics for turrets/missiles in one call   | 2-3 hours per shooting system        |
-| **[Coroutine Jitter](./docs/features/utilities/math-and-extensions.md#unity-extensions)**   | Prevents 100 enemies polling on same frame            | Eliminates frame spikes              |
-| **[IL-Emitted Reflection](Docs/features/utilities-Reflection-helpers)**                | 100x faster than System.Reflection, IL2CPP safe       | Critical for serialization/modding   |
-| **[SmartDestroy()](./docs/features/utilities/helper-utilities.md#smart-destruction)**       | Editor/runtime safe destruction (no scene corruption) | Prevents countless debugging hours   |
-| **[Convex/Concave Hulls](Docs/features/spatial-Hulls)**                                | Generate territory borders from point clouds          | 4-6 hours per hull algorithm         |
-| **[Logging Extensions](Docs/features/logging-Logging-extensions)**                     | Rich tags, thread-aware logs, per-object toggles      | Keeps consoles readable + actionable |
+| **[Predictive Targeting](Features-Utilities-Helper-Utilities#predictive-aiming)** | Perfect ballistics for turrets/missiles in one call   | 2-3 hours per shooting system        |
+| **[Coroutine Jitter](Features-Utilities-Math-And-Extensions#unity-extensions)**   | Prevents 100 enemies polling on same frame            | Eliminates frame spikes              |
+| **[IL-Emitted Reflection](Features-Utilities-Reflection-Helpers)**                | 100x faster than System.Reflection, IL2CPP safe       | Critical for serialization/modding   |
+| **[SmartDestroy()](Features-Utilities-Helper-Utilities#smart-destruction)**       | Editor/runtime safe destruction (no scene corruption) | Prevents countless debugging hours   |
+| **[Convex/Concave Hulls](Features-Spatial-Hulls)**                                | Generate territory borders from point clouds          | 4-6 hours per hull algorithm         |
+| **[Logging Extensions](Features-Logging-Logging-Extensions)**                     | Rich tags, thread-aware logs, per-object toggles      | Keeps consoles readable + actionable |
 
 ---
 
@@ -416,7 +416,7 @@ Unity Helpers is available from multiple sources. Choose the one that best fits 
 
 ### From OpenUPM (Recommended)
 
-[OpenUPM](Https://openupm.com/packages/com.wallstop-studios.unity-helpers-) is the recommended installation method for easy version management and updates.
+[OpenUPM](https://openupm.com/packages/com.wallstop-studios.unity-helpers/) is the recommended installation method for easy version management and updates.
 
 #### Option A: Via Package Manager UI
 
@@ -432,7 +432,7 @@ Unity Helpers is available from multiple sources. Choose the one that best fits 
 
 #### Option B: Via OpenUPM CLI
 
-If you have the [OpenUPM CLI](Https://openupm.com/docs-) installed:
+If you have the [OpenUPM CLI](https://openupm.com/docs/) installed:
 
 ```bash
 openupm add com.wallstop-studios.unity-helpers
@@ -493,13 +493,13 @@ Install directly from GitHub for the latest version:
 
 #### Option A: Import Unity Package
 
-1. [Download the latest `.unitypackage`](Https://github.com/wallstop/unity-helpers-Releases) from GitHub Releases
+1. [Download the latest `.unitypackage`](https://github.com/wallstop/unity-helpers/releases) from GitHub Releases
 2. In Unity, go to **Assets → Import Package → Custom Package...**
 3. Select the downloaded `.unitypackage` file and import
 
 #### Option B: Clone or Download Repository
 
-1. Clone or [download](Https://github.com/wallstop/unity-helpers/archive/refs/heads-Main.zip) the repository
+1. Clone or [download](https://github.com/wallstop/unity-helpers/archive/refs/heads/main.zip) the repository
 2. Copy the contents to your project's `Assets/` or `Packages/` folder
 3. Unity will automatically import the package
 
@@ -595,10 +595,10 @@ Create a `link.xml` file in your `Assets` folder to prevent stripping:
 
 **Related documentation:**
 
-- [Unity Manual: Managed Code Stripping](Https://docs.unity3d.com/Manual-ManagedCodeStripping.html)
-- [Protobuf-net and IL2CPP](Https://github.com/protobuf-net-Protobuf-net#il2cpp)
-- [Serialization Guide: IL2CPP Warning](./docs/features/serialization/serialization.md#-il2cpp-and-code-stripping-warning)
-- [Reflection Helpers: IL2CPP Warning](./docs/features/utilities/reflection-helpers.md#-il2cpp-code-stripping-considerations)
+- [Unity Manual: Managed Code Stripping](https://docs.unity3d.com/Manual/ManagedCodeStripping.html)
+- [Protobuf-net and IL2CPP](https://github.com/protobuf-net/protobuf-net#il2cpp)
+- [Serialization Guide: IL2CPP Warning](Features-Serialization-Serialization#-il2cpp-and-code-stripping-warning)
+- [Reflection Helpers: IL2CPP Warning](Features-Utilities-Reflection-Helpers#-il2cpp-code-stripping-considerations)
 
 ---
 
@@ -606,7 +606,7 @@ Create a `link.xml` file in your `Assets` folder to prevent stripping:
 
 > 💡 **First time?** Skip to section #2 ([Relational Components](#2--auto-wire-components)) - it has the biggest immediate impact.
 
-Already read the [Top 5 Time-Savers](#-top-time-savers)? Jump directly to the [Core Features](#core-features) reference below, or check out the comprehensive [Getting Started Guide](Docs/overview-Getting-started).
+Already read the [Top 5 Time-Savers](#-top-time-savers)? Jump directly to the [Core Features](#core-features) reference below, or check out the comprehensive [Getting Started Guide](Overview-Getting-Started).
 
 ---
 
@@ -681,7 +681,7 @@ IRandom replay = new IllusionFlow(seed: 12345);
 - Use `PRNG.Instance` for a thread-local default, or use each generator's `TypeName.Instance` (e.g., `IllusionFlow.Instance`, `PcgRandom.Instance`).
 - Alternatively, create one separate instance per thread.
 
-[📊 Performance Comparison](Docs/performance-Random-performance)
+[📊 Performance Comparison](Performance-Random-Performance)
 
 ---
 
@@ -750,9 +750,9 @@ tree.GetElementsInRange(center, radius: 50f, results);
 - Single queries
 - Already using Unity's physics system
 
-[📊 2D Benchmarks](Docs/performance-Spatial-tree-2d-performance) | [📊 3D Benchmarks](Docs/performance-Spatial-tree-3d-performance)
+[📊 2D Benchmarks](Performance-Spatial-Tree-2d-Performance) | [📊 3D Benchmarks](Performance-Spatial-Tree-3d-Performance)
 
-For behavior details and edge cases, see: [Spatial Tree Semantics](Docs/features/spatial-Spatial-tree-semantics)
+For behavior details and edge cases, see: [Spatial Tree Semantics](Features-Spatial-Spatial-Tree-Semantics)
 
 ---
 
@@ -809,8 +809,8 @@ public class Enemy : MonoBehaviour
 }
 ```
 
-See the in-depth guide: [Relational Components](Docs/features/relational-components-Relational-components).
-Performance snapshots: [Relational Component Performance Benchmarks](Docs/performance-Relational-components-performance).
+See the in-depth guide: [Relational Components](Features-Relational-Components-Relational-Components).
+Performance snapshots: [Relational Component Performance Benchmarks](Performance-Relational-Components-Performance).
 
 ---
 
@@ -866,9 +866,9 @@ if (player.HasTag("Stunned")) { /* disable input */ }
 - `AttributeModification` order: Addition → Multiplication → Override.
 - `CosmeticEffectData.RequiresInstancing` — instance per application or reuse shared presenters.
 
-**Power Pattern:** Tags aren't just for buffs—use them to build robust capability systems for invulnerability, AI decision-making, permission gates, state management, and elemental interactions. See [Advanced Scenarios](./docs/features/effects/effects-system.md#advanced-scenarios-beyond-buffs-and-debuffs) for patterns.
+**Power Pattern:** Tags aren't just for buffs—use them to build robust capability systems for invulnerability, AI decision-making, permission gates, state management, and elemental interactions. See [Advanced Scenarios](Features-Effects-Effects-System#advanced-scenarios-beyond-buffs-and-debuffs) for patterns.
 
-Further reading: see the full guide [Effects System](Docs/features/effects-Effects-system).
+Further reading: see the full guide [Effects System](Features-Effects-Effects-System).
 
 ---
 
@@ -886,9 +886,9 @@ All are exposed via `WallstopStudios.UnityHelpers.Core.Serialization.Serializer`
 
 #### JSON Profiles
 
-- **Normal** — robust defaults (Case-insensitive, includes fields, comments-Trailing commas allowed)
+- **Normal** — robust defaults (case-insensitive, includes fields, comments/trailing commas allowed)
 - **Pretty** — human-friendly, indented
-- **Fast** — strict, minimal with Unity converters (Case-sensitive, strict numbers, no comments-Trailing commas, IncludeFields=false)
+- **Fast** — strict, minimal with Unity converters (case-sensitive, strict numbers, no comments/trailing commas, IncludeFields=false)
 - **FastPOCO** — strict, minimal, no Unity converters; best for pure POCO graphs
 
 #### When To Use What
@@ -979,10 +979,10 @@ NetworkMessage again = Serializer.Deserialize<NetworkMessage>(buffer.AsSpan(0, l
 
 - Custom converters for Unity types (Vector2/3/4, Color, GameObject, Matrix4x4, Type)
 - Protobuf (protobuf‑net) support for compact binary
-- LZMA compression utilities (See `Runtime/Utils-LZMA.cs`)
+- LZMA compression utilities (see `Runtime/Utils/LZMA.cs`)
 - Type‑safe serialization and pooled buffers/writers to reduce GC
 
-[Full guide: Serialization](Docs/features/serialization-Serialization)
+[Full guide: Serialization](Features-Serialization-Serialization)
 
 ---
 
@@ -1027,7 +1027,7 @@ List<string> matches = commandTrie.GetWordsWithPrefix("tel");
 // Returns: ["teleport", "tell"]
 ```
 
-[Full guide: Data Structures](Docs/features/utilities-Data-structures)
+[Full guide: Data Structures](Features-Utilities-Data-Structures)
 
 ---
 
@@ -1035,7 +1035,7 @@ List<string> matches = commandTrie.GetWordsWithPrefix("tel");
 
 Numeric helpers, geometry primitives, Unity extensions, colors, collections, strings, directions.
 
-See the guide: [Core Math & Extensions](Docs/features/utilities-Math-and-extensions).
+See the guide: [Core Math & Extensions](Features-Utilities-Math-And-Extensions).
 
 #### At a Glance
 
@@ -1057,7 +1057,7 @@ See the guide: [Core Math & Extensions](Docs/features/utilities-Math-and-extensi
 - `RuntimeSingleton<T>` — Global component singleton with optional cross‑scene persistence.
 - `ScriptableObjectSingleton<T>` — Global settings/data singleton loaded from `Resources/`, auto‑created by the editor tool.
 
-See the guide: [Singleton Utilities](Docs/features/utilities-Singletons) and the tool: [ScriptableObject Singleton Creator](./docs/features/editor-tools/editor-tools-guide.md#scriptableobject-singleton-creator).
+See the guide: [Singleton Utilities](Features-Utilities-Singletons) and the tool: [ScriptableObject Singleton Creator](Features-Editor-Tools-Editor-Tools-Guide#scriptableobject-singleton-creator).
 
 ---
 
@@ -1070,9 +1070,9 @@ Unity Helpers includes 20+ editor tools to streamline your workflow:
 - **Animation Tools**: Event Editor, Creator, Copier, Sheet Animation Creator
 - **Validation**: Prefab Checker with comprehensive validation rules
 - **Automation**: ScriptableObject Singleton Creator, Attribute Cache Generator
-- **Compilation**: Request a manual script compilation via `Tools > Wallstop Studios > Unity Helpers > Request Script Compilation` or use the default shortcut (**Ctrl/Cmd + Alt + R**) registered with Unity’s Shortcut Manager (Listed under _Wallstop - Request Script Compilation_). The shortcut now forces an `AssetDatabase.Refresh` before requesting compilation and logs whenever Unity is already compiling, so scripts added outside the editor are imported even while Unity is unfocused.
+- **Compilation**: Request a manual script compilation via `Tools > Wallstop Studios > Unity Helpers > Request Script Compilation` or use the default shortcut (**Ctrl/Cmd + Alt + R**) registered with Unity’s Shortcut Manager (listed under _Wallstop / Request Script Compilation_). The shortcut now forces an `AssetDatabase.Refresh` before requesting compilation and logs whenever Unity is already compiling, so scripts added outside the editor are imported even while Unity is unfocused.
 
-[📖 Complete Editor Tools Documentation](Docs/features/editor-tools-Editor-tools-guide)
+[📖 Complete Editor Tools Documentation](Features-Editor-Tools-Editor-Tools-Guide)
 
 **Quick Access:**
 
@@ -1175,7 +1175,7 @@ void ProcessLargeDataset(int size)
 
 - When the define is present, optional assemblies under `Runtime/Integrations/*` compile automatically and expose helpers like `RelationalComponentsInstaller` (Zenject/Reflex) and `RegisterRelationalComponents()` (VContainer).
 - If you use UPM, no manual defines are required — the package IDs above trigger symbols via `versionDefines` in the asmdefs.
-- For test scenarios without LifetimeScope (VContainer), SceneContext (Zenject), or SceneScope (Reflex), see [DI Integrations: Testing and Edge Cases](./docs/features/relational-components/relational-components.md#di-integrations-testing-and-edge-cases) for step‑by‑step patterns.
+- For test scenarios without LifetimeScope (VContainer), SceneContext (Zenject), or SceneScope (Reflex), see [DI Integrations: Testing and Edge Cases](Features-Relational-Components-Relational-Components#di-integrations-testing-and-edge-cases) for step‑by‑step patterns.
 
 **Quick start:**
 
@@ -1211,7 +1211,7 @@ using WallstopStudios.UnityHelpers.Integrations.Reflex;
 var enemy = container.InstantiateComponentWithRelations(enemyPrefab, parent);
 ```
 
-See the full guide with scenarios, troubleshooting, and testing patterns: [Relational Components Guide](Docs/features/relational-components-Relational-components)
+See the full guide with scenarios, troubleshooting, and testing patterns: [Relational Components Guide](Features-Relational-Components-Relational-Components)
 
 ### Additional Helpers
 
@@ -1247,7 +1247,7 @@ See the full guide with scenarios, troubleshooting, and testing patterns: [Relat
   - VContainer: `new RelationalSceneAssignmentOptions(includeInactive: true, useSinglePassScan: true)`
   - Zenject: `new RelationalSceneAssignmentOptions(includeInactive: true, useSinglePassScan: true)`
   - Reflex: `new RelationalSceneAssignmentOptions(includeInactive: true, useSinglePassScan: true)`
-- Per-object paths (Instantiate-Inject helpers, pools) avoid global scans entirely for objects created via DI.
+- Per-object paths (instantiate/inject helpers, pools) avoid global scans entirely for objects created via DI.
 
 ---
 
@@ -1259,15 +1259,15 @@ Unity Helpers is built with performance as a top priority:
 
 - 10-15x faster than Unity.Random (655-885M ops/sec vs 65-85M ops/sec)
 - Zero GC pressure with thread-local instances
-- [📊 Full Random Performance Benchmarks](Docs/performance-Random-performance)
+- [📊 Full Random Performance Benchmarks](Performance-Random-Performance)
 
 **Spatial Queries:**
 
 - O(log n) tree queries vs O(n) linear search
 - 100-1000x faster for large datasets
 - QuadTree2D: 10,000 objects = ~13 checks vs 10,000 checks
-- [📊 2D Performance Benchmarks](Docs/performance-Spatial-tree-2d-performance)
-- [📊 3D Performance Benchmarks](Docs/performance-Spatial-tree-3d-performance)
+- [📊 2D Performance Benchmarks](Performance-Spatial-Tree-2d-Performance)
+- [📊 3D Performance Benchmarks](Performance-Spatial-Tree-3d-Performance)
 
 **Memory Management:**
 
@@ -1280,13 +1280,13 @@ Unity Helpers is built with performance as a top priority:
 - Cached delegates are 10-100x faster than raw `System.Reflection` (boxed scenarios improve the most)
 - Safe for IL2CPP and AOT platforms; capability overrides (`ReflectionHelpers.OverrideReflectionCapabilities`) let tests force expression/IL fallbacks
 - Run the benchmarks via **ReflectionPerformanceTests.Benchmark** (EditMode Test Runner) and commit the updated markdown section
-- [📘 Reflection Helpers Guide](Docs/features/utilities-Reflection-helpers) and [📊 Benchmarks](Docs/performance-Reflection-performance)
+- [📘 Reflection Helpers Guide](Features-Utilities-Reflection-Helpers) and [📊 Benchmarks](Performance-Reflection-Performance)
 
 **List Sorting:**
 
 - Multiple adaptive algorithms (`Ghost`, `Meteor`, `Power`, `Grail`, `Pattern-Defeating QuickSort`, `Insertion`, `Tim`, `Jesse`, `Green`, `Ska`, `Ipn`, `Smooth`, `Block`, `IPS4o`, `Power+`, `Glide`, `Flux`) tuned for `IList<T>`
 - Deterministic datasets (sorted, nearly sorted, shuffled) across sizes from 100 to 1,000,000
-- [📊 IList Sorting Performance Benchmarks](Docs/performance-Ilist-sorting-performance)
+- [📊 IList Sorting Performance Benchmarks](Performance-Ilist-Sorting-Performance)
 
 ---
 
@@ -1294,46 +1294,46 @@ Unity Helpers is built with performance as a top priority:
 
 **Start Here:**
 
-- 🚀 Getting Started — [Getting Started Guide](Docs/overview-Getting-started)
-- 🔍 Feature Index — [Complete A-Z Index](Docs/overview-Index)
-- 📖 Glossary — [Term Definitions](Docs/overview-Glossary)
+- 🚀 Getting Started — [Getting Started Guide](Overview-Getting-Started)
+- 🔍 Feature Index — [Complete A-Z Index](Overview-Index)
+- 📖 Glossary — [Term Definitions](Overview-Glossary)
 
 **Core Guides:**
 
-- Odin Migration Guide — [Migrate from Odin Inspector](Docs/guides-Odin-migration-guide)
-- Serialization Guide — [Serialization](Docs/features/serialization-Serialization)
-- Editor Tools Guide — [Editor Tools](Docs/features/editor-tools-Editor-tools-guide)
-- Math & Extensions — [Core Math & Extensions](Docs/features/utilities-Math-and-extensions)
-- Singletons — [Singleton Utilities](Docs/features/utilities-Singletons)
-- Relational Components — [Relational Components](Docs/features/relational-components-Relational-components)
-- Effects System — [Effects System](Docs/features/effects-Effects-system)
-- Data Structures — [Data Structures](Docs/features/utilities-Data-structures)
+- Odin Migration Guide — [Migrate from Odin Inspector](Guides-Odin-Migration-Guide)
+- Serialization Guide — [Serialization](Features-Serialization-Serialization)
+- Editor Tools Guide — [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide)
+- Math & Extensions — [Core Math & Extensions](Features-Utilities-Math-And-Extensions)
+- Singletons — [Singleton Utilities](Features-Utilities-Singletons)
+- Relational Components — [Relational Components](Features-Relational-Components-Relational-Components)
+- Effects System — [Effects System](Features-Effects-Effects-System)
+- Data Structures — [Data Structures](Features-Utilities-Data-Structures)
 
 **Spatial Trees:**
 
-- 2D Spatial Trees Guide — [2D Spatial Trees Guide](Docs/features/spatial-Spatial-trees-2d-guide)
-- 3D Spatial Trees Guide — [3D Spatial Trees Guide](Docs/features/spatial-Spatial-trees-3d-guide)
-- Spatial Tree Semantics — [Spatial Tree Semantics](Docs/features/spatial-Spatial-tree-semantics)
-- Spatial Tree 2D Performance — [Spatial Tree 2D Performance](Docs/performance-Spatial-tree-2d-performance)
-- Spatial Tree 3D Performance — [Spatial Tree 3D Performance](Docs/performance-Spatial-tree-3d-performance)
-- Hulls (Convex vs Concave) — [Hulls](Docs/features/spatial-Hulls)
+- 2D Spatial Trees Guide — [2D Spatial Trees Guide](Features-Spatial-Spatial-Trees-2d-Guide)
+- 3D Spatial Trees Guide — [3D Spatial Trees Guide](Features-Spatial-Spatial-Trees-3d-Guide)
+- Spatial Tree Semantics — [Spatial Tree Semantics](Features-Spatial-Spatial-Tree-Semantics)
+- Spatial Tree 2D Performance — [Spatial Tree 2D Performance](Performance-Spatial-Tree-2d-Performance)
+- Spatial Tree 3D Performance — [Spatial Tree 3D Performance](Performance-Spatial-Tree-3d-Performance)
+- Hulls (Convex vs Concave) — [Hulls](Features-Spatial-Hulls)
 
 **Performance & Reference:**
 
-- Reflection Performance Guide — [Reflection Benchmarks](Docs/performance-Reflection-performance)
-- Reflection AOT/Burst Validation — [IL2CPP & Burst Validation](./docs/features/utilities/reflection-helpers.md#il2cppwebgl-notes)
-- Reflection Benchmark Workflow — [Benchmarking & Verification](./docs/features/utilities/reflection-helpers.md#benchmarking--verification)
-- Random Performance — [Random Performance](Docs/performance-Random-performance)
-- Reflection Helpers — [Reflection Helpers](Docs/features/utilities-Reflection-helpers)
-- IList Sorting Performance — [IList Sorting Performance](Docs/performance-Ilist-sorting-performance)
+- Reflection Performance Guide — [Reflection Benchmarks](Performance-Reflection-Performance)
+- Reflection AOT/Burst Validation — [IL2CPP & Burst Validation](Features-Utilities-Reflection-Helpers#il2cppwebgl-notes)
+- Reflection Benchmark Workflow — [Benchmarking & Verification](Features-Utilities-Reflection-Helpers#benchmarking--verification)
+- Random Performance — [Random Performance](Performance-Random-Performance)
+- Reflection Helpers — [Reflection Helpers](Features-Utilities-Reflection-Helpers)
+- IList Sorting Performance — [IList Sorting Performance](Performance-Ilist-Sorting-Performance)
 
 **Project Info:**
 
 - Changelog — [Changelog](CHANGELOG)
-- License — [License](Docs/project-License)
-- Third‑Party Notices — [Third‑Party Notices](Docs/project-Third-party-notices)
-- Contributing — [Contributing](Docs/project-Contributing)
-- llms.txt — [LLM-Friendly Documentation](Docs/project-Llms-txt) | [llms.txt](./llms.txt)
+- License — [License](Project-License)
+- Third‑Party Notices — [Third‑Party Notices](Project-Third-Party-Notices)
+- Contributing — [Contributing](Project-Contributing)
+- llms.txt — [LLM-Friendly Documentation](Project-Llms-Txt) | [llms.txt](./llms.txt)
 
 ---
 
@@ -1345,20 +1345,20 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 - Dependabot PRs: Formatting fixes (CSharpier + Prettier + markdownlint) are applied automatically by CI.
 - Contributor PRs: Opt-in formatting is available.
-  - Comment on the PR with `/format` (Aliases: `/autofix`, `-Lint-fix`).
+  - Comment on the PR with `/format` (aliases: `/autofix`, `/lint-fix`).
     - If the PR branch is in this repo, the bot pushes a commit with fixes.
     - If the PR is from a fork, the bot opens a formatting PR targeting the base branch.
     - The commenter must be the PR author or a maintainer/collaborator.
   - Or run the Actions workflow manually: Actions → "Opt-in Formatting" → Run workflow → enter the PR number.
 - Not everything is auto-fixable: link checks and YAML linting may still require manual changes.
 
-See more details in [CONTRIBUTING](Docs/project-Contributing).
+See more details in [CONTRIBUTING](Project-Contributing).
 
 ---
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](Docs/project-License) file for details.
+This project is licensed under the MIT License - see the [LICENSE](Project-License) file for details.
 
 ## 2.0 Release Notes (Highlights)
 
@@ -1371,4 +1371,4 @@ This project is licensed under the MIT License - see the [LICENSE](Docs/project-
 - Minor robustness improvements:
   - Guarded stray `UnityEditor` imports in runtime files to ensure clean player builds.
 
-See [Serialization guide](Docs/features/serialization-Serialization) for AOT/IL2CPP guidance and Unity JSON options, and [Editor tools guide](Docs/features/editor-tools-Editor-tools-guide) for Editor tool usage details.
+See [Serialization guide](Features-Serialization-Serialization) for AOT/IL2CPP guidance and Unity JSON options, and [Editor tools guide](Features-Editor-Tools-Editor-Tools-Guide) for Editor tool usage details.

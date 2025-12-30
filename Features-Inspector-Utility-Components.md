@@ -109,7 +109,7 @@ height = 0
 
 ## ChildSpawner
 
-**What it does:** Conditionally instantiates prefabs as children based on environment (Editor/development-Release) with automatic duplicate prevention.
+**What it does:** Conditionally instantiates prefabs as children based on environment (editor/development/release) with automatic duplicate prevention.
 
 **Problem it solves:** Managing debug overlays, analytics, or development tools that should only exist in certain builds. Handles deduplication across scene loads and DontDestroyOnLoad scenarios.
 
@@ -361,7 +361,7 @@ Lower values = more frequent randomization = more visual variety but higher CPU 
 ❌ **Don't use for:**
 
 - Smooth following (use Vector3.Lerp in Update)
-- Physics-based following (Use joints-Springs)
+- Physics-based following (use joints/springs)
 - Complex multi-axis constraints (use Unity Constraints)
 
 ### How to Use
@@ -866,7 +866,7 @@ if (tracker.Started)
 
 Automatically syncs `PolygonCollider2D` shape to sprite's physics shape.
 
-**See:** [Editor Tools Guide - MatchColliderToSprite](../editor-tools/editor-tools-guide.md#matchcollidertosprite-editor)
+**See:** [Editor Tools Guide - MatchColliderToSprite](Editor-Tools-Editor-Tools-Guide#matchcollidertosprite-editor)
 
 ---
 
@@ -876,7 +876,7 @@ Automatically syncs `PolygonCollider2D` shape to sprite's physics shape.
 
 Reduces PolygonCollider2D point count using Douglas-Peucker simplification.
 
-**See:** [Editor Tools Guide - PolygonCollider2DOptimizer](../editor-tools/editor-tools-guide.md#polygoncollider2doptimizer-editor)
+**See:** [Editor Tools Guide - PolygonCollider2DOptimizer](Editor-Tools-Editor-Tools-Guide#polygoncollider2doptimizer-editor)
 
 ---
 
@@ -898,13 +898,13 @@ Reduces PolygonCollider2D point count using Douglas-Peucker simplification.
 ### Architecture
 
 - **CollisionProxy**: Great for composition, but don't overuse events everywhere
-- **SpriteRendererMetadata**: Document ownership in team code (Who can push-Pop)
+- **SpriteRendererMetadata**: Document ownership in team code (who can push/pop)
 - **AnimatorEnumStateMachine**: Keep enum names matching Animator parameters
 
 ---
 
 ## Related Documentation
 
-- [Math & Extensions](Utilities-Math-and-extensions) - Extension methods used by utilities
-- [Editor Tools Guide](Editor-tools-Editor-tools-guide) - Editor components
-- [Helpers Guide](Utilities-Helper-utilities) - Non-component helper classes
+- [Math & Extensions](Utilities-Math-And-Extensions) - Extension methods used by utilities
+- [Editor Tools Guide](Editor-Tools-Editor-Tools-Guide) - Editor components
+- [Helpers Guide](Utilities-Helper-Utilities) - Non-component helper classes

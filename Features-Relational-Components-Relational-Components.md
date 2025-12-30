@@ -5,7 +5,7 @@
 
 Visual
 
-![Relational Wiring](.images/relational-components/relational-wiring.svg)
+![Relational Wiring](images/relational-components/relational-wiring.svg)
 
 Auto-wire components in your hierarchy without `GetComponent` boilerplate. These attributes make common relationships explicit, robust, and easy to maintain.
 
@@ -20,13 +20,13 @@ Auto-wire components in your hierarchy without `GetComponent` boilerplate. These
 - **Lists** (e.g., `List<Rigidbody2D>`)
 - **HashSets** (e.g., `HashSet<Renderer>`)
 
-All attributes support optional assignment, filters (Tag-Name), depth limits, max results, and interface/base-type resolution.
+All attributes support optional assignment, filters (tag/name), depth limits, max results, and interface/base-type resolution.
 
 Having issues? Jump to Troubleshooting: see [Troubleshooting](#troubleshooting).
 
-Related systems: For data‑driven gameplay effects (attributes, tags, cosmetics), see [Effects System](Effects-Effects-system) and the [README section Effects, Attributes, and Tags](../../../README.md#effects-attributes-and-tags).
+Related systems: For data‑driven gameplay effects (attributes, tags, cosmetics), see [Effects System](Effects-Effects-System) and the [README section Effects, Attributes, and Tags](Home#effects-attributes-and-tags).
 
-Curious how these attributes stack up against manual `GetComponent*` loops? Check the [Relational Component Performance Benchmarks](../performance/relational-components-performance) for operations-per-second and allocation snapshots.
+Curious how these attributes stack up against manual `GetComponent*` loops? Check the [Relational Component Performance Benchmarks](Performance-Relational-Components-Performance) for operations-per-second and allocation snapshots.
 
 ## TL;DR — What Problem This Solves
 
@@ -125,7 +125,7 @@ Decorate private (or public) fields on a `MonoBehaviour` with a relational attri
 - `this.AssignParentComponents()` — only parents
 - `this.AssignChildComponents()` — only children
 
-Assignments happen at runtime (E.g., `Awake`-`OnEnable`), not at edit-time serialization.
+Assignments happen at runtime (e.g., `Awake`/`OnEnable`), not at edit-time serialization.
 
 ### Visual Search Patterns
 
@@ -260,7 +260,7 @@ Examples:
 
 - `Optional` (default: false)
   - If `false`, logs a descriptive error when no match is found
-  - If `true`, suppresses the error (Field remains null-Empty)
+  - If `true`, suppresses the error (field remains null/empty)
 
 - `IncludeInactive` (default: true)
   - If `true`, includes disabled components and inactive GameObjects
@@ -450,7 +450,7 @@ If you import Zenject/VContainer/Reflex as source code, .unitypackage, or raw DL
   - `_resolver.AssignRelationalHierarchy(existingRoot, includeInactiveChildren: true)`
   - `RelationalObjectPools.CreatePoolWithRelations(...)` + `pool.GetWithRelations(resolver)`
 
-- **Full walkthrough**: [DI – VContainer sample](../../Samples~/DI%20-%20VContainer/README)
+- **Full walkthrough**: [DI – VContainer sample](Samples~-Di%20-%20vcontainer-Readme)
 
 ### Zenject at a Glance
 
@@ -464,7 +464,7 @@ If you import Zenject/VContainer/Reflex as source code, .unitypackage, or raw DL
   - `_container.AssignRelationalHierarchy(existingRoot, includeInactiveChildren: true)`
   - Subclass `RelationalMemoryPool<T>` to hydrate pooled items on spawn.
 
-- **Full walkthrough**: [DI – Zenject sample](../../Samples~/DI%20-%20Zenject/README)
+- **Full walkthrough**: [DI – Zenject sample](Samples~-Di%20-%20zenject-Readme)
 
 ### Reflex at a Glance
 
@@ -478,7 +478,7 @@ If you import Zenject/VContainer/Reflex as source code, .unitypackage, or raw DL
   - `_container.InstantiateGameObjectWithRelations(rootPrefab, parent, includeInactiveChildren: true)` for full hierarchies.
   - `_container.AssignRelationalHierarchy(existingRoot, includeInactiveChildren: true)` to hydrate arbitrary hierarchies after manual instantiation.
 
-- **Full walkthrough**: [DI – Reflex sample](../../Samples~/DI%20-%20Reflex/README)
+- **Full walkthrough**: [DI – Reflex sample](Samples~-Di%20-%20reflex-Readme)
 
 - Reflex shares the same fallback behaviour: if the assigner is not bound, the helpers call `AssignRelationalComponents()` directly so you can adopt incrementally.
 
@@ -605,20 +605,20 @@ Common pitfalls and how to avoid them
 
 **Core Guides:**
 
-- [Getting Started](../overview/getting-started) - Your first 5 minutes with Unity Helpers
-- [Main README](../../README) - Complete feature overview
-- [Feature Index](../overview/index) - Alphabetical reference
+- [Getting Started](Overview-Getting-Started) - Your first 5 minutes with Unity Helpers
+- [Main README](Home) - Complete feature overview
+- [Feature Index](Overview-Index) - Alphabetical reference
 
 **Related Features:**
 
-- [Effects System](Effects-Effects-system) - Data-driven buffs/debuffs with attributes and tags
+- [Effects System](Effects-Effects-System) - Data-driven buffs/debuffs with attributes and tags
 - [Singletons](Utilities-Singletons) - Runtime and ScriptableObject singleton patterns
-- [Editor Tools](Editor-tools-Editor-tools-guide) - Attribute Metadata Cache generator
+- [Editor Tools](Editor-Tools-Editor-Tools-Guide) - Attribute Metadata Cache generator
 
 **DI Integration Samples:**
 
-- [VContainer Integration](../../Samples~/DI%20-%20VContainer/README) - Complete VContainer setup guide
-- [Zenject Integration](../../Samples~/DI%20-%20Zenject/README) - Complete Zenject setup guide
-- [Reflex Integration](../../Samples~/DI%20-%20Reflex/README) - Complete Reflex setup guide
+- [VContainer Integration](Samples~-Di%20-%20vcontainer-Readme) - Complete VContainer setup guide
+- [Zenject Integration](Samples~-Di%20-%20zenject-Readme) - Complete Zenject setup guide
+- [Reflex Integration](Samples~-Di%20-%20reflex-Readme) - Complete Reflex setup guide
 
-**Need help?** [Open an issue](Https://github.com/wallstop/unity-helpers-Issues) | [Troubleshooting](#troubleshooting)
+**Need help?** [Open an issue](https://github.com/wallstop/unity-helpers/issues) | [Troubleshooting](#troubleshooting)

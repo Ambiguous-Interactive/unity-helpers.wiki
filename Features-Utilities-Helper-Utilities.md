@@ -46,7 +46,7 @@ Unity allocates a new `WaitForSeconds`/`WaitForSecondsRealtime` every time you y
 >
 > This ensures settings persist across:
 >
-> - **Domain reloads** (Script recompilation, entering-Exiting play mode) — Via `[InitializeOnLoadMethod]`
+> - **Domain reloads** (script recompilation, entering/exiting play mode) — Via `[InitializeOnLoadMethod]`
 > - **Editor restarts** — The asset is saved to disk and reloads automatically
 > - **Standalone builds** — The asset ships under `Resources/` and auto-applies via `[RuntimeInitializeOnLoadMethod]`
 >
@@ -515,7 +515,7 @@ using (var buffer = Buffers<Transform>.List.Get())
 
 **Problem it solves:** Unity APIs can only be called from the main thread. Background Tasks/threads can't directly manipulate GameObjects. This marshals callbacks back to the main thread.
 
-See the dedicated [Unity Main Thread Dispatcher guide](Logging-Unity-main-thread-dispatcher) for details about auto-creation, queue limits, the `AutoCreationScope` helper, and the `CreateTestScope(...)` convenience method that packages can use in their own test fixtures.
+See the dedicated [Unity Main Thread Dispatcher guide](Logging-Unity-Main-Thread-Dispatcher) for details about auto-creation, queue limits, the `AutoCreationScope` helper, and the `CreateTestScope(...)` convenience method that packages can use in their own test fixtures.
 
 ```csharp
 using WallstopStudios.UnityHelpers.Core.Helper;
@@ -558,7 +558,7 @@ async Task<string> GetTextFromMainThread()
 
 ## Logging
 
-Use the [Logging Extensions guide](Logging-Logging-extensions) for:
+Use the [Logging Extensions guide](Logging-Logging-Extensions) for:
 
 - Rich text tags applied directly inside interpolated strings (`$"{value:b,color=red}"`)
 - Thread-aware logging helpers (`this.Log`, `this.LogWarn`, `this.LogError`, `this.LogDebug`)
@@ -736,7 +736,7 @@ string[] buildScenes = SceneHelper.GetScenesInBuild();
 using WallstopStudios.UnityHelpers.Core.Helper;
 
 // RAII pattern - scene unloaded when disposed
-using (Var scope = SceneHelper.GetObjectOfTypeInScene<LevelConfig>("Scenes-LevelData"))
+using (var scope = SceneHelper.GetObjectOfTypeInScene<LevelConfig>("Scenes/LevelData"))
 {
     if (scope.HasObject)
     {
@@ -1035,7 +1035,7 @@ foreach (string varName in Helpers.CiEnvironmentVariables.All)
 
 ## Related Documentation
 
-- [Math & Extensions](math-and-extensions) - Extension methods on built-in types
-- [Utility Components](Inspector-Utility-components) - MonoBehaviour-based utilities
-- [Reflection Helpers](reflection-helpers) - High-performance reflection utilities
-- [Singletons](singletons) - RuntimeSingleton and ScriptableObjectSingleton
+- [Math & Extensions](Math-And-Extensions) - Extension methods on built-in types
+- [Utility Components](Inspector-Utility-Components) - MonoBehaviour-based utilities
+- [Reflection Helpers](Reflection-Helpers) - High-performance reflection utilities
+- [Singletons](Singletons) - RuntimeSingleton and ScriptableObjectSingleton

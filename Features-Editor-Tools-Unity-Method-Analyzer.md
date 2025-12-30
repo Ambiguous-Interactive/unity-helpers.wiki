@@ -24,7 +24,7 @@ The Unity Method Analyzer scans your project's C# files and identifies common mi
 
 ## Overview
 
-![Unity Method Analyzer window showing detected issues](.images/editor-tools/unity-method-analyzer/analyzer-overview.png)
+![Unity Method Analyzer window showing detected issues](images/editor-tools/unity-method-analyzer/analyzer-overview.png)
 
 The Unity Method Analyzer provides:
 
@@ -53,7 +53,7 @@ The Unity Method Analyzer provides:
 
 **Menu:** `Tools > Wallstop Studios > Unity Helpers > Unity Method Analyzer`
 
-![Opening the Unity Method Analyzer from the menu](.images/editor-tools/unity-method-analyzer/open-analyzer-menu.png)
+![Opening the Unity Method Analyzer from the menu](images/editor-tools/unity-method-analyzer/open-analyzer-menu.png)
 
 ### Your First Scan
 
@@ -62,7 +62,7 @@ The Unity Method Analyzer provides:
 3. **Click "Analyze Code"** — Wait for the progress bar to complete
 4. **Review results** — Issues appear grouped by file, severity, or category
 
-![Running your first analysis scan](.images/editor-tools/unity-method-analyzer/first-scan.gif)
+![Running your first analysis scan](images/editor-tools/unity-method-analyzer/first-scan.gif)
 
 ---
 
@@ -199,20 +199,20 @@ public class Boss : BaseEnemy
 
 Configure which directories to scan:
 
-![Managing source directories in the analyzer](.images/editor-tools/unity-method-analyzer/source-directories.gif)
+![Managing source directories in the analyzer](images/editor-tools/unity-method-analyzer/source-directories.gif)
 
 - **Click "+"** to add a new directory
 - **Click "..."** to browse for a different path
 - **Click "-"** to remove a directory
 - **Red paths** indicate directories that don't exist
 
-**Tip:** Add only relevant directories (E.g., `Assets-Scripts`) to speed up analysis.
+**Tip:** Add only relevant directories (e.g., `Assets/Scripts`) to speed up analysis.
 
 ### Understanding the Results Tree
 
 The results are displayed in a hierarchical tree view:
 
-![Results tree showing issues grouped by file](.images/editor-tools/unity-method-analyzer/results-tree.png)
+![Results tree showing issues grouped by file](images/editor-tools/unity-method-analyzer/results-tree.png)
 
 - **Expand/collapse** groups with the arrow
 - **Single-click** an issue to see details in the panel below
@@ -223,7 +223,7 @@ The results are displayed in a hierarchical tree view:
 
 When you select an issue, the detail panel shows:
 
-![Issue detail panel with full information](.images/editor-tools/unity-method-analyzer/issue-detail-panel.png)
+![Issue detail panel with full information](images/editor-tools/unity-method-analyzer/issue-detail-panel.png)
 
 - **File path** and line number
 - **Class and method** names
@@ -244,13 +244,13 @@ Organize results by:
 - **Severity** — Group by Critical/High/Medium/Low/Info
 - **Category** — Group by Unity Lifecycle/Unity Inheritance/General
 
-![Switching between grouping modes](.images/editor-tools/unity-method-analyzer/grouping-modes.gif)
+![Switching between grouping modes](images/editor-tools/unity-method-analyzer/grouping-modes.gif)
 
 ### Severity Filter
 
 Focus on specific severity levels:
 
-![Filtering by severity level](.images/editor-tools/unity-method-analyzer/severity-filter.gif)
+![Filtering by severity level](images/editor-tools/unity-method-analyzer/severity-filter.gif)
 
 ### Category Filter
 
@@ -265,7 +265,7 @@ Focus on specific issue categories:
 
 Free-text search across all issue fields:
 
-![Using the search filter](.images/editor-tools/unity-method-analyzer/search-filter.gif)
+![Using the search filter](images/editor-tools/unity-method-analyzer/search-filter.gif)
 
 Search matches against:
 
@@ -282,7 +282,7 @@ Search matches against:
 
 Click **"Export ▾"** to access export options:
 
-![Export menu dropdown](.images/editor-tools/unity-method-analyzer/export-menu.png)
+![Export menu dropdown](images/editor-tools/unity-method-analyzer/export-menu.png)
 
 #### Copy Options
 
