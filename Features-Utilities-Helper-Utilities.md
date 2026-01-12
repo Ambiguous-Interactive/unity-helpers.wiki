@@ -1035,7 +1035,9 @@ foreach (string varName in Helpers.CiEnvironmentVariables.All)
 
 ## Related Documentation
 
+- [Intelligent Pooling System](Pooling-Guide) - Advanced object pooling with auto-purging
 - [Math & Extensions](Math-And-Extensions) - Extension methods on built-in types
 - [Utility Components](Inspector-Utility-Components) - MonoBehaviour-based utilities
 - [Reflection Helpers](Reflection-Helpers) - High-performance reflection utilities
 - [Singletons](Singletons) - RuntimeSingleton and ScriptableObjectSingleton
+- [Data Structures](Data-Structures) - Cache, spatial trees, and other collections

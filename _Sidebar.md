@@ -44,6 +44,7 @@
 - [Data Structures](Features-Utilities-Data-Structures)
 - [Helper Utilities](Features-Utilities-Helper-Utilities)
 - [Math And Extensions](Features-Utilities-Math-And-Extensions)
+- [Pooling Guide](Features-Utilities-Pooling-Guide)
 - [Random Generators](Features-Utilities-Random-Generators)
 - [Reflection Helpers](Features-Utilities-Reflection-Helpers)
 - [Singletons](Features-Utilities-Singletons)
@@ -57,6 +58,7 @@
 - [Odin Migration Guide](Guides-Odin-Migration-Guide)
 
 ### Performance
+- [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
 - [Random Performance](Performance-Random-Performance)
 - [Reflection Performance](Performance-Reflection-Performance)
