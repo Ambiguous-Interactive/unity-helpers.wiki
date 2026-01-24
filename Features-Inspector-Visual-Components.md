@@ -1,6 +1,3 @@
----
----
-
 # Visual Components Guide
 
 ## TL;DR — Why Use These
@@ -332,7 +329,7 @@ image.shapeMask = myMaskTexture; // Black areas are transparent
 ## Related Documentation
 
 - [Editor Tools Guide](Editor-Tools-Editor-Tools-Guide) - EnhancedImage editor integration
-- [Samples](../../../Samples~/) - Example projects for each component
+- Samples - Example projects in `Samples~` folder in the repository
 - [Math & Extensions](Utilities-Math-And-Extensions) - Color utilities used internally
 
 ---

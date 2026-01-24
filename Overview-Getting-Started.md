@@ -1,6 +1,3 @@
----
----
-
 # Getting Started with Unity Helpers
 
 **Welcome! You're about to save yourself weeks of repetitive work.**
@@ -104,7 +101,7 @@ Comprehensive deep-dive (best for team leads and senior developers):
 See it working first, understand the theory later:
 
 1. Follow the [3 Quick Wins](#three-quick-wins-5-minutes) below
-2. Explore the [Samples~ folder](../../Samples~/) for DI integration examples
+2. Explore the Samples~ folder (see sample README files in the repo) for DI integration examples
 3. Modify examples for your specific needs
 4. Read the detailed guides when you need to go deeper
 
@@ -213,7 +210,7 @@ public class Player : MonoBehaviour
   - VContainer: in `LifetimeScope.Configure`, call `builder.RegisterRelationalComponents()`.
   - Zenject/Extenject: add `RelationalComponentsInstaller` to your `SceneContext` and (optionally) enable the scene scan on initialize.
   - Reflex: attach `RelationalComponentsInstaller` alongside your `SceneScope`. The installer binds the assigner, hydrates the active scene, and can listen for additive scenes. Use `ContainerRelationalExtensions` helpers (`InjectWithRelations`, `InstantiateGameObjectWithRelations`, etc.) when spawning objects through the container.
-- Samples: [DI – VContainer](Samples~-Di%20-%20vcontainer-Readme), [DI – Zenject](Samples~-Di%20-%20zenject-Readme), [DI – Reflex](Samples~-Di%20-%20reflex-Readme)
+- Samples: See sample folders in the repository for VContainer, Zenject, and Reflex integration examples
 - Full guide with scenarios and testing tips: [Dependency Injection Integrations](Features-Relational-Components-Relational-Components#dependency-injection-integrations)
 
 ### 3. Spatial Queries in 60 Seconds 🟡 Intermediate
@@ -268,7 +265,7 @@ Based on your needs:
 ### For Gameplay Programmers
 
 1. **Master the Effects System** - Data-driven buffs/debuffs
-   - Start: [Effects System TL;DR](Features-Effects-Effects-System#tldr--what-problem-this-solves)
+   - Start: [Effects System TL;DR](Features-Effects-Effects-System#tldr-what-problem-this-solves)
    - Why: Build status effects without writing repetitive code
 
 2. **Use Spatial Trees for AI** - Efficient awareness systems
@@ -387,7 +384,7 @@ Pick one feature that solves your immediate problem:
 
 **DI Integration:**
 
-- [VContainer Sample](Samples~-Di%20-%20vcontainer-Readme) - VContainer integration guide
-- [Zenject Sample](Samples~-Di%20-%20zenject-Readme) - Zenject integration guide
+- VContainer Sample - VContainer integration guide (see Samples~ folder in repo)
+- Zenject Sample - Zenject integration guide (see Samples~ folder in repo)
 
 **Need help?** [Open an issue](https://github.com/wallstop/unity-helpers/issues) or check [Troubleshooting](Features-Relational-Components-Relational-Components#troubleshooting)

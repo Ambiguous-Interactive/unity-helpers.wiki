@@ -1,6 +1,3 @@
----
----
-
 # Relational Component Attributes
 
 Visual
@@ -450,7 +447,7 @@ If you import Zenject/VContainer/Reflex as source code, .unitypackage, or raw DL
   - `_resolver.AssignRelationalHierarchy(existingRoot, includeInactiveChildren: true)`
   - `RelationalObjectPools.CreatePoolWithRelations(...)` + `pool.GetWithRelations(resolver)`
 
-- **Full walkthrough**: [DI – VContainer sample](Samples~-Di%20-%20vcontainer-Readme)
+- **Full walkthrough**: See `Samples~/DI - VContainer` folder in the repository
 
 ### Zenject at a Glance
 
@@ -464,7 +461,7 @@ If you import Zenject/VContainer/Reflex as source code, .unitypackage, or raw DL
   - `_container.AssignRelationalHierarchy(existingRoot, includeInactiveChildren: true)`
   - Subclass `RelationalMemoryPool<T>` to hydrate pooled items on spawn.
 
-- **Full walkthrough**: [DI – Zenject sample](Samples~-Di%20-%20zenject-Readme)
+- **Full walkthrough**: See `Samples~/DI - Zenject` folder in the repository
 
 ### Reflex at a Glance
 
@@ -478,7 +475,7 @@ If you import Zenject/VContainer/Reflex as source code, .unitypackage, or raw DL
   - `_container.InstantiateGameObjectWithRelations(rootPrefab, parent, includeInactiveChildren: true)` for full hierarchies.
   - `_container.AssignRelationalHierarchy(existingRoot, includeInactiveChildren: true)` to hydrate arbitrary hierarchies after manual instantiation.
 
-- **Full walkthrough**: [DI – Reflex sample](Samples~-Di%20-%20reflex-Readme)
+- **Full walkthrough**: See `Samples~/DI - Reflex` folder in the repository
 
 - Reflex shares the same fallback behaviour: if the assigner is not bound, the helpers call `AssignRelationalComponents()` directly so you can adopt incrementally.
 
@@ -617,8 +614,8 @@ Common pitfalls and how to avoid them
 
 **DI Integration Samples:**
 
-- [VContainer Integration](Samples~-Di%20-%20vcontainer-Readme) - Complete VContainer setup guide
-- [Zenject Integration](Samples~-Di%20-%20zenject-Readme) - Complete Zenject setup guide
-- [Reflex Integration](Samples~-Di%20-%20reflex-Readme) - Complete Reflex setup guide
+- VContainer Integration - See `Samples~/DI - VContainer` folder in the repository
+- Zenject Integration - See `Samples~/DI - Zenject` folder in the repository
+- Reflex Integration - See `Samples~/DI - Reflex` folder in the repository
 
 **Need help?** [Open an issue](https://github.com/wallstop/unity-helpers/issues) | [Troubleshooting](#troubleshooting)
