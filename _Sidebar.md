@@ -57,6 +57,7 @@
 
 ### Guides
 - [Odin Migration Guide](Guides-Odin-Migration-Guide)
+- [Unity Devcontainer Licensing](Guides-Unity-Devcontainer-Licensing)
 
 ### Performance
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
