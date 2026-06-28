@@ -56,6 +56,7 @@
 - [Unity Method Analyzer](Features-Editor-Tools-Unity-Method-Analyzer)
 
 ### Guides
+- [Mcp Local Setup](Guides-Mcp-Local-Setup)
 - [Odin Migration Guide](Guides-Odin-Migration-Guide)
 - [Unity Devcontainer Licensing](Guides-Unity-Devcontainer-Licensing)
 
