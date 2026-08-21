@@ -330,7 +330,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 **Random Extensions** - Random vectors, colors, weighted selection, subset sampling
 → [Random Generators Guide](Features-Utilities-Random-Generators)
 
-**Random Generators** - 15+ high-performance PRNG implementations
+**Random Generators** - 20+ high-performance PRNG implementations
 → [Random Generators Guide](Features-Utilities-Random-Generators) | [Random Performance](Performance-Random-Performance)
 
 **Range<T>** - Inclusive/exclusive range helper
