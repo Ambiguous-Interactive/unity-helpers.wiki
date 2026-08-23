@@ -62,6 +62,7 @@
 - [Unity Devcontainer Licensing](Guides-Unity-Devcontainer-Licensing)
 
 ### Performance
+- [Analyzers](Performance-Analyzers)
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
 - [Random Performance](Performance-Random-Performance)
