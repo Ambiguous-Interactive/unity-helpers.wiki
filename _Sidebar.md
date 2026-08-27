@@ -64,6 +64,7 @@
 ### Performance
 - [Analyzers](Performance-Analyzers)
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
+- [Dictionary Key Performance](Performance-Dictionary-Key-Performance)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
 - [Random Performance](Performance-Random-Performance)
 - [Reflection Performance](Performance-Reflection-Performance)
