@@ -52,6 +52,7 @@
 
 ### Editor Tools
 - [Asset Change Detection](Features-Editor-Tools-Asset-Change-Detection)
+- [Asset Validation](Features-Editor-Tools-Asset-Validation)
 - [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide)
 - [Failed Tests Exporter](Features-Editor-Tools-Failed-Tests-Exporter)
 - [Unity Method Analyzer](Features-Editor-Tools-Unity-Method-Analyzer)
