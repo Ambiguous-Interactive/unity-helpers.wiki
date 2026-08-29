@@ -29,6 +29,7 @@
 ### Serialization
 - [Serialization Types](Features-Serialization-Serialization-Types)
 - [Serialization](Features-Serialization-Serialization)
+- [Wallstop Proto Public Survey](Features-Serialization-Wallstop-Proto-Public-Survey)
 
 ### Spatial Trees
 - [Hulls](Features-Spatial-Hulls)
@@ -66,6 +67,7 @@
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
 - [Dictionary Key Performance](Performance-Dictionary-Key-Performance)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
+- [Json Codegen Performance](Performance-Json-Codegen-Performance)
 - [Random Performance](Performance-Random-Performance)
 - [Reflection Performance](Performance-Reflection-Performance)
 - [Performance](Performance-Relational-Components-Performance)

@@ -166,7 +166,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Data Structures](Features-Utilities-Data-Structures#binary-heap-priority-queue) | [README](Home#data-structures)
 
 **Helpers Class** - General utilities (layers, sprites, components)
-→ [Helper Utilities](Features-Utilities-Helper-Utilities#gameplay-helpers) | [README](Home#core-math-extensions)
+→ [Helper Utilities](Features-Utilities-Helper-Utilities#gameplay-helpers) | [README](Home#core-math-and-extensions)
 
 **Hulls** - Convex vs concave hull algorithms
 → [Hulls Guide](Features-Spatial-Hulls)
@@ -190,7 +190,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 **Inspector Tooling Overview** - Complete guide to inspector attributes and serialization types
 → [Inspector Overview](Features-Inspector-Inspector-Overview)
 
-**IntDropdown** - Integer dropdown property drawer
+**IntDropDown** - Integer dropdown property drawer
 → [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide#intdropdown-property-drawer) | [Inspector Selection Attributes](Features-Inspector-Inspector-Selection-Attributes#intdropdown)
 
 **IRandom Interface** - Common interface for all RNGs
@@ -217,7 +217,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Math & Extensions](Features-Utilities-Math-And-Extensions#geometry)
 
 **LineHelper** - Douglas-Peucker simplification
-→ [Math & Extensions](Features-Utilities-Math-And-Extensions#geometry) | [README](Home#core-math-extensions)
+→ [Math & Extensions](Features-Utilities-Math-And-Extensions#geometry) | [README](Home#core-math-and-extensions)
 
 **llms.txt** - LLM-friendly documentation for AI assistants
 → [llms.txt](https://github.com/wallstop/unity-helpers/blob/main/llms.txt)
@@ -233,7 +233,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 ## M
 
 **Math Helpers** - Positive modulo, wrapped arithmetic, geometry
-→ [Math & Extensions Guide](Features-Utilities-Math-And-Extensions) | [README](Home#core-math-extensions)
+→ [Math & Extensions Guide](Features-Utilities-Math-And-Extensions) | [README](Home#core-math-and-extensions)
 
 **MatchColliderToSprite** - Sync collider shape to sprite
 → [Utility Components](Features-Inspector-Utility-Components#matchcollidertosprite) | [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide#matchcollidertosprite-editor)

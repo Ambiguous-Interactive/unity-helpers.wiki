@@ -194,7 +194,7 @@ Provide designer-friendly selection controls:
 
 - **[WEnumToggleButtons](Inspector-Selection-Attributes#wenumtogglebuttons)** - Visual toggle buttons for enums and flag enums
 - **[WValueDropDown](Inspector-Selection-Attributes#wvaluedropdown)** - Generic dropdown for any type
-- **[IntDropdown](Inspector-Selection-Attributes#intdropdown)** - Integer selection from predefined values
+- **[IntDropDown](Inspector-Selection-Attributes#intdropdown)** - Integer selection from predefined values
 - **[StringInList](Inspector-Selection-Attributes#stringinlist)** - String selection with search and pagination
 
 ```csharp
@@ -415,7 +415,7 @@ For individual feature examples, see the detailed guides linked above.
 - **[Inspector Inline Editor](Inspector-Inline-Editor)** - WInLineEditor for nested object editing
 - **[Inspector Buttons](Inspector-Button)** - WButton for method invocation
 - **[Inspector Conditional Display](Inspector-Conditional-Display)** - WShowIf for dynamic visibility
-- **[Inspector Selection Attributes](Inspector-Selection-Attributes)** - WEnumToggleButtons, WValueDropDown, IntDropdown, StringInList
+- **[Inspector Selection Attributes](Inspector-Selection-Attributes)** - WEnumToggleButtons, WValueDropDown, IntDropDown, StringInList
 - **[Inspector Validation Attributes](Inspector-Validation-Attributes)** - WReadOnly, WNotNull
 
 ### Serialization
