@@ -56,6 +56,7 @@
 - [Authored Asset Validation](Features-Editor-Tools-Authored-Asset-Validation)
 - [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide)
 - [Failed Tests Exporter](Features-Editor-Tools-Failed-Tests-Exporter)
+- [Test Run Reporter](Features-Editor-Tools-Test-Run-Reporter)
 - [Unity Method Analyzer](Features-Editor-Tools-Unity-Method-Analyzer)
 
 ### Guides
