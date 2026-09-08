@@ -61,7 +61,9 @@
 - [Unity Method Analyzer](Features-Editor-Tools-Unity-Method-Analyzer)
 
 ### Guides
+- [Ai Model Backends](Guides-Ai-Model-Backends)
 - [Bundled Assembly Conflicts](Guides-Bundled-Assembly-Conflicts)
+- [Mcp Ecosystem](Guides-Mcp-Ecosystem)
 - [Mcp Local Setup](Guides-Mcp-Local-Setup)
 - [Odin Migration Guide](Guides-Odin-Migration-Guide)
 - [Unity Devcontainer Licensing](Guides-Unity-Devcontainer-Licensing)
