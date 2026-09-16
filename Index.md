@@ -142,7 +142,7 @@ Pick your starting point based on your biggest pain point:
 | Slow spatial searches             | [**Spatial Trees**](Features-Spatial-Spatial-Trees-2d-Guide) - O(log n) queries                                               | ~5 minutes    |
 | Random is too slow/limited        | [**Random Generators**](Features-Utilities-Random-Generators) - 10-15x faster with weighted selection, Gaussian, Perlin noise | ~1 minute     |
 | Need save/load system             | [**Serialization**](Features-Serialization-Serialization) - Unity types supported                                             | ~10 minutes   |
-| Manual sprite workflows           | [**Editor Tools**](Features-Editor-Tools-Editor-Tools-Guide) - 20+ automation tools                                           | ~3 minutes    |
+| Manual sprite workflows           | [**Editor Tools**](Features-Editor-Tools-Editor-Tools-Guide) - 30+ automation tools                                           | ~3 minutes    |
 
 !!! tip "Not sure where to start?"
 

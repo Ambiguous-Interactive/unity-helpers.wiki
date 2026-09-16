@@ -443,7 +443,7 @@ For individual feature examples, see the detailed guides linked above.
 ## See Also
 
 - **[Odin Inspector Migration Guide](Guides-Odin-Migration-Guide)** - Step-by-step migration from Odin Inspector
-- **[Editor Tools Guide](Editor-Tools-Editor-Tools-Guide)** - 20+ automation tools for sprites, animations, validation
+- **[Editor Tools Guide](Editor-Tools-Editor-Tools-Guide)** - 30+ automation tools for sprites, animations, validation
 - **[Relational Components](Relational-Components-Relational-Components)** - Auto-wire components with attributes
 - **[Effects System](Effects-Effects-System)** - Data-driven buffs/debuffs
 - **[Main Documentation](Home)** - Complete feature list
