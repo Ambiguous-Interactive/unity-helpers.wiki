@@ -266,7 +266,7 @@ Unity-friendly wrappers for complex data:
 - **[WGuid](Serialization-Serialization-Types#wguid)** - Immutable GUID using two longs (optimized for Unity serialization)
 - **[SerializableDictionary](Serialization-Serialization-Types#serializabledictionary)** - Key/value pairs with custom drawer
 - **[SerializableSet](Serialization-Serialization-Types#serializablehashset--serializablesortedset)** - HashSet and SortedSet with duplicate detection, pagination, reordering
-- **[SerializableType](Serialization-Serialization-Types#serializabletype)** - Type references that survive refactoring
+- **[SerializableType](Serialization-Serialization-Types#serializabletype)** - Type references with assembly-move recovery
 - **[SerializableNullable](Serialization-Serialization-Types#serializablenullable)** - Nullable value types
 
 ![WGuid, dictionary, sets, types, nullables in action](images/inspector/serialization-overview.gif)

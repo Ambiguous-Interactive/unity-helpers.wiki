@@ -382,7 +382,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 **SerializableNullable** - Unity-friendly nullable value wrapper
 → [Serialization Types](Features-Serialization-Serialization-Types#serializablenullable)
 
-**SerializableType** - Type reference that survives refactoring
+**SerializableType** - Type reference with assembly-move recovery
 → [Serialization Types](Features-Serialization-Serialization-Types#serializabletype)
 
 **Singletons** - Runtime and ScriptableObject singleton patterns
