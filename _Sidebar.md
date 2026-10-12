@@ -47,6 +47,7 @@
 - [Math And Extensions](Features-Utilities-Math-And-Extensions)
 - [Pooling Guide](Features-Utilities-Pooling-Guide)
 - [Random Generators](Features-Utilities-Random-Generators)
+- [Reference Identity](Features-Utilities-Reference-Identity)
 - [Reflection Helpers](Features-Utilities-Reflection-Helpers)
 - [Singletons](Features-Utilities-Singletons)
 
@@ -56,6 +57,7 @@
 - [Authored Asset Validation](Features-Editor-Tools-Authored-Asset-Validation)
 - [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide)
 - [Failed Tests Exporter](Features-Editor-Tools-Failed-Tests-Exporter)
+- [Scene Canonicalization](Features-Editor-Tools-Scene-Canonicalization)
 - [Sprite Animation Motion](Features-Editor-Tools-Sprite-Animation-Motion)
 - [Test Run Reporter](Features-Editor-Tools-Test-Run-Reporter)
 - [Unity Method Analyzer](Features-Editor-Tools-Unity-Method-Analyzer)
