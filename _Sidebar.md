@@ -65,6 +65,7 @@
 ### Guides
 - [Ai Model Backends](Guides-Ai-Model-Backends)
 - [Bundled Assembly Conflicts](Guides-Bundled-Assembly-Conflicts)
+- [Devcontainer Persistence](Guides-Devcontainer-Persistence)
 - [Mcp Ecosystem](Guides-Mcp-Ecosystem)
 - [Mcp Local Setup](Guides-Mcp-Local-Setup)
 - [Odin Migration Guide](Guides-Odin-Migration-Guide)
