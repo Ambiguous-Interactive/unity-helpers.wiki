@@ -74,6 +74,7 @@
 ### Performance
 - [Analyzers](Performance-Analyzers)
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
+- [Bendable Line Sampling](Performance-Bendable-Line-Sampling)
 - [Dictionary Key Performance](Performance-Dictionary-Key-Performance)
 - [Enumeration Audit](Performance-Enumeration-Audit)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
