@@ -75,6 +75,7 @@
 - [Analyzers](Performance-Analyzers)
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
 - [Bendable Line Sampling](Performance-Bendable-Line-Sampling)
+- [Bit Lookup Tables](Performance-Bit-Lookup-Tables)
 - [Dictionary Key Performance](Performance-Dictionary-Key-Performance)
 - [Enumeration Audit](Performance-Enumeration-Audit)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
@@ -86,6 +87,7 @@
 - [Tree 2d Performance](Performance-Spatial-Tree-2d-Performance)
 - [Tree 3d Performance](Performance-Spatial-Tree-3d-Performance)
 - [Sprite Bounds Row Scan](Performance-Sprite-Bounds-Row-Scan)
+- [Sprite Ink Traversal](Performance-Sprite-Ink-Traversal)
 
 ### Project
 - [Changelog](CHANGELOG)
