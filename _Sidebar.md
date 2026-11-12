@@ -85,6 +85,7 @@
 - [Performance](Performance-Relational-Components-Performance)
 - [Tree 2d Performance](Performance-Spatial-Tree-2d-Performance)
 - [Tree 3d Performance](Performance-Spatial-Tree-3d-Performance)
+- [Sprite Bounds Row Scan](Performance-Sprite-Bounds-Row-Scan)
 
 ### Project
 - [Changelog](CHANGELOG)
