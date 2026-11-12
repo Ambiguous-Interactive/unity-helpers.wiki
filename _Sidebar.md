@@ -84,10 +84,12 @@
 - [Random Performance](Performance-Random-Performance)
 - [Reflection Performance](Performance-Reflection-Performance)
 - [Performance](Performance-Relational-Components-Performance)
+- [Singleton Policy Fixtures](Performance-Singleton-Policy-Fixtures)
 - [Tree 2d Performance](Performance-Spatial-Tree-2d-Performance)
 - [Tree 3d Performance](Performance-Spatial-Tree-3d-Performance)
 - [Sprite Bounds Row Scan](Performance-Sprite-Bounds-Row-Scan)
 - [Sprite Ink Traversal](Performance-Sprite-Ink-Traversal)
+- [Sprite Region Read](Performance-Sprite-Region-Read)
 
 ### Project
 - [Changelog](CHANGELOG)
