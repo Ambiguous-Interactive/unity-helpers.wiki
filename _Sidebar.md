@@ -80,6 +80,7 @@
 - [Enumeration Audit](Performance-Enumeration-Audit)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
 - [Json Codegen Performance](Performance-Json-Codegen-Performance)
+- [Local Pools](Performance-Local-Pools)
 - [Ownership Audit](Performance-Ownership-Audit)
 - [Random Performance](Performance-Random-Performance)
 - [Reflection Performance](Performance-Reflection-Performance)
