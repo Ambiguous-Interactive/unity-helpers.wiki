@@ -90,6 +90,7 @@
 - [Sprite Bounds Row Scan](Performance-Sprite-Bounds-Row-Scan)
 - [Sprite Ink Traversal](Performance-Sprite-Ink-Traversal)
 - [Sprite Region Read](Performance-Sprite-Region-Read)
+- [Synchronous Test Lifecycle](Performance-Synchronous-Test-Lifecycle)
 
 ### Project
 - [Changelog](CHANGELOG)
