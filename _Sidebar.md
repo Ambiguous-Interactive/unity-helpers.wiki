@@ -77,6 +77,7 @@
 - [Bendable Line Sampling](Performance-Bendable-Line-Sampling)
 - [Bit Lookup Tables](Performance-Bit-Lookup-Tables)
 - [Dictionary Key Performance](Performance-Dictionary-Key-Performance)
+- [Enum Helpers Performance](Performance-Enum-Helpers-Performance)
 - [Enumeration Audit](Performance-Enumeration-Audit)
 - [Ilist Sorting Performance](Performance-Ilist-Sorting-Performance)
 - [Json Codegen Performance](Performance-Json-Codegen-Performance)
