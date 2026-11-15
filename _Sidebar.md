@@ -73,6 +73,7 @@
 - [Unity Devcontainer Licensing](Guides-Unity-Devcontainer-Licensing)
 
 ### Performance
+- [Agent Iteration](Performance-Agent-Iteration)
 - [Analyzers](Performance-Analyzers)
 - [Baseline Tests Performance](Performance-Baseline-Tests-Performance)
 - [Bendable Line Sampling](Performance-Bendable-Line-Sampling)
