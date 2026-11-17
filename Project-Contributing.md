@@ -183,9 +183,154 @@ Claims still prevent retries after uncertain mutations. CLI stdout and summaries
 Release admission retains the original handling of empty container fork flags, requires string
 branch names, and rejects non-JSON numbers and incompatible package encodings before publication.
 
+Local push-default configuration shares typed Python policy through locked uv.
+Write failures name the failed key; Bash keeps the Git failure status. Bootstrap or
+protocol failures preserve a prior native exit value or its absence.
+The Bash and PowerShell commands retain their caller-specific behavior. The dot-sourced
+PowerShell helper still returns a result table, preserves the caller's exit state and
+does not start another PowerShell host. A missing uv tool produces a failure result.
+The Windows PowerShell 5.1 contract has a dedicated Windows control.
+
+The [qualification record](../performance/push-defaults-qualification.json)
+retains 34 original profile observations and 67 registered controls. Configuration writes
+only the two local push-default keys; it preserves other local settings and global/system
+configuration. Another writer's configuration lock remains untouched. A later write failure
+can leave the first key updated, so inspect local configuration before retrying.
+
+Seven alternating Linux pairs after two warmup pairs measured Bash CLI times of
+10.34 → 48.46 ms and PowerShell CLI times of 294.73 → 304.65 ms. Both regressions are
+retained. Inside an existing PowerShell parent, the medians were 53.43 → 49.43 ms,
+excluding parent startup and module loading. These results do not measure the healthy
+read-only push gate, Windows, complete hooks or CI, and do not establish statistical significance.
+
+The read-only Git push gate runs through locked Python with
+`npm run validate:git-push-config`. Its retained PowerShell commands delegate to
+the same validator and controls. The gate checks local push defaults, classifies
+hook output artifacts, and preserves the existing container credential postcondition.
+It changes no configuration or files. The existing Bash checker runs only when a
+Dev Containers helper is registered; it reads configuration and declared host names,
+and does not request a token. Git reads and the checker have 30-second process deadlines.
+
+The [qualification record](../performance/push-validation-qualification.json)
+retains 39 original CLI observations and 56 typed controls. The real container
+integration uses disposable Git configuration. A PowerShell probe verifies the
+case-sensitive versus case-insensitive filename boundary. Historical measurements from
+seven alternating Linux pairs after two warmup pairs were 298.45 → 41.40 ms for a clean
+fixture and 575.73 → 66.68 ms with 30 hook artifacts. The receipt seals that pre-review
+implementation; the corrected credential-read error handling has no new timing claim.
+These fixture timings exclude the container checker and do not measure Windows,
+complete pushes or CI. Host configuration helpers remain separate migration scope.
+
+Unity failure patterns and environment warnings share the declarative catalogue in
+`scripts/unity/log-patterns.json`. Native consumers retain their existing regex engine
+and can load the catalogue when Python bootstrap is unavailable. Licensing warnings
+remain observations; independent cleanup receipts determine cleanup health.
+
+`npm run test:catastrophic-pattern-sync` runs the typed scanner controls and the
+original native consumer checks. Native-report summaries stream through locked Python,
+preserve BOM and line-ending behavior, count all observations and retain at most eight
+locations for each marker. Read failures retain delivered observations with an
+`unreadable-log` state. Child or malformed-protocol failures cannot claim observations.
+The adapter preserves prior or undefined native exit status and closes its native
+read handle on success and failure. The native handle retains
+[FileShare.Read semantics](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.openread?view=net-10.0).
+
+The [log qualification record](../performance/log-patterns-qualification.json)
+retains the original implementation, all pattern values, host profiles and performance
+misses. Seven alternating pairs after two warmup pairs in an existing PowerShell parent
+measured catalogue loading at 0.11 → 0.59 ms, a tiny scan at 4.09 → 49.90 ms and a
+4 MiB scan at 88.44 → 101.04 ms. These all regressed. A 32 MiB scan improved from
+688.71 → 460.70 ms on the measured shared 9p fixture. Earlier captures remain retained;
+these observations do not establish Windows, full-job or statistically significant
+improvements. The owned Windows writer-sharing control requires Windows CI.
+
+Windows tool validation runs metadata and process-orchestration suites in two isolated
+phases, with at most two phases active. Each retains a ten-minute job limit. The
+`Assembly tools (Windows)` aggregate requires both phases to succeed; cancellation,
+skips and failures cannot pass it. All previously selected suites remain registered.
+
+Unity 6 projects that seed scripting defines also select the legacy Input Manager
+used by their generated package manifest. The generation fingerprint includes this
+bootstrap policy, so earlier generated settings and Libraries keep their old
+workspace identity. Existing caller-supplied settings remain authoritative.
+
+Unity project workspace selection and retention planning use locked typed Python behind
+`scripts/unity/lib/project-workspace.ps1`. Run `npm run test:project-workspace` for
+original-host comparisons, filesystem controls and compatibility launchers.
+Explicit paths retain precedence; generated fingerprints continue to isolate variant
+projects while sharing download caches. Native PowerShell comparison and timestamp
+ordering remain at the adapter boundary, including equal-time ordering. Native
+`Directory.Move` retains project directories without replacement; existing native
+volume measurement and deletion preserve host filesystem behavior. The adapter
+preserves the caller's prior or undefined native exit status on success and failure.
+
+Retention refuses linked ancestors, explicit projects with migration residue and
+unproven generated projects. A failed move reports source and destination without
+retrying, deleting residue or falling back to a fresh project. Release blocking
+handles after licensed work and cleanup are idle before retrying. Prune plans reject
+nonfinite space observations and consumed negative or nonfinite sizes. They stop at
+the floor without interpreting unused candidate sizes. A planning failure logs and
+skips best-effort pruning before any deletion; workspace resolution and retention
+errors remain fatal.
+
+The [workspace qualification record](../performance/project-workspace-qualification.json)
+retains original implementations, host comparisons and paired Linux measurements.
+Seven alternating pairs after two warmup pairs measured workspace resolution at
+0.63 → 33.68 ms and prune planning at 0.83 → 34.83 ms. Empty-project retention checks
+on the measured deep artifact path improved from 343.74 → 39.46 ms. These results
+include Python startup, retain both regressions and do not measure Windows, shallow
+paths, complete Unity jobs or statistical significance. No runner file lock is
+resolved by this migration.
+
+Read-only push validation honors the explicit repository even when inherited
+repository-location variables identify another Git directory. Child Git reads and
+the credential checker retain configuration variables, including `GIT_CONFIG_*`.
+The hook-text PowerShell wrapper resolves null, empty or whitespace-only roots to
+its own repository. An explicit nonblank root stays authoritative.
+
+Hook executable-mode validation runs through locked Python with
+`npm run validate:hook-perms`; the shell validation and test commands remain launchers.
+Only tracked, extensionless hook basenames are checked, including nested paths.
+The index must contain stage-zero entries with mode `100755`. Empty audits and
+unmerged entries fail. `--fix` delegates one mode batch to the existing native
+PowerShell mutex and retry coordinator. Repairs preserve staged blobs and the
+assume-unchanged, skip-worktree and intent-to-add settings. They respect alternate
+indexes and other writers' locks. Git reads have 30-second deadlines.
+Repair hints quote the launcher and selected `--repo-root`, so running a hint from
+another directory repairs the same repository that validation inspected.
+Keep noncooperating index writers idle; a failed readback after mutation requires
+inspection before retrying and does not roll back the index.
+
+The [qualification record](../performance/hook-permissions-qualification.json)
+retains original CLI decisions, the original shell driver and portable repair controls.
+The original bare chmod operation could stage working-file content; the coordinated
+repair preserves the staged blob even when working content differs. Diagnostics are
+plain text. The historical capture at `0d814246` used its recorded tooling configuration;
+later integration hashes do not rebind those measurements. Seven alternating Linux
+pairs after two warmup pairs measured
+3.59 → 36.12 ms for healthy validation, 3.74 → 36.37 ms for rejection and
+7.18 → 376.11 ms for repair. All startup regressions are retained, including the
+native coordinator launch cost. These results do not measure Windows, complete
+hooks or CI, and do not establish statistical significance.
+
+Hook text validation runs through locked Python with
+`npm run validate:hook-sync`. The retained PowerShell validator and test commands
+delegate to that implementation. Required tokens and forbidden merge-hook startup
+tokens keep their case-insensitive presence rules. These rules also match comments;
+they do not parse or execute PowerShell. UTF-8, UTF-16 and UTF-32 BOM files retain their original behavior. Empty,
+unreadable, and malformed hook files fail. The previous validator incorrectly accepted empty hook files.
+
+The [qualification record](../performance/hook-validation-qualification.json)
+retains 24 original CLI observations and the three intentional empty-file corrections.
+The 50 controls cover each required and forbidden token, both retained launchers,
+and the current hooks. Seven alternating Linux pairs measured median CLI times of
+204.70 ms for PowerShell and 37.11 ms for locked uv/Python after two warmup pairs.
+These observations concern this no-op validator on one host; they do not measure
+whole hooks, Windows or CI.
+
 Version reference synchronization uses `scripts/version_sync.py` through locked uv.
 The PowerShell entry points remain launchers. Content rules, sorting and validation run in
-Python; batched staging delegates to the unchanged PowerShell mutex and retry helper.
+Python; batched staging delegates to the existing PowerShell mutex and retry coordinator.
 This native coordinator preserves the active alternate index and existing contention policy.
 Default template synchronization reads the tracked manifest; release preparation alone adds
 a package version. Local tags and remote releases cannot add dropdown entries.
