@@ -346,6 +346,7 @@ if (document.TryGetEntry("settings", out AuthoredAssetEntry settings)
   key returns the first value. `Field` returns an empty string for absence; use the Try method
   to distinguish an absent field from a present empty value.
 - `TryGetOnlyField` searches every parsed depth and fails when the name occurs more than once.
+- `TryGetOnlyDirectEntry` finds a unique root field and returns its source span for block reads.
 - `TryDescend` checks the supplied parent's document membership and line span, accepts only
   children one indentation level below it, and refuses duplicate matching children.
 - `ValueWithDirectChildren` joins the inline value and nonempty direct child values, skipping
@@ -434,6 +435,7 @@ multiple mappings, and trailing text other than a comment. A missing file ID is 
 Call it on Unity's main thread; the parsing helpers require no editor API calls.
 An unknown GUID remains the label; a blank input returns an empty string. `AssetsRoot`,
 `SceneExtensions`, `AssetExtensions`, and `AllExtensions` expose the authored file groups.
+Pass a group directly to `EnumerateAuthoredAssets` to select those files.
 `MonoBehaviourType`, `TransformType`, and `RectTransformType` name their serialized document roots.
 For a type's script GUID, continue to use `MonoScriptIndex.TryGetScriptGuid`; production code
 should not depend on a test assertion to require that a script exists.
