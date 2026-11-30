@@ -43,6 +43,7 @@
 
 ### Utilities
 - [Data Structures](Features-Utilities-Data-Structures)
+- [Durable File Guarantees](Features-Utilities-Durable-File-Guarantees)
 - [Helper Utilities](Features-Utilities-Helper-Utilities)
 - [Math And Extensions](Features-Utilities-Math-And-Extensions)
 - [Pooling Guide](Features-Utilities-Pooling-Guide)
