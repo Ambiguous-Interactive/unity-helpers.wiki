@@ -766,9 +766,33 @@ counts, because `UnityEngine.Object`'s implicit `bool` conversion is the same na
 `==` performs.
 
 The rule asks the symbol whether the element type derives from `UnityEngine.Object`, so an alias, a
-constrained type parameter, or a base class of your own reaches it. It looks only at `foreach` over
-a field the Unity serializer accepts: a `[NonSerialized]` field, a private field with no
-`[SerializeField]`, and a local copy are all outside it.
+constrained type parameter, or a base class of your own reaches it. It looks at `foreach` over a
+field the Unity serializer accepts: a `[NonSerialized]` field, a private field with no
+`[SerializeField]`, and a local copy are outside it.
+
+### One hop through a method parameter
+
+The same walk is reported when a serialized field is handed to a method that walks the parameter:
+
+```csharp
+private void OnEnable()
+{
+    Walk(_keycaps);
+}
+
+private void Walk(List<KeycapDefinition> keycaps)
+{
+    foreach (KeycapDefinition keycap in keycaps)
+    {
+        keycap.Load(); // WUH012: the caller passed a serialized field.
+    }
+}
+```
+
+The analyzer records a parameter as untrusted when a call passes a serialized field of the right
+element type, then reports the unguarded walk in that method. A local list, a non-serialized field,
+a caller or callee `RemoveAll`, and a row test all stay quiet. Propagation stops after one hop; a
+method that forwards its parameter again is not followed.
 
 ## `WUH013`: a counting loop that could be a `foreach`
 
@@ -1072,6 +1096,23 @@ Live bounds remain deliberate in pool purges, callback-driven collection walks, 
 rows removed while traversal continues, iterators, and activation traversals whose Unity callbacks
 can change the hierarchy. Do not cache these sizes without changing the traversal contract.
 A suppression should name the changing state when a callback or alias is outside the analyzer's view.
+
+### Mutable-bound opt-in
+
+A forward loop whose body directly changes the collection it walks is the live-bound shape the
+default rule leaves alone. Enable the review per repository or project:
+
+```ini
+[*.cs]
+unity_helpers_wuh019_mutable_bound = true
+```
+
+It reports a direct count-changing call on the bound's receiver, such as `Add`, `AddRange`,
+`Insert`, `InsertRange`, `Remove`, `RemoveAt`, `RemoveRange`, `RemoveAll`, `Clear`, `Push`, `Pop`,
+`Enqueue`, `Dequeue`, or a set operation. A live `while` loop or a backwards walk is the usual
+repair when the traversal contract permits it. A custom mutator, an alias, and a mutation inside a
+lambda or local function stay quiet because the analyzer cannot prove the alias is the same slot.
+A `ref` or `out` escape of the receiver is reported.
 
 The policy is off by default. Production TypeCheck, EditorCheck, and IntegrationCheck enable it
 through `Generator~/ProductionCheckProjects.ruleset`, which imports the shared policies. Test and
