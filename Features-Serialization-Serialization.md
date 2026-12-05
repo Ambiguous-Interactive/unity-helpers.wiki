@@ -62,6 +62,11 @@ Normal, Pretty, and Fast JSON preserve the numerator and denominator of a displa
 `refreshRate` restore that whole-hertz value. Unity 2021.3 uses the saved rounded
 integer rate when it loads JSON written by a newer editor.
 
+A JSON load fills an omitted Unity field with the value Unity itself starts from: zero for
+`Ray` and `Ray2D` directions, `Pose` and `Quaternion` components, `Color` and `Color32` alpha,
+every `ColorBlock` field, and the particle curve `multiplier`. Saves written by the package carry every field, so they load
+unchanged. A particle curve or gradient payload with only `constant` or `color` keeps that value.
+
 ### WProto-only builds
 
 Add `WALLSTOP_PROTO_ONLY` to the scripting define symbols for each player target when all
@@ -582,6 +587,14 @@ Unity 2022.2 and later also write the exact unsigned numerator and denominator a
 tags 4 and 5. Current readers on modern Unity restore a positive tag 3 as a ratio
 with denominator 1 when the exact fields are absent. On Unity 2021.3, both older
 and current readers can still read the whole-hertz value from tag 3.
+
+`Bounds` uses tags 1–3 for the center and tags 4–6 for the size. Unity derives the
+size by doubling the extents, so a finite extent above half of `float.MaxValue`
+writes an infinite size. In that case only, current writers also store the exact
+extent at tag 7, 8 or 9 for X, Y or Z. Other payloads are byte-identical to older
+saves. Current readers use an extent tag only when that axis's size is infinite,
+and otherwise halve the size, so a stale tag kept by a merge cannot override a
+finite size. Older readers ignore tags 7–9 and still read the infinite size.
 
 ### Checking the surrogates took effect
 
