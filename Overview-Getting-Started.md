@@ -37,7 +37,7 @@ Unity Helpers is a toolkit used in commercial games that reduces common boilerpl
 Use the feature guides to choose an API, then profile the complete operation in your target player:
 
 - [Random generators](Features-Utilities-Random-Generators) offer explicit seeds, saved state
-  and several sampling operations. The [benchmark tables](Performance-Random-Performance)
+  and several sampling operations. The [benchmark tables](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
   describe particular workloads and environments.
 - [Spatial queries](Features-Spatial-Spatial-Trees-2d-Guide) index a fixed data set to reduce
   repeated full scans. Query cost still depends on the data distribution and number of results.
@@ -171,7 +171,7 @@ public class LootDrop : MonoBehaviour
 The example uses a separate `PcgRandom` instance. Keep that instance between draws in your game;
 recreating it with the same seed restarts the sequence. Use a saved snapshot to resume mid-stream.
 
-**Learn More:** [Random Performance](Performance-Random-Performance)
+**Learn More:** [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 ---
 
@@ -276,7 +276,7 @@ public class EnemyManager : MonoBehaviour
 **Learn More:**
 
 - [2D Spatial Trees Guide](Features-Spatial-Spatial-Trees-2d-Guide)
-- [Performance Benchmarks](Performance-Spatial-Tree-2d-Performance)
+- [Performance Benchmarks](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-2d-performance.md)
 
 ---
 
@@ -368,15 +368,15 @@ use it freely in commercial projects.
 
 Pick one feature that solves your immediate problem:
 
-| Your Need             | Start Here                                                                          | Time to Learn |
-| --------------------- | ----------------------------------------------------------------------------------- | ------------- |
-| Faster random numbers | [Random Performance](Performance-Random-Performance)                          | ~5 min        |
-| Auto-wire components  | [Relational Components](Features-Relational-Components-Relational-Components) | ~10 min       |
-| Spatial queries       | [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)                   | ~15 min       |
-| Buff/debuff system    | [Effects System](Features-Effects-Effects-System)                             | ~20 min       |
-| Save/load data        | [Serialization](Features-Serialization-Serialization)                         | ~20 min       |
-| Editor automation     | [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide)                      | ~30 min       |
-| Global settings       | [Singletons](Features-Utilities-Singletons)                                   | ~10 min       |
+| Your Need             | Start Here                                                                                                                             | Time to Learn |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| Faster random numbers | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md) | ~5 min        |
+| Auto-wire components  | [Relational Components](Features-Relational-Components-Relational-Components)                                                    | ~10 min       |
+| Spatial queries       | [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide)                                                                      | ~15 min       |
+| Buff/debuff system    | [Effects System](Features-Effects-Effects-System)                                                                                | ~20 min       |
+| Save/load data        | [Serialization](Features-Serialization-Serialization)                                                                            | ~20 min       |
+| Editor automation     | [Editor Tools](Features-Editor-Tools-Editor-Tools-Guide)                                                                         | ~30 min       |
+| Global settings       | [Singletons](Features-Utilities-Singletons)                                                                                      | ~10 min       |
 
 ---
 

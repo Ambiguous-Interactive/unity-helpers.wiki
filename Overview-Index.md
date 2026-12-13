@@ -143,7 +143,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide#fit-texture-size)
 
 **FlurryBurstRandom** - Six-word ARX generator (FlurryBurst32 port)
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 ---
 
@@ -176,7 +176,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 ## I
 
 **IllusionFlow** - Default recommended PRNG
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 **Image Blur Tool** - Gaussian blur for textures
 → [Editor Tools Guide](Features-Editor-Tools-Editor-Tools-Guide#image-blur-tool)
@@ -201,10 +201,10 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 ## K
 
 **KdTree2D** - 2D k-dimensional tree for nearest neighbors
-→ [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide) | [2D Performance](Performance-Spatial-Tree-2d-Performance)
+→ [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide) | [2D Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-2d-performance.md)
 
 **KdTree3D** - 3D k-dimensional tree for nearest neighbors
-→ [3D Spatial Trees](Features-Spatial-Spatial-Trees-3d-Guide) | [3D Performance](Performance-Spatial-Tree-3d-Performance)
+→ [3D Spatial Trees](Features-Spatial-Spatial-Trees-3d-Guide) | [3D Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-3d-performance.md)
 
 ---
 
@@ -262,7 +262,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Utility Components](Features-Inspector-Utility-Components#oscillator)
 
 **OctTree3D** - 3D spatial tree (octree)
-→ [3D Spatial Trees](Features-Spatial-Spatial-Trees-3d-Guide) | [3D Performance](Performance-Spatial-Tree-3d-Performance)
+→ [3D Spatial Trees](Features-Spatial-Spatial-Trees-3d-Guide) | [3D Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-3d-performance.md)
 
 **Odin Inspector Migration** - Step-by-step guide for migrating from Odin Inspector
 → [Migration Guide](Guides-Odin-Migration-Guide)
@@ -281,10 +281,10 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Relational Components](Features-Relational-Components-Relational-Components) | [README](Home#relational-components)
 
 **PcgRandom** - High-quality PCG random generator
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 **PhotonSpinRandom** - SHISHUA-inspired bulk generator
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 **Point-in-Polygon** - 2D/3D containment tests
 → [Math & Extensions](Features-Utilities-Math-And-Extensions#geometry)
@@ -321,7 +321,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 ## Q
 
 **QuadTree2D** - 2D spatial tree (quadtree)
-→ [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide) | [2D Performance](Performance-Spatial-Tree-2d-Performance)
+→ [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide) | [2D Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-2d-performance.md)
 
 ---
 
@@ -331,7 +331,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Random Generators Guide](Features-Utilities-Random-Generators)
 
 **Random Generators** - 20+ high-performance PRNG implementations
-→ [Random Generators Guide](Features-Utilities-Random-Generators) | [Random Performance](Performance-Random-Performance)
+→ [Random Generators Guide](Features-Utilities-Random-Generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 **Range<T>** - Inclusive/exclusive range helper
 → [Math & Extensions](Features-Utilities-Math-And-Extensions#geometry)
@@ -346,13 +346,13 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Reflection Helpers](Features-Utilities-Reflection-Helpers)
 
 **Relational Components** - Auto-wire hierarchy components
-→ [Relational Components Guide](Features-Relational-Components-Relational-Components) | [Relational Component Performance Benchmarks](Performance-Relational-Components-Performance)
+→ [Relational Components Guide](Features-Relational-Components-Relational-Components) | [Relational Component Performance Benchmarks](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/relational-components-performance.md)
 
 **RTree2D** - 2D R-tree for bounding boxes
-→ [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide) | [2D Performance](Performance-Spatial-Tree-2d-Performance)
+→ [2D Spatial Trees](Features-Spatial-Spatial-Trees-2d-Guide) | [2D Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-2d-performance.md)
 
 **RTree3D** - 3D R-tree for bounding volumes
-→ [3D Spatial Trees](Features-Spatial-Spatial-Trees-3d-Guide) | [3D Performance](Performance-Spatial-Tree-3d-Performance)
+→ [3D Spatial Trees](Features-Spatial-Spatial-Trees-3d-Guide) | [3D Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/spatial-tree-3d-performance.md)
 
 **RuntimeSingleton<T>** - Component singleton pattern
 → [Singletons Guide](Features-Utilities-Singletons) | [Testing Patterns](Features-Utilities-Singletons#testing-patterns) | [README](Home#singleton-utilities-odincompatible)
@@ -389,7 +389,7 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 → [Singletons Guide](Features-Utilities-Singletons) | [README](Home#singleton-utilities-odincompatible)
 
 **StormDropRandom** - Large-buffer ARX generator
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 **Sparse Set** - O(1) membership with dense iteration
 → [Data Structures](Features-Utilities-Data-Structures#sparse-set) | [README](Home#data-structures)
@@ -517,10 +517,10 @@ Alphabetical index of all Unity Helpers features with quick links to documentati
 ## X
 
 **XorShift Random** - Fast XorShift PRNG
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 **XoroShiro Random** - Fast XoroShiro PRNG
-→ [README - Random Generators](Home#random-number-generators) | [Random Performance](Performance-Random-Performance)
+→ [README - Random Generators](Home#random-number-generators) | [Random Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/random-performance.md)
 
 ---
 

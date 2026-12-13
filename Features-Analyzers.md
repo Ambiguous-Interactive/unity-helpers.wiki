@@ -60,8 +60,8 @@ current nine subjects bound that factor, while larger sets expose the scaling pr
 path uses a bounded scan for at most 16 subjects and hash membership above that threshold. Its nine
 required suffix anchors remain fixed. Large-set temporary storage scales with subjects, not sources.
 
-The [qualification record](./compiler-analysis-20261114.json) and
-[3,714 raw observations](./compiler-analysis-20261114.csv) include accepted and rejected variants,
+The [qualification record](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/compiler-analysis-20261114.json) and
+[3,714 raw observations](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/compiler-analysis-20261114.csv) include accepted and rejected variants,
 payload hashes, source hashes, exact generated-source digests and reproducible probe sources.
 Measurements use .NET 9 / Roslyn 5.9 on the host; they are not Unity editor or player build-time claims.
 The analysis capture has known host API gaps, so its unchanged diagnostic set is a parity control,
@@ -199,7 +199,7 @@ Measured on Unity 6000.4.6f1 over 400,000 warm-cache hits, against a control tha
 - `ConcurrentDictionary<K, V>.GetOrAdd` and `.AddOrUpdate`
 - `ConditionalWeakTable<K, V>.GetValue`
 - **Every** delegate-taking member of this package's own
-  [`DictionaryExtensions`](Features-Utilities-Math-And-Extensions): `GetOrAdd`, `GetOrElse`,
+  [`DictionaryExtensions`](Utilities-Math-And-Extensions): `GetOrAdd`, `GetOrElse`,
   `AddOrUpdate`, `TryAdd`, `Merge`, `Difference` and `Reverse`, which extend `IDictionary` and
   `IReadOnlyDictionary`, so a plain `Dictionary<K, V>` is covered through them even though the BCL
   gives it no factory-taking member of its own.
@@ -268,7 +268,7 @@ Use a shape Unity serializes:
 Use a `UnityEvent` for a callback configured in the Inspector. A serialized identifier can also
 stand in for a runtime delegate when the identifier is rebound after load.
 
-[`SerializableList<T>`](Features-Serialization-Serialization-Types) ships for the nested
+[`SerializableList<T>`](Serialization-Serialization-Types) ships for the nested
 collection case. `SerializableDictionary<TKey, TValue>` and `SerializableHashSet<T>` provide the
 Unity-serialized backing a raw `Dictionary<TKey, TValue>`, `Hashtable` or `HashSet<T>` does not
 on editors that predate Unity 6.6. WUH002 checks the `UNITY_6000_6_OR_NEWER` symbol: on 6.6+ it
@@ -357,7 +357,7 @@ a nullable value type is what `?.` is for -- so a regex over `?.` reports mostly
 This asks the semantic model whether the operand is assignable to `UnityEngine.Object`, including
 through a generic constraint.
 
-[`Objects.NotNull`](Features-Utilities-Helper-Utilities) and `Objects.Null` are the package's
+[`Objects.NotNull`](Utilities-Helper-Utilities) and `Objects.Null` are the package's
 own tests and go through the overload.
 
 ### What it deliberately does not report
@@ -423,7 +423,7 @@ float angle = UnityEngine.Random.Range(0f, 360f);
 float angle = PRNG.Instance.NextFloat(0f, 360f);
 ```
 
-The package ships [~20 generators behind `IRandom`](Features-Utilities-Random-Generators), all
+The package ships [~20 generators behind `IRandom`](Utilities-Random-Generators), all
 seedable and serializable, plus `PRNG.Instance`. Taking an `IRandom` field is what lets a test seed
 it. `System.Random` is a different mistake with a different fix and is deliberately out of scope.
 
@@ -431,7 +431,7 @@ Swapping afterwards changes every call site at once, which is why the rule is ch
 zero uses. Port a range with care: `UnityEngine.Random.Range(x, x)` returns `x`, while
 `IRandom.NextFloat(min, max)` throws when `max` is not greater than `min`. For a spread that may
 legitimately be zero, draw with
-[`NextFloatInRange`](Features-Utilities-Random-Generators#ranges-a-designer-authored).
+[`NextFloatInRange`](Utilities-Random-Generators#ranges-a-designer-authored).
 
 ### Where it looks
 
@@ -454,7 +454,7 @@ which is exactly what the `WUH###` contract forbids. Do not propose the split ag
 ### What it deliberately does not report
 
 - Code inside `UnityEngine.Random` itself, and inside this package's own
-  [`UnityRandom`](Features-Utilities-Random-Generators) adapter, whose entire job is to call
+  [`UnityRandom`](Utilities-Random-Generators) adapter, whose entire job is to call
   it. The exemption is scoped to that one type, so the twenty seedable generators beside it are
   still covered.
 - `System.Random`, which is a different mistake with a different fix.
@@ -899,7 +899,7 @@ private static readonly RestorableGlobal<RenderTexture> ActiveTexture =
 using (ActiveTexture.Borrow(next)) { /* ... */ }
 ```
 
-[`RestorableGlobal<T>`](Features-Utilities-Helper-Utilities#restorableglobalt) ships for
+[`RestorableGlobal<T>`](Utilities-Helper-Utilities#restorableglobalt) ships for
 exactly this, at any nesting depth and in any disposal order.
 
 ### Where the line is drawn
@@ -963,7 +963,7 @@ the base callback is private or comes from another assembly. Use a virtual base 
 override with an explicit base call when both implementations must run. An actual override is
 accepted; intentional hiding can be suppressed.
 
-The [Unity Method Analyzer window](Features-Editor-Tools-Unity-Method-Analyzer) now presents
+The [Unity Method Analyzer window](Editor-Tools-Unity-Method-Analyzer) now presents
 these compiler diagnostics alongside the compiler's ordinary inheritance diagnostics. Its regex
 source scanner is retired. Both rules are warnings, enabled by default and suppressible through
 standard compiler controls or the package's existing test-only `SuppressAnalyzerAttribute`.
@@ -1272,8 +1272,8 @@ An IDE or standalone .NET build can set `dotnet_diagnostic.WUH001.severity = non
 
 ## Related
 
-- [Serialization diagnostics](Features-Serialization-Serialization): the `WPROTO###` family
-- [Reflection performance](Reflection-Performance): where these caches are used most
+- [Serialization diagnostics](Serialization-Serialization): the `WPROTO###` family
+- [Reflection performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/reflection-performance.md): where these caches are used most
 
 ## `WUH022`: boxing a disposable value type
 
@@ -1359,7 +1359,7 @@ The same internal helpers centralize existing private cache and serializer array
 changing their lifetimes, clearing flags, or failure behavior. Serializer owner leases still use
 their existing runtime checks; storing an array in its private owner does not issue another lease.
 
-See [using pooled resources safely](Ownership-Audit) for lease lifetimes, safe returned results
+See [using pooled resources safely](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/ownership-audit.md) for lease lifetimes, safe returned results
 and the choice between an array lease and a synchronous borrowed buffer.
 
 ## `WUH023`: public struct equality (opt-in)
@@ -1422,7 +1422,7 @@ rewrite. Suppress intentional calls with the normal analyzer policy controls.
 For a source enum whose concrete call sites are hot, add `[WEnumHelpers]` to generate per-enum
 overloads for the same methods. Concrete calls then bind to typed casts and literal name tables;
 generic calls and enums from compiled assemblies keep using the generalized helpers. See
-[Enum Helper Performance](Enum-Helpers-Performance).
+[Enum Helper Performance](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/enum-helpers-performance.md).
 
 ## `WUH025`: unsupported relational field
 
@@ -1606,7 +1606,7 @@ policy, including values selected at runtime.
 
 The real Analyzer Policy UI exposes the opt-in string rule. Both native Unity
 6000.6.7 light-skin captures pass without render errors or ruleset writes; the
-[qualification record](./analyzer-policy-string-policy-20261114.json) retains the
+[qualification record](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/PerformanceEvidence/analyzer-policy-string-policy-20261114.json) retains the
 fixture, controller, image/source hashes and process receipts.
 
 | Before                                                                           | After                                                                        |
