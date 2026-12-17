@@ -535,7 +535,7 @@ does not bind material or generate vertices. Set **Shape** in the Inspector or a
 ## Related Documentation
 
 - [Editor Tools Guide](Editor-Tools-Editor-Tools-Guide) - EnhancedImage editor integration
-- Samples - Example projects in `Samples~` folder in the repository
+- Samples - Example projects available from Package Manager
 - [Math & Extensions](Utilities-Math-And-Extensions) - Color utilities used internally
 
 ---

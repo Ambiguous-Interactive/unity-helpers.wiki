@@ -270,10 +270,9 @@ Forward and backward compatible serialization: add new fields without breaking e
 
 ## Documentation
 
-- **[Getting Started](Overview-Getting-Started)** - Quick start guide (5 minutes)
-- **[Feature Index](Overview-Index)** - Alphabetical reference of all features
-- **[Glossary](Overview-Glossary)** - Term definitions
-- **[Roadmap](https://github.com/Ambiguous-Interactive/unity-helpers/blob/main/Tests/InternalDocs/roadmap.md)** - Upcoming features and priorities
+- [**Getting Started**](Overview-Getting-Started) - Quick start guide (5 minutes)
+- [**Feature Index**](Overview-Index) - Alphabetical reference of all features
+- [**Glossary**](Overview-Glossary) - Term definitions
 
 ### Features
 
