@@ -8,6 +8,7 @@ This page defines what `DurableFile` promises and what it does not promise.
 - [Definitions](Durable-File-Guarantees#definitions)
 - [Current guarantees](Durable-File-Guarantees#current-guarantees)
 - [Platform matrix](Durable-File-Guarantees#platform-matrix)
+- [Odin migration backups](Durable-File-Guarantees#odin-migration-backups)
 - [Failure model](Durable-File-Guarantees#failure-model)
 
 ## Scope
@@ -102,6 +103,20 @@ runtime and file system. `Unqualified` means the path is untested.
 The matrix intentionally separates file-data and directory-entry durability. A successful
 `Flush(true)` does not prove that the directory entry survived a power loss. Only a platform and
 file system that honor both barriers can make that claim.
+
+## Odin migration backups
+
+The [Odin migration tool](Guides-Odin-Migration-Guide#backup-publication-and-recovery)
+uses an internal rollback journal for small backup sets on local Linux storage, fixed NTFS drives
+on Windows, and local APFS volumes on Apple Silicon. The volume must support file and directory
+flushes. On Apple Silicon both require `F_FULLFSYNC`. Keep the backup directory and its parents
+in place until the operation ends.
+
+Only the migration tool coordinates access to these sets. Other readers can see files before
+commit. Use `OdinMigrationTool.TryRestoreBackup` to resolve an interrupted publication before
+reading the set. Recovery covers process interruption. Physical power loss, mobile devices
+and browser storage remain unverified. The public `DurableFile` methods still operate on
+individual files or ordered moves.
 
 ## Failure model
 
